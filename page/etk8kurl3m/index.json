@@ -1,0 +1,44 @@
+{
+  "id": "etk8kurl3m",
+  "name": {
+    "tr": "E-ticaret sitesi kurulumu",
+    "en": "E-commerce website setup",
+    "ar": "إنشاء متجر إلكتروني"
+  },
+  "description": {
+    "tr": "E-ticaret sitesi kurulumu: ürün vitrini, sepet, sipariş ve üyelik sayfaları; ödeme, kargo ve stok bağlantıları. 6 hazır mağaza teması ve canlı demo.",
+    "en": "E-commerce website setup: product showcase, cart, orders and account pages; payment, shipping and stock links. 6 ready store themes with live demos.",
+    "ar": "إنشاء متجر إلكتروني: واجهة المنتجات والسلة والطلبات وصفحات العضوية، وربط الدفع والشحن والمخزون. 6 قوالب متاجر جاهزة وعرض مباشر بثلاث لغات."
+  },
+  "path": "e-ticaret-sitesi-kurulumu",
+  "icon": "shopping_cart",
+  "category": "cai4evgziq",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "et1hro",
+      "et2kps",
+      "et3adm",
+      "et4tma",
+      "et5sss",
+      "zzd4a6"
+    ],
+    "footer": []
+  },
+  "index": 37,
+  "keyword": {
+    "tr": "e-ticaret sitesi kurulumu, hazır e-ticaret sitesi, e-ticaret teması",
+    "en": "e-commerce website setup, ready-made online store, e-commerce theme",
+    "ar": "إنشاء متجر إلكتروني، متجر جاهز، قالب متجر"
+  },
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "E-ticaret sitesi kurulumu — Webyapar",
+    "en": "E-commerce website setup — Webyapar",
+    "ar": "إنشاء متجر إلكتروني — ويب ياپار"
+  },
+  "date": "2026-11-26T20:15:57.331Z",
+  "update": "2026-11-26T20:16:53.593Z"
+}

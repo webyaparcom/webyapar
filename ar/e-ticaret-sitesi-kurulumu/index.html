@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
+  <title>إنشاء متجر إلكتروني — ويب ياپار</title>
+  <meta name="description" content="إنشاء متجر إلكتروني: واجهة المنتجات والسلة والطلبات وصفحات العضوية، وربط الدفع والشحن والمخزون. 6 قوالب متاجر جاهزة وعرض مباشر بثلاث لغات." />
+  <meta name="keywords" content="إنشاء متجر إلكتروني، متجر جاهز، قالب متجر" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://webyapar.com/ar/e-ticaret-sitesi-kurulumu/" />
+  <link rel="alternate" hreflang="tr" href="https://webyapar.com/tr/e-ticaret-sitesi-kurulumu/" />
+  <link rel="alternate" hreflang="en" href="https://webyapar.com/en/e-ticaret-sitesi-kurulumu/" />
+  <link rel="alternate" hreflang="ar" href="https://webyapar.com/ar/e-ticaret-sitesi-kurulumu/" />
+  <link rel="alternate" hreflang="x-default" href="https://webyapar.com/tr/e-ticaret-sitesi-kurulumu/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="إنشاء متجر إلكتروني — ويب ياپار" />
+  <meta property="og:description" content="إنشاء متجر إلكتروني: واجهة المنتجات والسلة والطلبات وصفحات العضوية، وربط الدفع والشحن والمخزون. 6 قوالب متاجر جاهزة وعرض مباشر بثلاث لغات." />
+  <meta property="og:url" content="https://webyapar.com/ar/e-ticaret-sitesi-kurulumu/" />
+  <meta property="og:image" content="https://webyapar.com/img/logo.png" />
+  <meta property="og:image:alt" content="إنشاء متجر إلكتروني" />
+  <meta property="og:site_name" content="ويب ياپار" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:locale:alternate" content="tr_TR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="إنشاء متجر إلكتروني — ويب ياپار" />
+  <meta name="twitter:description" content="إنشاء متجر إلكتروني: واجهة المنتجات والسلة والطلبات وصفحات العضوية، وربط الدفع والشحن والمخزون. 6 قوالب متاجر جاهزة وعرض مباشر بثلاث لغات." />
+  <meta name="twitter:image" content="https://webyapar.com/img/logo.png" />
+
+  <meta name="theme-color" content="#CC1F1B" />
+  <meta name="mx-api-base" content="none" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="preload" href="/src/fonts/inter/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/src/fonts/inter/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/src/fonts/inter/inter-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/src/fonts/inter/inter-latin-ext-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/src/fonts/inter/inter-latin-ext-500-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/src/fonts/inter/inter-latin-ext-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/fonts/inter.css?v=f14c9fb1" />
+  <link rel="stylesheet" href="/src/fonts/poppins.css?v=405b611a" />
+  <link rel="stylesheet" href="/src/fonts/ibm-plex-sans-arabic.css?v=f0305d2e" />
+  <link rel="stylesheet" href="/src/rubik.css?v=d8bf8876" />
+  <link rel="stylesheet" href="/src/css.css?v=295b0c28" />
+  <link rel="stylesheet" href="/src/mx-ds.css?v=33d83fcb" />
+  
+  <link rel="stylesheet" href="/src/mx-ui.css?v=dd853391" />
+  <link rel="stylesheet" href="/src/material-symbols-outlined.css?v=5f9c4d46" />
+  
+  <link rel="stylesheet" href="/src/cookie.css?v=29032bd5" />
+  <link rel="stylesheet" href="/src/swiper-bundle.min.css?v=c367016e" />
+  <link rel="shortcut icon" href="/img/icon.png?v=ebceb401" type="image/png" />
+  <link rel="apple-touch-icon" href="/img/icon.png" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://webyapar.com/#website",
+      "url": "https://webyapar.com/",
+      "name": "ويب ياپار",
+      "description": "ويب ياپار: قوالب مواقع جاهزة مؤسسية ومتاجر ومعارض لـ29 قطاعًا، مع عروض مباشرة بالتركية والإنجليزية والعربية ومتوافقة مع الجوال.",
+      "inLanguage": "ar",
+      "publisher": {
+        "@id": "https://webyapar.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webyapar.com/#organization",
+      "name": "ويب ياپار",
+      "url": "https://webyapar.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://webyapar.com/img/logo.png"
+      },
+      "image": "https://webyapar.com/img/logo.png",
+      "description": "ويب ياپار: قوالب مواقع جاهزة مؤسسية ومتاجر ومعارض لـ29 قطاعًا، مع عروض مباشرة بالتركية والإنجليزية والعربية ومتوافقة مع الجوال.",
+      "telephone": "0531 679 10 14",
+      "email": "info@webyapar.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "0531 679 10 14",
+        "email": "info@webyapar.com"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://webyapar.com/ar/e-ticaret-sitesi-kurulumu/#webpage",
+      "url": "https://webyapar.com/ar/e-ticaret-sitesi-kurulumu/",
+      "name": "إنشاء متجر إلكتروني",
+      "description": "إنشاء متجر إلكتروني: واجهة المنتجات والسلة والطلبات وصفحات العضوية، وربط الدفع والشحن والمخزون. 6 قوالب متاجر جاهزة وعرض مباشر بثلاث لغات.",
+      "inLanguage": "ar",
+      "isPartOf": {
+        "@id": "https://webyapar.com/#website"
+      },
+      "about": {
+        "@id": "https://webyapar.com/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://webyapar.com/img/logo.png"
+      },
+      "dateModified": "2026-11-26T20:16:53.593Z",
+      "breadcrumb": {
+        "@id": "https://webyapar.com/ar/e-ticaret-sitesi-kurulumu/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webyapar.com/ar/e-ticaret-sitesi-kurulumu/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ويب ياپار",
+          "item": "https://webyapar.com/ar/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "إنشاء متجر إلكتروني",
+          "item": "https://webyapar.com/ar/e-ticaret-sitesi-kurulumu/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://webyapar.com/ar/e-ticaret-sitesi-kurulumu/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ما ميزة البدء بقالب متجر جاهز؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لأن الواجهة والسلة والطلبات والعضوية والصفحات القانونية تأتي جاهزة، لا يُصمَّم المتجر من الصفر؛ يمكنك تجربة القالب في عرض مباشر قبل الالتزام والتركيز على تهيئة العلامة والمنتجات فقط. وإن لم يكفِ القالب يُوسَّع بتصميم مخصّص."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما الذي أنتبه له عند اختيار قالب متجر؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "انظر إلى حقول صفحة المنتج المناسبة لقطاعك (مثل الضمان والإرجاع في الإلكترونيات، والمكوّنات ومسببات الحساسية في الأغذية، وشريط سعر الذهب في المجوهرات)، ومسار السلة والدفع، والعرض على الجوال، واللغات التي تحتاجها. ويمكنك تجربة كل ذلك في العرض."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يُدفع مقابل إنشاء المتجر؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، يتم الإعداد بعرض سعر. لم تُنشر قائمة الأسعار بعد؛ ويُعدّ العرض حسب عدد المنتجات والنطاق (اللغات، التصميم المخصّص، ربط مزوّد الدفع). نطاق الباقة في صفحة الأسعار ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف أستعرض عروض قوالب المتاجر؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "في صفحة القوالب اختر نوع المتجر، أو افتح أحد قوالب القطاعات أعلاه؛ واستخدم «شاهد العرض المباشر» لتجربة قائمة المنتجات والسلة والدفع التجريبي. لا يُحصَّل أي دفع في العرض وتُحفظ السلة في متصفحك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل أحتاج إلى معرفة برمجية للإعداد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. نتولى التهيئة والإعداد والنشر، وتستمر تحديثات المحتوى وإضافة الصفحات والوحدات ضمن الصيانة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن نشر متجري بالعربية أيضًا؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. يمكن نشر قوالب المتاجر بالتركية والإنجليزية والعربية، وتُفتح الصفحات العربية بتخطيط من اليمين إلى اليسار (RTL)."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  
+  <meta name="mx-cerez-simge" content="gizle" />
+<link rel="stylesheet" href="style.css?v=cd710390">
+</head>
+
+<body>
+  <a class="mx-skip-link" href="#content">انتقل إلى المحتوى</a>
+  <script>
+    (function () {
+      window.user = window.user || { id: null, email: null, name: null, isLoggedIn: false, loginMethod: null };
+      var emptySnapshot = { empty: true, forEach: function () {} };
+      var emptyDoc = { exists: false, data: function () { return null; } };
+      if (typeof window.dataAddWeb !== "function") window.dataAddWeb = function () { return Promise.resolve(); };
+      if (typeof window.dataDeleteWeb !== "function") window.dataDeleteWeb = function () { return Promise.resolve(); };
+      if (typeof window.dataUpdateWeb !== "function") window.dataUpdateWeb = function () { return Promise.resolve(); };
+      if (typeof window.dataGetWeb !== "function") window.dataGetWeb = function () { return Promise.resolve(emptyDoc); };
+      if (typeof window.dataListWeb !== "function") window.dataListWeb = function () { return Promise.resolve(emptySnapshot); };
+      if (typeof window.authStateListenerWeb !== "function") {
+        window.authStateListenerWeb = function (cb) {
+          if (typeof cb === "function") setTimeout(function () { cb(null); }, 0);
+        };
+      }
+    })();
+  </script>
+  <div id="header"><header class="mnu1-bar" role="banner" dir="ltr" data-mnu1-kok>
+  <div class="mnu1-ic">
+    <a class="mnu1-marka" href="/ar/" aria-label="الصفحة الرئيسية - ويب ياپار" title="الصفحة الرئيسية - ويب ياپار">
+      <img src="/img/logo.png?v=9ffcc7dd" class="mnu1-logo" alt="ويب ياپار Logo" />
+      <span class="mnu1-ad" data-mnu1-ad="gizli" dir="auto">ويب ياپار</span>
+    </a>
+    <nav class="mnu1-nav" aria-label="التنقل">
+      <ul class="mnu1-linkler"><li><a href="/ar/" class="mnu1-link" dir="auto">الصفحة الرئيسية</a></li><li><a href="/ar/temalar/" class="mnu1-link" dir="auto">القوالب</a></li><li><a href="/ar/sektorler/" class="mnu1-link" dir="auto">القطاعات</a></li><li><a href="/ar/hizmetler/" class="mnu1-link" dir="auto">الخدمات</a></li><li><a href="/ar/fiyatlar/" class="mnu1-link" dir="auto">الأسعار</a></li><li><a href="/ar/hakkimizda/" class="mnu1-link" dir="auto">الشركة</a></li><li><a href="/ar/iletisim/" class="mnu1-link" dir="auto">اتصل بنا</a></li></ul>
+    </nav>
+    <div class="mnu1-sag">
+      <ul class="mnu1-diller" aria-label="محدد اللغة"><li><a href="/tr/e-ticaret-sitesi-kurulumu/" class="mnu1-dil" hreflang="tr" lang="tr" aria-label="محدد اللغة: tr">TR</a></li><li><a href="/en/e-ticaret-sitesi-kurulumu/" class="mnu1-dil" hreflang="en" lang="en" aria-label="محدد اللغة: en">EN</a></li><li><a href="/ar/e-ticaret-sitesi-kurulumu/" class="mnu1-dil mnu1-dil-aktif" aria-current="true" hreflang="ar" lang="ar" aria-label="محدد اللغة: ar">AR</a></li></ul>
+      <a class="mnu1-giris" href="/ar/login" data-mnu1-misafir dir="auto">تسجيل الدخول</a>
+      <div class="mnu1-uye" data-mnu1-uye hidden>
+        <button type="button" class="mnu1-cip" aria-expanded="false" aria-controls="mnu1-dropdown" aria-label="قائمة العضو">
+          <span class="mnu1-avatar" data-mnu1-bas aria-hidden="true"></span>
+          <span class="mnu1-isim" data-mnu1-isim dir="auto"></span>
+          <svg class="mnu1-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="mnu1-dropdown" id="mnu1-dropdown" hidden>
+          <div class="mnu1-kartbas">
+            <span class="mnu1-avatar" data-mnu1-bas aria-hidden="true"></span>
+            <span class="mnu1-kimlik">
+              <span class="mnu1-isim" data-mnu1-isim dir="auto"></span>
+              <span class="mnu1-eposta" data-mnu1-eposta dir="ltr"></span>
+            </span>
+          </div>
+          <ul class="mnu1-uyelinkler"><li><a href="/ar/user/" class="mnu1-uyelink"><svg class="mnu1-ikon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span dir="auto">لوحة</span></a></li><li><a href="/ar/user/cari" class="mnu1-uyelink"><svg class="mnu1-ikon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18M16 15h2M7 6V4h10v2"/></svg><span dir="auto">الرصيد والخدمات</span></a></li><li><a href="/ar/user/faturalar" class="mnu1-uyelink"><svg class="mnu1-ikon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg><span dir="auto">الفواتير</span></a></li><li><a href="/ar/user/odeme" class="mnu1-uyelink"><svg class="mnu1-ikon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg><span dir="auto">الدفع</span></a></li><li><a href="/ar/user/talep" class="mnu1-uyelink"><svg class="mnu1-ikon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><span dir="auto">الطلبات</span></a></li><li><a href="/ar/user/profil" class="mnu1-uyelink"><svg class="mnu1-ikon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span dir="auto">الملف الشخصي</span></a></li></ul>
+          <hr class="mnu1-ayrac" />
+          <button type="button" class="mnu1-cikis" data-mnu1-cikis dir="auto">خروج</button>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="mnu1-hamburger" aria-expanded="false" aria-haspopup="dialog" aria-controls="mnu1-drawer" aria-label="تبديل القائمة">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div class="mnu1-ortu" data-mnu1-ortu hidden></div>
+  <div class="mnu1-drawer" id="mnu1-drawer" role="dialog" aria-modal="true" aria-label="التنقل" aria-hidden="true">
+    <div class="mnu1-drawerbas">
+      <button type="button" class="mnu1-kapat" aria-label="إغلاق القائمة">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="mnu1-bolum" aria-label="التنقل">
+      <ul class="mnu1-linkler mnu1-drawerlinkler"><li><a href="/ar/" class="mnu1-link" dir="auto">الصفحة الرئيسية</a></li><li><a href="/ar/temalar/" class="mnu1-link" dir="auto">القوالب</a></li><li><a href="/ar/sektorler/" class="mnu1-link" dir="auto">القطاعات</a></li><li><a href="/ar/hizmetler/" class="mnu1-link" dir="auto">الخدمات</a></li><li><a href="/ar/fiyatlar/" class="mnu1-link" dir="auto">الأسعار</a></li><li><a href="/ar/hakkimizda/" class="mnu1-link" dir="auto">الشركة</a></li><li><a href="/ar/iletisim/" class="mnu1-link" dir="auto">اتصل بنا</a></li></ul>
+    </nav>
+    <hr class="mnu1-ayrac mnu1-drawerayrac" />
+    <div class="mnu1-bolum mnu1-drawersag">
+      <ul class="mnu1-diller mnu1-drawerdiller" aria-label="محدد اللغة"><li><a href="/tr/e-ticaret-sitesi-kurulumu/" class="mnu1-dil" hreflang="tr" lang="tr" aria-label="محدد اللغة: tr">TR</a></li><li><a href="/en/e-ticaret-sitesi-kurulumu/" class="mnu1-dil" hreflang="en" lang="en" aria-label="محدد اللغة: en">EN</a></li><li><a href="/ar/e-ticaret-sitesi-kurulumu/" class="mnu1-dil mnu1-dil-aktif" aria-current="true" hreflang="ar" lang="ar" aria-label="محدد اللغة: ar">AR</a></li></ul>
+      <a class="mnu1-giris mnu1-tam" href="/ar/login" data-mnu1-misafir dir="auto">تسجيل الدخول</a>
+    </div>
+    <div class="mnu1-draweruye" data-mnu1-uye hidden>
+      <div class="mnu1-kartbas">
+        <span class="mnu1-avatar" data-mnu1-bas aria-hidden="true"></span>
+        <span class="mnu1-kimlik">
+          <span class="mnu1-isim" data-mnu1-isim dir="auto"></span>
+          <span class="mnu1-eposta" data-mnu1-eposta dir="ltr"></span>
+        </span>
+      </div>
+      <ul class="mnu1-uyelinkler"><li><a href="/ar/user/" class="mnu1-uyelink"><svg class="mnu1-ikon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span dir="auto">لوحة</span></a></li><li><a href="/ar/user/cari" class="mnu1-uyelink"><svg class="mnu1-ikon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18M16 15h2M7 6V4h10v2"/></svg><span dir="auto">الرصيد والخدمات</span></a></li><li><a href="/ar/user/faturalar" class="mnu1-uyelink"><svg class="mnu1-ikon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg><span dir="auto">الفواتير</span></a></li><li><a href="/ar/user/odeme" class="mnu1-uyelink"><svg class="mnu1-ikon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg><span dir="auto">الدفع</span></a></li><li><a href="/ar/user/talep" class="mnu1-uyelink"><svg class="mnu1-ikon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><span dir="auto">الطلبات</span></a></li><li><a href="/ar/user/profil" class="mnu1-uyelink"><svg class="mnu1-ikon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span dir="auto">الملف الشخصي</span></a></li></ul>
+      <button type="button" class="mnu1-cikis mnu1-cikistam" data-mnu1-cikis dir="auto">خروج</button>
+    </div>
+  </div>
+</header>
+
+<script>
+  
+  (function () {
+    var kok = document.querySelector("[data-mnu1-kok]");
+    if (!kok || kok.getAttribute("data-mnu1-bagli")) return;
+    kok.setAttribute("data-mnu1-bagli", "1");
+    var belge = document.documentElement;
+    var hamburger = kok.querySelector(".mnu1-hamburger");
+    var drawer = kok.querySelector(".mnu1-drawer");
+    var ortu = kok.querySelector("[data-mnu1-ortu]");
+    var kapat = kok.querySelector(".mnu1-kapat");
+    var cip = kok.querySelector(".mnu1-cip");
+    var dropdown = kok.querySelector(".mnu1-dropdown");
+    var eskiTasma = "";
+
+    function her(secici, fn) {
+      var l = document.querySelectorAll(secici);
+      for (var i = 0; i < l.length; i++) fn(l[i]);
+    }
+
+    function cekmeceAcik() { return drawer.classList.contains("mnu1-acik"); }
+    function cekmeceAc() {
+      drawer.classList.add("mnu1-acik");
+      drawer.setAttribute("aria-hidden", "false");
+      ortu.hidden = false;
+      hamburger.setAttribute("aria-expanded", "true");
+      eskiTasma = document.body.style.overflow;
+      document.body.style.overflow = "hidden";
+      kapat.focus();
+    }
+    function cekmeceKapat(odakla) {
+      if (!cekmeceAcik()) return;
+      drawer.classList.remove("mnu1-acik");
+      drawer.setAttribute("aria-hidden", "true");
+      ortu.hidden = true;
+      hamburger.setAttribute("aria-expanded", "false");
+      document.body.style.overflow = eskiTasma;
+      if (odakla) hamburger.focus();
+    }
+
+    function listeAcik() { return !dropdown.hidden; }
+    function listeAc() {
+      dropdown.hidden = false;
+      cip.setAttribute("aria-expanded", "true");
+    }
+    function listeKapat(odakla) {
+      if (!listeAcik()) return;
+      dropdown.hidden = true;
+      cip.setAttribute("aria-expanded", "false");
+      if (odakla) cip.focus();
+    }
+
+    
+    function odaklanabilir() {
+      var l = drawer.querySelectorAll("a[href], button:not([disabled])");
+      var s = [];
+      for (var i = 0; i < l.length; i++) {
+        if (!l[i].closest("[hidden]") && l[i].getClientRects().length) s.push(l[i]);
+      }
+      return s;
+    }
+    drawer.addEventListener("keydown", function (e) {
+      if (e.key !== "Tab" || !cekmeceAcik()) return;
+      var s = odaklanabilir();
+      if (!s.length) return;
+      var ilk = s[0], son = s[s.length - 1];
+      if (e.shiftKey && (document.activeElement === ilk || !drawer.contains(document.activeElement))) { e.preventDefault(); son.focus(); }
+      else if (!e.shiftKey && (document.activeElement === son || !drawer.contains(document.activeElement))) { e.preventDefault(); ilk.focus(); }
+    });
+
+    hamburger.addEventListener("click", function () {
+      if (cekmeceAcik()) cekmeceKapat(true); else cekmeceAc();
+    });
+    kapat.addEventListener("click", function () { cekmeceKapat(true); });
+    ortu.addEventListener("click", function () { cekmeceKapat(true); });
+    cip.addEventListener("click", function () {
+      if (listeAcik()) listeKapat(false); else listeAc();
+    });
+    document.addEventListener("click", function (e) {
+      if (listeAcik() && !cip.parentNode.contains(e.target)) listeKapat(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape") return;
+      if (listeAcik()) listeKapat(true);
+      if (cekmeceAcik()) cekmeceKapat(true);
+    });
+    
+    if (window.matchMedia) {
+      var genis = window.matchMedia("(min-width: 1200px)");
+      var genisDinle = function (m) { if (m.matches) cekmeceKapat(false); };
+      if (genis.addEventListener) genis.addEventListener("change", genisDinle); else if (genis.addListener) genis.addListener(genisDinle);
+    }
+
+    function uyeAc(v) {
+      var eposta = String(v.kullanici.eposta || "");
+      var isim = String((v.cari && (v.cari.yetkili || v.cari.unvan)) || eposta).trim();
+      var ilk = Array.from(isim)[0] || "?";
+      var bas = ilk.toLocaleUpperCase(belge.lang || undefined);
+      her("[data-mnu1-isim]", function (e) { e.textContent = isim; });
+      her("[data-mnu1-eposta]", function (e) { e.textContent = eposta; });
+      her("[data-mnu1-bas]", function (e) { e.textContent = bas; });
+      her("[data-mnu1-misafir]", function (e) { e.hidden = true; });
+      her("[data-mnu1-uye]", function (e) { e.hidden = false; });
+    }
+
+    function cikis(e) {
+      var b = e.currentTarget;
+      b.disabled = true;
+      var dil = /^[a-z]{2}$/.test(belge.lang || "") ? belge.lang : "";
+      fetch("/api/portal/cikis", { method: "POST", credentials: "same-origin", headers: { accept: "application/json" } })
+        .catch(function () {})
+        .then(function () {
+          setTimeout(function () { window.location.href = "/" + (dil ? dil + "/" : ""); }, 300);
+        });
+    }
+    her("[data-mnu1-cikis]", function (b) { b.addEventListener("click", cikis); });
+
+    function uyeSor() {
+      if (!window.fetch) return;
+      fetch("/api/portal/ben", { credentials: "same-origin", headers: { accept: "application/json" } })
+        .then(function (r) {
+          var tur = r.headers.get("content-type") || "";
+          return r.ok && tur.indexOf("json") !== -1 ? r.json() : null;
+        })
+        .then(function (d) {
+          
+          if (!d || d.ok === false) return;
+          var v = d.data && typeof d.data === "object" ? d.data : d;
+          if (v && v.kullanici) uyeAc(v);
+        })
+        .catch(function () {});
+    }
+    
+    var bosta = window.requestIdleCallback
+      ? function (f) { window.requestIdleCallback(f, { timeout: 1500 }); }
+      : function (f) { setTimeout(f, 1); };
+    if (document.readyState !== "complete") {
+      window.addEventListener("load", function () { bosta(uyeSor); });
+    } else {
+      bosta(uyeSor);
+    }
+  })();
+</script>
+</div>
+  <div id="content"><section class="b0000-hero" data-stil="">
+  <div class="b0000-hero-bg"></div>
+  <div class="b0000-hero-overlay"></div>
+  
+  <div class="b0000-hero-container">
+    <div class="b0000-hero-content">
+      <div class="b0000-hero-badge">خدمة</div>
+      <h1 class="b0000-hero-title">إنشاء متجر إلكتروني</h1>
+      <p class="b0000-hero-desc">يُجهَّز المتجر بقالب جاهز يضم واجهة المنتجات والسلة والطلبات وصفحات العضوية، وتُضاف روابط الدفع والشحن والمخزون حسب حاجتك. بالتركية والإنجليزية والعربية ومتوافق مع الجوال.</p>
+      
+      <div class="b0000-hero-actions">
+        <a href="temalar" class="b0000-hero-btn b0000-hero-btn-primary">شاهد عروض المتاجر <span class="material-symbols-outlined">arrow_forward</span></a><a href="iletisim" class="b0000-hero-btn b0000-hero-btn-secondary">اطلب عرض سعر</a>
+      </div>
+      
+      <div class="b0000-hero-stats">
+        
+      </div>
+    </div>
+    
+    <div class="b0000-hero-visual">
+      <div class="b0000-hero-visual-inner">
+        <div class="b0000-hero-visual-shape b0000-hero-visual-shape-1"></div>
+        <div class="b0000-hero-visual-shape b0000-hero-visual-shape-2"></div>
+        <div class="b0000-hero-visual-shape b0000-hero-visual-shape-3"></div>
+        <img src="/img/hero-elektronik.webp" alt="معاينة قالب متجر إلكتروني" class="b0000-hero-image" loading="eager" fetchpriority="high" decoding="async" />
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="b0001-values">
+  <div class="b0001-values-container">
+    <div class="b0001-values-header">
+      <div class="b0001-values-badge">النطاق</div>
+      <h2 class="b0001-values-title">ماذا يشمل الإعداد؟</h2>
+      <p class="b0001-values-desc">نطاق باقة إنشاء المتجر؛ ويُعدّ العرض حسب عدد المنتجات.</p>
+    </div>
+    <div class="b0001-values-grid">
+      <div class="b0001-values-card" style="animation-delay:0s"><div class="b0001-values-icon" aria-hidden="true"><span class="material-symbols-outlined">storefront</span></div><h3 class="b0001-values-card-title">واجهة المنتجات والتصنيفات</h3><p class="b0001-values-card-text">يُنظَّم كتالوجك في تصنيفات، وتأتي صفحات المنتجات بحقول للصورة والوصف والسعر.</p></div><div class="b0001-values-card" style="animation-delay:0.08s"><div class="b0001-values-icon" aria-hidden="true"><span class="material-symbols-outlined">shopping_cart</span></div><h3 class="b0001-values-card-title">السلة ومسار الطلب</h3><p class="b0001-values-card-text">مسار متكامل من السلة إلى الطلب، مع ضبط العروض والخصومات والقسائم حسب نموذج متجرك.</p></div><div class="b0001-values-card" style="animation-delay:0.16s"><div class="b0001-values-icon" aria-hidden="true"><span class="material-symbols-outlined">person</span></div><h3 class="b0001-values-card-title">صفحات العضوية والعناوين</h3><p class="b0001-values-card-text">تأتي صفحات حساب العميل والعناوين وسجل الطلبات مع المتجر.</p></div><div class="b0001-values-card" style="animation-delay:0.24s"><div class="b0001-values-icon" aria-hidden="true"><span class="material-symbols-outlined">local_shipping</span></div><h3 class="b0001-values-card-title">الدفع والشحن والمخزون</h3><p class="b0001-values-card-text">يُربط مزوّد الدفع والشحن والمخزون حسب حاجتك، وربط مزوّد الدفع نطاق منفصل.</p></div><div class="b0001-values-card" style="animation-delay:0.32s"><div class="b0001-values-icon" aria-hidden="true"><span class="material-symbols-outlined">gavel</span></div><h3 class="b0001-values-card-title">الصفحات القانونية وثلاث لغات</h3><p class="b0001-values-card-text">تأتي الصفحات القانونية جاهزة، ويمكن نشر المتجر بالتركية والإنجليزية والعربية (من اليمين إلى اليسار) وهو متوافق مع الجوال.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="b0002-values">
+  <div class="b0002-values-container">
+    <div class="b0002-values-header">
+      <div class="b0002-values-badge">المراحل</div>
+      <h2 class="b0002-values-title">كيف يسير الإعداد؟</h2>
+      <p class="b0002-values-desc">أربع خطوات من العرض التجريبي إلى النشر.</p>
+    </div>
+    <div class="b0002-values-grid">
+      <div class="b0002-values-card" style="animation-delay:0s"><div class="b0002-values-icon" aria-hidden="true"><span class="material-symbols-outlined">travel_explore</span></div><h3 class="b0002-values-card-title">1. جرّب العرض</h3><p class="b0002-values-card-text">جرّب في العرض المباشر لقوالب المتاجر قائمة المنتجات والسلة ومسار الدفع التجريبي من البداية إلى النهاية. المحتوى في العرض افتراضي ولا يُحصَّل أي دفع.</p></div><div class="b0002-values-card" style="animation-delay:0.08s"><div class="b0002-values-icon" aria-hidden="true"><span class="material-symbols-outlined">chat</span></div><h3 class="b0002-values-card-title">2. اطلب عرضًا</h3><p class="b0002-values-card-text">استخدم زر «اطلب هذا القالب» في العرض، أو واتساب والبريد الإلكتروني، لتخبرنا بعدد منتجاتك واحتياجاتك؛ ويُعدّ العرض حسب النطاق.</p></div><div class="b0002-values-card" style="animation-delay:0.16s"><div class="b0002-values-icon" aria-hidden="true"><span class="material-symbols-outlined">tune</span></div><h3 class="b0002-values-card-title">3. التهيئة والإعداد</h3><p class="b0002-values-card-text">نطبّق شعارك وألوان علامتك ونصوصك، ونُجهّز التصنيفات والمنتجات وروابط الدفع والشحن والمخزون المطلوبة.</p></div><div class="b0002-values-card" style="animation-delay:0.24s"><div class="b0002-values-icon" aria-hidden="true"><span class="material-symbols-outlined">rocket_launch</span></div><h3 class="b0002-values-card-title">4. النشر والصيانة</h3><p class="b0002-values-card-text">يُنشر المتجر بنطاقك و https، وتستمر تحديثات المحتوى والنسخ الاحتياطي والفحوص الأمنية ضمن الصيانة.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="b0003-values">
+  <div class="b0003-values-container">
+    <div class="b0003-values-header">
+      <div class="b0003-values-badge">قوالب متاجر جاهزة</div>
+      <h2 class="b0003-values-title">قوالب تجارة إلكترونية حسب القطاع</h2>
+      <p class="b0003-values-desc">في صفحة كل قالب عرض مباشر وتفاصيل النطاق.</p>
+    </div>
+    <div class="b0003-values-grid">
+      <div class="b0003-values-card" style="animation-delay:0s"><div class="b0003-values-icon" aria-hidden="true"><span class="material-symbols-outlined">devices</span></div><h3 class="b0003-values-card-title">متجر إلكتروني للإلكترونيات</h3><p class="b0003-values-card-text">منتجات الصوت والقابلة للارتداء والحواسيب بسلة ودفع تجريبي مع وضوح ضمان السنتين وشروط الإرجاع. <a href="/ar/elektronik-eticaret-sitesi/">استعرض القالب ←</a></p></div><div class="b0003-values-card" style="animation-delay:0.08s"><div class="b0003-values-icon" aria-hidden="true"><span class="material-symbols-outlined">checkroom</span></div><h3 class="b0003-values-card-title">متجر إلكتروني للموضة</h3><p class="b0003-values-card-text">واجهة متجر ملابس وإكسسوارات بسلة وخطوات دفع تجريبية مع وضوح سياسة الإرجاع واستثناء الملابس الداخلية. <a href="/ar/moda-eticaret-sitesi/">استعرض القالب ←</a></p></div><div class="b0003-values-card" style="animation-delay:0.16s"><div class="b0003-values-icon" aria-hidden="true"><span class="material-symbols-outlined">nutrition</span></div><h3 class="b0003-values-card-title">متجر إلكتروني للأغذية</h3><p class="b0003-values-card-text">قائمة منتجات بتصفية الفئات وملصقات المكونات والحساسية وسلة ودفع تجريبي: واجهة جاهزة لبيع الأغذية المعبأة. <a href="/ar/gida-eticaret-sitesi/">استعرض القالب ←</a></p></div><div class="b0003-values-card" style="animation-delay:0.24s"><div class="b0003-values-icon" aria-hidden="true"><span class="material-symbols-outlined">diamond</span></div><h3 class="b0003-values-card-title">متجر إلكتروني للمجوهرات</h3><p class="b0003-values-card-text">واجهة منتجات وشريط أسعار الذهب وسلة ودفع تجريبي: متجر بسيط يبعث على الثقة للمنتجات الثمينة. <a href="/ar/kuyumcu-eticaret-sitesi/">استعرض القالب ←</a></p></div><div class="b0003-values-card" style="animation-delay:0.32s"><div class="b0003-values-icon" aria-hidden="true"><span class="material-symbols-outlined">chair</span></div><h3 class="b0003-values-card-title">متجر إلكتروني للديكور</h3><p class="b0003-values-card-text">متجر ثابت يمكن تجربته من البداية إلى النهاية بواجهة منتجات وسلة وعملية دفع، وتُحفظ السلة في المتصفح. <a href="/ar/dekorasyon-eticaret-sitesi/">استعرض القالب ←</a></p></div><div class="b0003-values-card" style="animation-delay:0.4s"><div class="b0003-values-icon" aria-hidden="true"><span class="material-symbols-outlined">car_repair</span></div><h3 class="b0003-values-card-title">موقع إلكتروني لقطع غيار السيارات</h3><p class="b0003-values-card-text">مجموعات قطع واستعلام عن المخزون ومعلومات الضمان والإرجاع، مع وسم واضح للقطع OEM والمكافئة. <a href="/ar/oto-yedek-parca-web-sitesi/">استعرض القالب ←</a></p></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="b0004-faq">
+  <div class="b0004-faq-container">
+    <div class="b0004-faq-header">
+      <div class="b0004-faq-badge">الأسئلة الشائعة</div>
+      <h2 class="b0004-faq-title">أسئلة عن إنشاء المتجر الإلكتروني</h2>
+      <p class="b0004-faq-desc">أكثر الأسئلة شيوعًا قبل اتخاذ القرار.</p>
+    </div>
+    <div class="b0004-faq-list">
+      <div class="b0004-faq-item" style="animation-delay:0s"><button type="button" class="b0004-faq-question" onclick="b0004FaqToggle(this)" aria-expanded="false"><span>ما ميزة البدء بقالب متجر جاهز؟</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></button><div class="b0004-faq-answer"><div class="b0004-faq-answer-inner">لأن الواجهة والسلة والطلبات والعضوية والصفحات القانونية تأتي جاهزة، لا يُصمَّم المتجر من الصفر؛ يمكنك تجربة القالب في عرض مباشر قبل الالتزام والتركيز على تهيئة العلامة والمنتجات فقط. وإن لم يكفِ القالب يُوسَّع بتصميم مخصّص.</div></div></div><div class="b0004-faq-item" style="animation-delay:0.08s"><button type="button" class="b0004-faq-question" onclick="b0004FaqToggle(this)" aria-expanded="false"><span>ما الذي أنتبه له عند اختيار قالب متجر؟</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></button><div class="b0004-faq-answer"><div class="b0004-faq-answer-inner">انظر إلى حقول صفحة المنتج المناسبة لقطاعك (مثل الضمان والإرجاع في الإلكترونيات، والمكوّنات ومسببات الحساسية في الأغذية، وشريط سعر الذهب في المجوهرات)، ومسار السلة والدفع، والعرض على الجوال، واللغات التي تحتاجها. ويمكنك تجربة كل ذلك في العرض.</div></div></div><div class="b0004-faq-item" style="animation-delay:0.16s"><button type="button" class="b0004-faq-question" onclick="b0004FaqToggle(this)" aria-expanded="false"><span>هل يُدفع مقابل إنشاء المتجر؟</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></button><div class="b0004-faq-answer"><div class="b0004-faq-answer-inner">نعم، يتم الإعداد بعرض سعر. لم تُنشر قائمة الأسعار بعد؛ ويُعدّ العرض حسب عدد المنتجات والنطاق (اللغات، التصميم المخصّص، ربط مزوّد الدفع). نطاق الباقة في صفحة <a href="/ar/fiyatlar/">الأسعار</a>.</div></div></div><div class="b0004-faq-item" style="animation-delay:0.24s"><button type="button" class="b0004-faq-question" onclick="b0004FaqToggle(this)" aria-expanded="false"><span>كيف أستعرض عروض قوالب المتاجر؟</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></button><div class="b0004-faq-answer"><div class="b0004-faq-answer-inner">في صفحة <a href="/ar/temalar/">القوالب</a> اختر نوع المتجر، أو افتح أحد قوالب القطاعات أعلاه؛ واستخدم «شاهد العرض المباشر» لتجربة قائمة المنتجات والسلة والدفع التجريبي. لا يُحصَّل أي دفع في العرض وتُحفظ السلة في متصفحك.</div></div></div><div class="b0004-faq-item" style="animation-delay:0.32s"><button type="button" class="b0004-faq-question" onclick="b0004FaqToggle(this)" aria-expanded="false"><span>هل أحتاج إلى معرفة برمجية للإعداد؟</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></button><div class="b0004-faq-answer"><div class="b0004-faq-answer-inner">لا. نتولى التهيئة والإعداد والنشر، وتستمر تحديثات المحتوى وإضافة الصفحات والوحدات ضمن الصيانة.</div></div></div><div class="b0004-faq-item" style="animation-delay:0.4s"><button type="button" class="b0004-faq-question" onclick="b0004FaqToggle(this)" aria-expanded="false"><span>هل يمكن نشر متجري بالعربية أيضًا؟</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></button><div class="b0004-faq-answer"><div class="b0004-faq-answer-inner">نعم. يمكن نشر قوالب المتاجر بالتركية والإنجليزية والعربية، وتُفتح الصفحات العربية بتخطيط من اليمين إلى اليسار (RTL).</div></div></div>
+    </div>
+  </div>
+</section>
+
+
+
+<script>
+  function b0004FaqToggle(btn) {
+    var item = btn.parentElement;
+    var isOpen = item.classList.contains("b0004-faq-open");
+    var list = item.parentElement.children;
+    var i;
+    for (i = 0; i < list.length; i++) {
+      list[i].classList.remove("b0004-faq-open");
+      var otherBtn = list[i].querySelector(".b0004-faq-question");
+      if (otherBtn) {
+        otherBtn.setAttribute("aria-expanded", "false");
+      }
+    }
+    if (!isOpen) {
+      item.classList.add("b0004-faq-open");
+      btn.setAttribute("aria-expanded", "true");
+    }
+  }
+</script>
+<section class="b0005-cta" data-stil="">
+  <div class="b0005-cta-container">
+    <div class="b0005-cta-content">
+      <h2 class="b0005-cta-title">اختر القالب المناسب لقطاعك</h2>
+      <p class="b0005-cta-desc">تصفّح العروض المباشرة واطلب ما يعجبك، ونتولى الباقي.</p>
+    </div>
+    <div class="b0005-cta-actions">
+      <a href="/ar/temalar/" class="b0005-cta-btn b0005-cta-btn-primary">
+        <span>تصفّح القوالب</span>
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+      </a>
+      <a href="/ar/iletisim/" class="b0005-cta-btn b0005-cta-btn-secondary">
+        <span>احصل على عرض</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+</div>
+  <div id="footer"><footer class="f0000-f9" role="contentinfo">
+  <div class="f0000-f9__main f0000-f9__main--c4">
+    <div class="f0000-f9__col f0000-f9__brand">
+      <a href="/ar/" class="f0000-f9__logo f0000-f9__logo--plate" aria-label="الصفحة الرئيسية - ويب ياپار">
+        <img src="/img/logo.png" alt="ويب ياپار Logo" loading="lazy" />
+      </a>
+      <p class="f0000-f9__about">منذ عام 2014 في غازي عنتاب: مواقع إلكترونية مؤسسية وتطبيقات للهاتف المحمول وبنية تجارة إلكترونية — سريعة وآمنة وقابلة للقياس.</p>
+    </div>
+    <nav class="f0000-f9__col f0000-f9__pages" aria-label="التنقل">
+      <h3 class="f0000-f9__title">الصفحات</h3>
+      <ul class="f0000-f9__list">
+        <li><a class="f0000-f9__link" href="/ar/">الصفحة الرئيسية</a></li><li><a class="f0000-f9__link" href="/ar/temalar/">القوالب</a></li><li><a class="f0000-f9__link" href="/ar/sektorler/">القطاعات</a></li><li><a class="f0000-f9__link" href="/ar/hizmetler/">الخدمات</a></li><li><a class="f0000-f9__link" href="/ar/fiyatlar/">الأسعار</a></li><li><a class="f0000-f9__link" href="/ar/hakkimizda/">الشركة</a></li><li><a class="f0000-f9__link" href="/ar/iletisim/">اتصل بنا</a></li><li><a class="f0000-f9__link" href="/ar/saas-web-sitesi/">موقع إلكتروني لبرنامج SaaS</a></li>
+      </ul>
+    </nav>
+    <div class="f0000-f9__col f0000-f9__contact"><h3 class="f0000-f9__title">اتصل بنا</h3><ul class="f0000-f9__list"><li><span class="material-symbols-outlined" aria-hidden="true">location_on</span><span>Gaziantep, Türkiye</span></li><li><span class="material-symbols-outlined" aria-hidden="true">call</span><a class="f0000-f9__link" href="tel:05316791014" dir="ltr">0531 679 10 14</a></li><li><span class="material-symbols-outlined" aria-hidden="true">mail</span><a class="f0000-f9__link" href="mailto:info@webyapar.com">info@webyapar.com</a></li></ul></div>
+    <div class="f0000-f9__col f0000-f9__social-col"><h3 class="f0000-f9__title">تابعنا</h3><div class="f0000-f9__social"><a class="f0000-f9__chip" href="https://www.instagram.com/webyapar" target="_blank" rel="noopener noreferrer">Instagram</a><a class="f0000-f9__chip" href="https://www.linkedin.com/company/webyapar" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div>
+  </div>
+  <div class="f0000-f9__bottom">
+    <p class="f0000-f9__rights">&copy; 2026 ويب ياپار. جميع الحقوق محفوظة.</p>
+    <ul class="f0000-f9__legal"><li><a class="f0000-f9__link" href="/ar/gizlilikpolitikasi/">سياسة الخصوصية</a></li><li><a class="f0000-f9__link" href="/ar/kisiselveriler/">البيانات الشخصية</a></li><li><a class="f0000-f9__link" href="/ar/yasaluyari/">إشعار قانوني</a></li></ul>
+    <nav class="wm-langbar" aria-label="محدد اللغة"><ul><li class="wm-lang-item"><a href="/tr/e-ticaret-sitesi-kurulumu/" hreflang="tr" lang="tr">TR</a></li><li class="wm-lang-item"><a href="/en/e-ticaret-sitesi-kurulumu/" hreflang="en" lang="en">EN</a></li><li class="wm-lang-item wm-lang-active"><a href="/ar/e-ticaret-sitesi-kurulumu/" hreflang="ar" lang="ar" aria-current="true">AR</a></li></ul></nav>
+  </div>
+</footer>
+<nav class="f0000-f9__bar" aria-label="Main menu"><a class="f0000-f9__bar-oge" href="/ar/"><span class="material-symbols-outlined" aria-hidden="true">home</span><span class="f0000-f9__bar-ad">الصفحة الرئيسية</span></a><a class="f0000-f9__bar-oge" href="/ar/temalar/"><span class="material-symbols-outlined" aria-hidden="true">menu_book</span><span class="f0000-f9__bar-ad">القوالب</span></a><a class="f0000-f9__bar-oge" href="/ar/sektorler/"><span class="material-symbols-outlined" aria-hidden="true">menu_book</span><span class="f0000-f9__bar-ad">القطاعات</span></a><a class="f0000-f9__bar-oge" href="/ar/hizmetler/"><span class="material-symbols-outlined" aria-hidden="true">menu_book</span><span class="f0000-f9__bar-ad">الخدمات</span></a><a class="f0000-f9__bar-oge" href="/ar/fiyatlar/"><span class="material-symbols-outlined" aria-hidden="true">menu_book</span><span class="f0000-f9__bar-ad">الأسعار</span></a></nav>
+
+<nav class="wm-yasal" aria-label="الشركة والشؤون القانونية" style="box-sizing:border-box;width:100%;max-width:100%;padding:12px 16px;background:var(--mx-site-bg, #FFFFFF);color:var(--mx-site-text, #f3f4f6);display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;justify-content:center;text-align:center;overflow-wrap:anywhere"><strong style="color:var(--mx-site-text, #f3f4f6)">الشركة والشؤون القانونية</strong><a href="/ar/misyon/" style="color:var(--mx-site-text, #f3f4f6);padding:6px 0;text-decoration:underline;min-width:0">المهمة</a><a href="/ar/vizyon/" style="color:var(--mx-site-text, #f3f4f6);padding:6px 0;text-decoration:underline;min-width:0">الرؤية</a><a href="/ar/kalitepolitikamiz/" style="color:var(--mx-site-text, #f3f4f6);padding:6px 0;text-decoration:underline;min-width:0">سياسة الجودة</a><a href="/ar/kullanicahaklari/" style="color:var(--mx-site-text, #f3f4f6);padding:6px 0;text-decoration:underline;min-width:0">حقوق المستخدم</a><a href="/ar/cerez-politikasi/" style="color:var(--mx-site-text, #f3f4f6);padding:6px 0;text-decoration:underline;min-width:0">سياسة ملفات تعريف الارتباط</a><a href="#" role="button" class="wm-cerez-tercih" data-mx-cerez-tercih style="color:var(--mx-site-text, #f3f4f6);padding:6px 0;text-decoration:underline;min-width:0">تفضيلات ملفات تعريف الارتباط</a></nav></div>
+
+  <script>(function(){try{var s=new URLSearchParams(location.search).get("tema");var N={"restoran":"Kervan Sofrası","klinik":"Berrak Tıp Merkezi","emlak":"Anka Gayrimenkul","sanayi":"Orvak Makina","dekor":"Meşe Ev","kuyumcu":"Zümra Kuyum","gida":"Yeşil Kervan","insaat":"Kalesu Yapı","guzellik":"Sedef Studio","portfolyo":"Deniz Altan","hukuk":"Kaya Hukuk Bürosu","otel":"Zeytinlik Butik Otel","otogaleri":"Anadolu Oto Galeri","ajans":"Pusula Ajans","egitim":"Bilgi Fidanı Okulları","spor":"Ritim Spor Merkezi","cicekci":"Gül Dalı Çiçekçilik","lojistik":"Anadolu Hat Lojistik","enerji":"Güneşhat Enerji","disticaret":"Pazar Köprüsü","yedekparca":"Dişli Oto Yedek Parça","arackiralama":"Yol Arkadaşı Rent a Car","ismakinesi":"Sarıkazan İş Makineleri","radyo":"Dalga FM","stk":"Yeşil Umut Derneği","haber":"Şehir Gündemi","moda":"Lâl Moda","elektronik":"Voltaj Elektronik","saas":"Akışpano"};if(!s||!N[s])return;var d=(document.documentElement.lang||"tr").slice(0,2);var M={tr:"Merhaba, “"+N[s]+"” temasını istiyorum.",en:"Hello, I would like the “"+N[s]+"” theme.",ar:"مرحبًا، أودّ الحصول على قالب «"+N[s]+"»."};var t=encodeURIComponent(M[d]||M.tr);var a=document.querySelectorAll('a[href^="https://wa.me/"]');for(var i=0;i<a.length;i++){a[i].href="https://wa.me/905316791014?text="+t;}}catch(e){}})();</script>
+
+  <script defer src="/src/swiper-bundle.min.js"></script>
+  <script defer src="/src/mx-ui.js?v=6dd431c7"></script>
+  <script defer src="/src/mx-store.js?v=f12466fe"></script>
+  <script defer type="text/javascript" src="/src/js.js?v=38e17ad0"></script>
+  <script defer src="/src/cookie.js?v=75b7e756"></script>
+
+</body>
+
+</html>

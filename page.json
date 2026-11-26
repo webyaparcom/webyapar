@@ -60,9 +60,9 @@
         "ar": "الخدمات"
       },
       "description": {
-        "tr": "Hazır tema, özel tasarım, e-ticaret kurulumu, yayın ve bakım hizmetleri.",
-        "en": "Ready-made themes, custom design, e-commerce setup, publishing and maintenance.",
-        "ar": "قوالب جاهزة وتصميم مخصّص وتركيب المتاجر والنشر والصيانة."
+        "tr": "Webyapar hizmetleri: 29 sektöre hazır tema, özel web tasarım, e-ticaret sitesi kurulumu, yayın ve bakım, mobil uygulama geliştirme. TR · EN · AR.",
+        "en": "Webyapar services: ready-made themes for 29 industries, custom web design, e-commerce setup, publishing and maintenance, mobile app development.",
+        "ar": "خدمات ويب ياپار: قوالب جاهزة لـ29 قطاعًا، وتصميم مواقع مخصّص، وإنشاء المتاجر الإلكترونية، والنشر والصيانة، وتطوير تطبيقات الجوال."
       },
       "path": "hizmetler",
       "icon": "build",
@@ -72,6 +72,7 @@
         "header": [],
         "body": [
           "juvx2v",
+          "hz5sss",
           "zzd4a6"
         ],
         "footer": []
@@ -1049,6 +1050,36 @@
         "footer": []
       },
       "index": 36
+    },
+    {
+      "id": "etk8kurl3m",
+      "name": {
+        "tr": "E-ticaret sitesi kurulumu",
+        "en": "E-commerce website setup",
+        "ar": "إنشاء متجر إلكتروني"
+      },
+      "description": {
+        "tr": "E-ticaret sitesi kurulumu: ürün vitrini, sepet, sipariş ve üyelik sayfaları; ödeme, kargo ve stok bağlantıları. 6 hazır mağaza teması ve canlı demo.",
+        "en": "E-commerce website setup: product showcase, cart, orders and account pages; payment, shipping and stock links. 6 ready store themes with live demos.",
+        "ar": "إنشاء متجر إلكتروني: واجهة المنتجات والسلة والطلبات وصفحات العضوية، وربط الدفع والشحن والمخزون. 6 قوالب متاجر جاهزة وعرض مباشر بثلاث لغات."
+      },
+      "path": "e-ticaret-sitesi-kurulumu",
+      "icon": "shopping_cart",
+      "category": "cai4evgziq",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "et1hro",
+          "et2kps",
+          "et3adm",
+          "et4tma",
+          "et5sss",
+          "zzd4a6"
+        ],
+        "footer": []
+      },
+      "index": 37
     }
   ],
   "desc": []

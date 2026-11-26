@@ -8,7 +8,7 @@ Web: https://webyapar.com/tr/ · Telefon: 0531 679 10 14 · E-posta: info@webyap
 - [Webyapar](https://webyapar.com/tr/): Webyapar: 29 sektör için hazır kurumsal, e-ticaret ve galeri web sitesi temaları.
 - [Temalar](https://webyapar.com/tr/temalar/): Kurumsal, e-ticaret ve galeri türünde 29 sektör teması; tür ve sektöre göre süzün, canlı demoyu deneyin.
 - [Sektörler](https://webyapar.com/tr/sektorler/): Restoran, klinik, emlak, sanayi, dekorasyon, kuyumcu, gıda, inşaat, güzellik ve portfolyo için hazır web sitesi temaları.
-- [Hizmetler](https://webyapar.com/tr/hizmetler/): Hazır tema, özel tasarım, e-ticaret kurulumu, yayın ve bakım hizmetleri.
+- [Hizmetler](https://webyapar.com/tr/hizmetler/): Webyapar hizmetleri: 29 sektöre hazır tema, özel web tasarım, e-ticaret sitesi kurulumu, yayın ve bakım, mobil uygulama geliştirme.
 - [Fiyatlar](https://webyapar.com/tr/fiyatlar/): Hazır tema, özel tasarım ve e-ticaret kurulumu için teklif al.
 - [Kurumsal](https://webyapar.com/tr/hakkimizda/): Webyapar kimligi, gizlilik ve yasal bilgilendirme.
 - [İletişim](https://webyapar.com/tr/iletisim/): Webyapar ile WhatsApp, telefon ya da e-posta üzerinden iletişime geçin.
@@ -42,6 +42,7 @@ Web: https://webyapar.com/tr/ · Telefon: 0531 679 10 14 · E-posta: info@webyap
 - [Klinik web sitesi](https://webyapar.com/tr/klinik-web-sitesi/): Branşlar, hekim tanıtımı ve randevu talebi güven veren, sakin bir tasarımda; hasta bilgilendirmesi açık ve anlaşılır.
 - [Restoran web sitesi](https://webyapar.com/tr/restoran-web-sitesi/): Menü, alerjen bilgisi, masa rezervasyonu ve şubeler tek yerde: misafirleriniz ne yiyeceğini ve nasıl yer ayırtacağını saniyeler içinde bulsun.
 - [Canlı demo](https://webyapar.com/tr/demo/): Temayı masaüstü, tablet ve mobil görünümde canlı deneyin.
+- [E-ticaret sitesi kurulumu](https://webyapar.com/tr/e-ticaret-sitesi-kurulumu/): E-ticaret sitesi kurulumu: ürün vitrini, sepet, sipariş ve üyelik sayfaları; ödeme, kargo ve stok bağlantıları.
 - [Misyon](https://webyapar.com/tr/misyon/): Misyon
 - [Hakkımızda](https://webyapar.com/tr/hakkimizda/): Webyapar; Matrix ve Webmaker ile tema, modul, e-ticaret kurulum ve ozel proje yonetimi sunar.
 - [Vizyon](https://webyapar.com/tr/vizyon/): Vizyon

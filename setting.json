@@ -4,7 +4,7 @@
   "description": {
     "tr": "Webyapar: 29 sektör için hazır kurumsal, e-ticaret ve galeri web sitesi temaları. Canlı demo, Türkçe · İngilizce · Arapça, mobil uyumlu.",
     "en": "Webyapar: ready-made corporate, e-commerce and gallery website themes for 29 industries. Live demos, Turkish · English · Arabic, mobile-ready.",
-    "ar": "ويب ياپار: قوالب مواقع جاهزة مؤسسية ومتاجر ومعارض لعشرة قطاعات، مع عروض مباشرة بالتركية والإنجليزية والعربية ومتوافقة مع الجوال."
+    "ar": "ويب ياپار: قوالب مواقع جاهزة مؤسسية ومتاجر ومعارض لـ29 قطاعًا، مع عروض مباشرة بالتركية والإنجليزية والعربية ومتوافقة مع الجوال."
   },
   "keyword": {
     "tr": "hazır web sitesi, web sitesi teması, e-ticaret sitesi, kurumsal web sitesi, Gaziantep",
@@ -46,7 +46,12 @@
   "colorScheme": "auto",
   "theme_color": "#CC1F1B",
   "seo": {
-    "noindex": false
+    "noindex": false,
+    "title": {
+      "tr": "Hazır web sitesi temaları ve e-ticaret kurulumu — Webyapar",
+      "en": "Ready-made website themes and e-commerce setup — Webyapar",
+      "ar": "قوالب مواقع جاهزة وإنشاء متاجر إلكترونية — ويب ياپار"
+    }
   },
   "cssTokens": {
     "--mx-radius-sm": "8px",

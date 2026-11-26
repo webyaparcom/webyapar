@@ -9,6 +9,10 @@ https://webyapar.com/tr/
 
 Webyapar: 29 sektör için hazır kurumsal, e-ticaret ve galeri web sitesi temaları. Canlı demo, Türkçe · İngilizce · Arapça, mobil uyumlu.
 
+Son eklenen tema · Yapı Market
+Yeni tema: Üçyol Yapı
+Üçyol Yapı Depoları: Konya’da üç şubeden çimento, demir, tuğla, yalıtım ve ince iş malzemesi; vinçli indirme ve şantiyeye teslim. Size en yakın depoyu bulun. Demo site; içerik kurgusaldır.
+Demoyu gör Bu temayı iste
 Hazır web sitesi temaları
 Sektörünüze hazır web sitesi — canlı deneyin
 29 sektör için tasarlanmış kurumsal, e-ticaret ve galeri temaları. Üç dilde (TR · EN · AR), mobil uyumlu; beğendiğinizi markanıza uyarlıyoruz.
@@ -21,70 +25,55 @@ Galeri ve tanıtım temaları
 Markanızı çerçevelenmiş işlerle anlatın
 Otel, ajans, mimarlık ve portfolyo için görsel ağırlıklı galeri temaları. Projelerinizi, mekânlarınızı ve ekibinizi ilk bakışta okunur kılın.
 Galeri temaları Teklif alın
-01 / 03 Kurumsal
+01 / 04 Yeni tema
 Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Restoran Kurumsal
-Kervan Sofrası
-Menü, alerjen bilgisi, galeri ve masa rezervasyonlu restoran sitesi.
+Son eklenen yapimarket Kurumsal
+Üçyol Yapı
+Üçyol Yapı Depoları: Konya’da üç şubeden çimento, demir, tuğla, yalıtım ve ince iş malzemesi; vinçli indirme ve şantiyeye teslim. Size en yakın depoyu bulun. Demo site; içerik kurgusaldır.
 Dahil olanlar
-Randevu
-QR menü
-Alerjen bilgisi
 Galeri
 Harita
-7 sayfa
+3 sayfa
 Demoyu gör Bu temayı iste
-Klinik Kurumsal
-Berrak Tıp Merkezi
-Hekim kartları, tedaviler ve randevu talebi olan sakin bir klinik sitesi.
+yapimarket Kurumsal
+Malta Yapı Market
+Malta Yapı Market: Ankara Yenimahalle’de boya, hırdavat, el aletleri, elektrik, tesisat ve bahçe ürünleri; kelimeyle reyon bulun, boya bütçesini hesaplayın. Demo site; içerik kurgusaldır.
 Dahil olanlar
-Randevu
-Galeri
 Harita
-7 sayfa
+4 sayfa
 Demoyu gör Bu temayı iste
-Dekorasyon E-ticaret
-Meşe Ev
-Sepet ve demo ödeme akışıyla uçtan uca denenebilen dekorasyon mağazası.
+oyun Kurumsal
+Fırıldak
+Fırıldak Oyun Evi: Eskişehir’de ailece oynanan bulmaca, kelime, renk ve ritim oyunları tasarlayan küçük mobil oyun stüdyosu. Demo site; içerik kurgusaldır.
 Dahil olanlar
-Randevu
-Sepet
-Demo ödeme
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+oyun Kurumsal
+Sekizbit
+Sekizbit Oyun Atölyesi: İzmir’de piksel sanatlı bulmaca, keşif ve platform oyunları geliştiren küçük bağımsız ekip; ses tasarımı ve oyun testi. Demo site; içerik kurgusaldır.
+Dahil olanlar
 Galeri
 Harita
 4 sayfa
 Demoyu gör Bu temayı iste
-Kuyumcu E-ticaret
-Zümra Kuyum
-Altın fiyat bandı, koleksiyonlar ve sepetli kuyumcu mağazası.
+otopark Kurumsal
+Dakika Park
+Dakika Park: Şehitkamil’de 7/24 açık otopark; süreyle orantılı tarife cetveli, saat eksenli yer ayırma ve KDV dahil kurgusal fiyatlar. Demo site.
 Dahil olanlar
 Randevu
-Sepet
-Demo ödeme
-Galeri
 Harita
-6 sayfa
+3 sayfa
 Demoyu gör Bu temayı iste
-İnşaat Galeri
-Kalesu Yapı
-Proje filtreli portföy, ilerleme galerisi ve teklif formu olan inşaat sitesi.
+otopark Kurumsal
+Halka Park
+Halka Park: İzmir’de Konak, Bornova ve Karşıyaka’da katlı otopark; kat kat doluluk, saatlik ve aylık tarife, abonelik. Demo site; görseller temsilîdir.
 Dahil olanlar
-Galeri
-Proje filtresi
 Harita
-10 sayfa
-Demoyu gör Bu temayı iste
-Portfolyo Galeri
-Deniz Altan
-Kategori filtreli galeri, paketler ve çekim rezervasyonlu fotoğrafçı portfolyosu.
-Dahil olanlar
-Randevu
-Galeri
-Harita
-7 sayfa
+3 sayfa
 Demoyu gör Bu temayı iste
 Eşleşen tema yok
 Aramanızı değiştirin ya da filtreleri temizleyin.
@@ -129,164 +118,1067 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
+Son eklenen Yapı Market Kurumsal
+Üçyol Yapı
+Üçyol Yapı Depoları: Konya’da üç şubeden çimento, demir, tuğla, yalıtım ve ince iş malzemesi; vinçli indirme ve şantiyeye teslim. Size en yakın depoyu bulun. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Yapı Market Kurumsal
+Malta Yapı Market
+Malta Yapı Market: Ankara Yenimahalle’de boya, hırdavat, el aletleri, elektrik, tesisat ve bahçe ürünleri; kelimeyle reyon bulun, boya bütçesini hesaplayın. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Oyun Stüdyosu Kurumsal
+Fırıldak
+Fırıldak Oyun Evi: Eskişehir’de ailece oynanan bulmaca, kelime, renk ve ritim oyunları tasarlayan küçük mobil oyun stüdyosu. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Oyun Stüdyosu Kurumsal
+Sekizbit
+Sekizbit Oyun Atölyesi: İzmir’de piksel sanatlı bulmaca, keşif ve platform oyunları geliştiren küçük bağımsız ekip; ses tasarımı ve oyun testi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Otopark Kurumsal
+Dakika Park
+Dakika Park: Şehitkamil’de 7/24 açık otopark; süreyle orantılı tarife cetveli, saat eksenli yer ayırma ve KDV dahil kurgusal fiyatlar. Demo site.
+Dahil olanlar
+Randevu
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Otopark Kurumsal
+Halka Park
+Halka Park: İzmir’de Konak, Bornova ve Karşıyaka’da katlı otopark; kat kat doluluk, saatlik ve aylık tarife, abonelik. Demo site; görseller temsilîdir.
+Dahil olanlar
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Müzik Stüdyosu Kurumsal
+Mızrap Akademi
+Mızrap Akademi: Gaziantep’te bağlama, klasik gitar, piyano, keman, davul ve şan dersleri. Haftalık programdan seans seçin; ilk deneme dersi ücretsiz, dönem sonunda sahne konseri. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Galeri
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Müzik Stüdyosu Kurumsal
+Revak Akustik
+Revak Akustik: Gaziantep’te taş revaklı avluda akustik konserler — ud, kanun, gitar ve vokal geceleri; hikâye galerisi, sıradaki konsere geri sayım ve yer ayırtma. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Yapı Kimyasalları Kurumsal
+Mürekkep Masası
+Mürekkep Masası (kurgusal): altı bağımsız köşe yazarının kolektifi; haftanın yazıları, yazar sütunları, söyleşi ve atölye daveti. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+4 sayfa
+Demoyu gör Bu temayı iste
+Yapı Kimyasalları Kurumsal
+Deniz Yalçıner
+Deniz Yalçıner (kurgusal): kent, dil ve gündelik hayat üzerine haftalık köşe yazıları; ay ay arşiv, kitaplar ve söyleşi daveti. Demo site; içerik kurgusaldır.
+3 sayfa
+Demoyu gör Bu temayı iste
+Baskı & Kartvizit Kurumsal
+Leyla Çınar
+Leyla Çınar’ın kişisel sitesi: haftalık köşe yazıları, deneme atölyeleri ve konuşmalar. Kurgusal demo; görseller temsilîdir.
+Dahil olanlar
+Galeri
+4 sayfa
+Demoyu gör Bu temayı iste
+Baskı & Kartvizit Kurumsal
+Emre Sayın
+Emre Sayın’ın kişisel kartvizit sitesi: ürün tasarımı, arayüz sadeleştirme ve tasarım mentorluğu. Kurgusal demo; görseller temsilîdir.
+Dahil olanlar
+Randevu
+2 sayfa
+Demoyu gör Bu temayı iste
+Ofis & Tedarik Kurumsal
+Kıyıbaşı
+Kıyıbaşı Belediyesi hizmet noktaları (kurgusal): canlı bekleme panosu, harita, e-sıra, randevu, ödeme takvimi ve dilekçe. Demo site; resmî bir kurum değildir.
+Dahil olanlar
+Randevu
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Ofis & Tedarik Kurumsal
+Sedirkent
+Sedirkent Belediyesi (kurgusal): e-hizmet dizini, birim rehberi, kent projeleri ve ödeme takvimi. Demo site; resmî bir kurum değildir, görseller temsilîdir.
+Dahil olanlar
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Fitness & Havuz Kurumsal
+Lagün Atölye
+Lagün Atölye: Bodrum’da villa ve butik otel havuzları için yenileme ve sezonluk bakım — taş kenar, mozaik, su dengesi ve pompa dairesi. Demo site; içerik kurgusaldır, görseller temsilîdir.
+Dahil olanlar
+Galeri
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Fitness & Havuz Kurumsal
+Kepçe Havuz
+Kepçe Havuz: havuz bakım paketinizi onay kutularıyla kurun, su yüzeyi alanına göre aylık bütçeyi görün, keşif randevusu ya da geri arama isteyin. Demo site; fiyatlar kurgusal, görseller temsilîdir.
+Dahil olanlar
+Randevu
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Girişim (SaaS) Kurumsal
+Adımlık
+Adımlık: şirket ekiplerini haftalık adım yarışmasıyla hareketlendiren mobil uygulama girişimi; takım skor tablosu, yarışma biçimleri ve 14 günlük pilot. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Girişim (SaaS) Kurumsal
+Kovan Sensör
+Kovan Sensör: arıcılar için kovan tartısı ve sıcaklık, nem, ses sensörü geliştiren Muğla merkezli tarım teknolojisi girişimi; kovanı açmadan durumunu telefonda gösterir. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Fuar & Etkinlik Kurumsal
+Bakırtepe Fuar Merkezi
+Bakırtepe Fuar Merkezi: dört kapalı salon, salon planından stand seçimi, katılımcı stand paketleri, ulaşım ve otopark. Sıradaki fuar: Antep Gıda & Baharat Fuarı, 9–12 Eylül 2027. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Fuar & Etkinlik Kurumsal
+Lonca Expo
+Lonca Expo: 15–18 Nisan 2027’de Gaziantep’te Ev & Yaşam Fuarı — mobilya, aydınlatma, ev tekstili ve akıllı ev; geri sayım, gün gün program ve biletler. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Burç & Danışmanlık Kurumsal
+Gök Defteri
+Gök Defteri: on iki burç için kısa notlar, yılın dört kapısı ve günün eğlenceli notu. Eğlence ve yorum amaçlıdır; kesin öngörü değildir. Demo site.
+Dahil olanlar
+Harita
+2 sayfa
+Demoyu gör Bu temayı iste
+Burç & Danışmanlık Kurumsal
+Ay Durağı
+Ay Durağı: burç çarkı sohbetleri, ay döngüsü atölyeleri ve yıldız gözlemi geceleri. Eğlence ve kişisel farkındalık amaçlıdır; kesin öngörü değildir. Demo site; görseller temsilîdir.
+Dahil olanlar
+Randevu
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Ar-Ge Kurumsal
+Tezgâh Ar-Ge
+Tezgâh Ar-Ge: Gebze’de gömülü yazılım (firmware) ve elektronik kartlar için doğrulama laboratuvarı; dayanım, ısı ve EMC ön tarama testleri, her koşu kayıtlı. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Ar-Ge Kurumsal
+Mercek Lab
+Mercek Lab: Urla, İzmir’de optik sensör, kamera kalibrasyonu ve görüntü işleme üzerine çalışan Ar-Ge laboratuvarı; her projeyi deney notu olarak yayımlar. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Ambalaj Kurumsal
+Kolibant
+Kolibant Paketleme: İzmir’de e-ticaret ürünleri için ölçüye göre koli, paketleme hattı ve anlaşmalı kargo teslimi. Koli ölçünüzü girin, desiyi görün. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Ambalaj Kurumsal
+Tabaka Ambalaj
+Tabaka Ambalaj: Bursa’da baskılı karton kutu, oluklu koli, etiket ve mağaza standı üretimi. Katalogdan seçin, siparişinizi takip edin. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Yüzme Kursu Kurumsal
+Pruva Kulvar
+Pruva Kulvar: Antalya Muratpaşa’da altı kulvarlı kapalı havuzda çocuk ve yetişkin yüzme dersleri; gün × saat ders tablosu, seviye merdiveni, tek seans ve abonelik biletleri. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Turizm & Konaklama Kurumsal
+Kayaev Göreme
+Kayaev Göreme: kayaya oyulmuş yedi odalı butik konak; albümler, gün planı, mevsim takvimi ve oda/deneyim rezervasyon talebi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Tarım Kurumsal
+Toprakbil
+Toprakbil Tarım: Çumra’da toprak analiz laboratuvarı ve sertifikalı tohum işleme. Numune takvimi, analiz parametreleri, parsel kayıtları. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Spa & Hamam Kurumsal
+Akçakum Tuz Spa
+Akçakum Tuz Spa: Bodrum’da tuz odası, hamam, köpük, kese ve yüz bakımı; hizmet sepetiyle randevu, süreleri önceden belli ritüeller. Demo site; görseller temsilîdir.
+Dahil olanlar
+Randevu
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Sanayi Kurumsal
+Eksen Redüktör
+Eksen Redüktör: Bursa’da helisel, konik-helisel, planet ve servo redüktör üretimi; her redüktör yük altında denenir. Eksen Defteri’nde ürün kuşakları, test standı ve saha keşfi. Demo site; rakamlar kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Radyoloji Kurumsal
+Lumen Radyoloji
+Lumen Radyoloji: Ankara Çankaya’da MR, tomografi, röntgen, ultrason, mamografi ve kemik yoğunluğu; rapor süresi, bekleme ve kalite kontrol sayılarını açıkça paylaşan görüntüleme merkezi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Masaj Kurumsal
+Kehribar Masaj
+Kehribar Masaj Odası: İzmir Alsancak’ta akşam saatlerine kadar açık, loş ışıklı masaj odası; dakikası belli ritüeller ve saat eksenli randevu. Demo site; Görseller temsilîdir; içerik ve fiyatlar kurgusaldır.
+Dahil olanlar
+Randevu
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Teknoloji Mağazası Kurumsal
+Kavşak Teknoloji
+Kavşak Teknoloji: Gaziantep’te üç şubeli teknoloji mağazası; dizüstü, ses, giyilebilir ve aksesuar. Size en yakın şubeyi bulun, yol tarifi alın, stok sorun. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Lokanta Kurumsal
+Üç Kapı Lokantası
+Üç Kapı Lokantası: Bursa’da üç şubeli ev yemeği lokantası; şube adresleri, günün kara tahtası, mevsim takvimi ve örnek fiyatlar. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Fırın & Şerbet Kurumsal
+Kese Kuruyemiş
+Kese Kuruyemiş: Kemeraltı’nda her sabah kavrulan fıstık, fındık, leblebi ve kabak çekirdeği; hazır keseler, gramla karışık ve WhatsApp’tan sipariş fişi. Demo site; fiyatlar kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Emlak Danışmanlığı Kurumsal
+Kademe Teras
+Kademe Teras Konutları: Konyaaltı’nda teraslı konut projesi — rakamlarla proje künyesi, yıl ekseninde inşaat takvimi, puanlı alıcı yorumları ve adım adım satın alma süreci. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Kebapçı Kurumsal
+Safran Kebap
+Safran Kebap: 1987'den beri Tahtani'de meşe kömürü ocakbaşı; kırk yılın hikâyesi, porsiyon tahtası ve telefonla masa ayırtma. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Gıda Kurumsal
+Kabukçu
+Kabukçu Kavurma Evi: Gaziantep’te Antep fıstığı, fındık, badem, leblebi ve kaju kavurma atölyesi. Toptan, otel-restoran, hediye kutusu ve etkinlik kavurma standı. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Gebelik & Doğum Kurumsal
+Fidan Gebelik Evi
+Fidan Gebelik Evi: İzmir Karşıyaka’da gebelik takibi, ultrason randevusu, doğuma hazırlık akşamları ve emzirme danışmanlığı; kırk haftayı hafta hafta anlatan rehber. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Dönerci Kurumsal
+Sarmal Döner
+Sarmal Döner: Şahinbey'de gündüz dürüm salonu; yaprak döner, dürüm ve tabaklar, canlı açık/kapalı levhası ve telefonla sipariş. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Dekorasyon Kurumsal
+Pervaz
+Pervaz Ev Defteri: Kadıköy’de dekorasyon stüdyosu ve ev dergisi — iki sayfalık oda hikâyeleri, odanın katmanları, haftalık takvim ve oda planından danışma. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Dans & Müzik Kursu Kurumsal
+Pist Dans
+Pist Dans Kolektifi: Kadıköy’de yetişkinler için lindy hop, salsa, kizomba, Arjantin tangosu ve çağdaş dans. Seviye merdiveni, haftalık ders tablosu ve ücretsiz deneme dersi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Çay Bahçesi Kurumsal
+İnce Belli
+İnce Belli: Moda’da tek salonlu çay evi; yamaçtan bardağa bir çayın yolculuğu, taze dem, ikramlar ve saat çarkıyla masa ayırtma. Demo site; içerik kurgusal, görseller temsilîdir.
+Dahil olanlar
+Randevu
+Galeri
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Butik Kurumsal
+Ardıç Butik
+Ardıç Butik: Şahinbey’de hazır giyim butiği; sezon kataloğu, beden cetveli, ücretsiz prova ve tadilat. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Banyo & Tadilat Kurumsal
+Duru Banyo
+Duru Banyo: Eskişehir’de banyo yenileme — üç adımlı teklif formu, haftalık iş takvimi, kat planına göre banyo tipi ve proje arşivi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Fırın Kurumsal
+Kabuk Baget
+Kabuk Baget: Şehitkamil'de taş fırın baget ve katman katman sandviç; yarım, tam ya da paylaşım boyu, gel-al saati WhatsApp'tan. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Galeri
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Ayakkabı Kurumsal
+Adımlık
+Adımlık: Gaziantep’te şehir ayakkabısı mağazası; sneaker, loafer, babet ve bot. Kombin destesi, taban katmanları ve numara kartı. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Yüzme Kursu Kurumsal
+Martı Yüzme Okulu
+Martı Yüzme Okulu: 4 yaştan yetişkine küçük gruplarla yüzme dersleri, haftalık seans tablosu ve çevrim içi kayıt talebi. Her seansta cankurtaran gözetimi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Turizm & Konaklama Kurumsal
+Seyyah Rota
+Seyyah Rota: Ayvalık’ta zeytinlikler arasında dokuz odalı taş konak ve rehberli köy rotaları. Gece aralığıyla rezervasyon talebi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Tarım Kurumsal
+Ova Birlik
+Ova Birlik Kooperatifi: Birecik’te 214 üretici ailenin fıstık, zeytin, bal, pekmez ve buğdayı. Mevsim takvimi, üyelik ve toplu satış. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Spa & Hamam Kurumsal
+Zeytinlik Spa
+Zeytinlik Hamam & Spa: Gaziantep’te taş hamam, kese-köpük, zeytinyağlı masaj ve yüz bakımı ritüelleri. En yakın boş saati seçin. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Sanayi Kurumsal
+Demkar Metal
+Demkar Metal: Kayseri’de sfero ve gri döküm, CNC işleme ve boyalı sevkiyat. Tarım makinesi, pompa ve vana üreticilerine seri parça. Demo site; rakamlar kurgusaldır.
+Dahil olanlar
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Radyoloji Kurumsal
+Kesit Radyoloji
+Kesit Radyoloji: Bursa Nilüfer’de MR, tomografi, röntgen, ultrason, mamografi ve kemik yoğunluğu ölçümü için randevulu görüntüleme; tetkik öncesi hazırlık rehberi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Masaj Kurumsal
+Nehir Masaj Evi
+Nehir Masaj Evi: Antalya Muratpaşa’da klasik, sıcak taş, aromaterapi ve ayak masajı; paketinizi seçin, gün ve saati çarktan belirleyin. Demo site; içerik ve fiyatlar kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Teknoloji Mağazası Kurumsal
+Voltaj Mağaza
+Voltaj Mağaza: dizüstü, ses, giyilebilir, güç ve oyun ürünleriyle teknoloji mağazası. Aradığınız ürünün reyonunu haritadan bulun, stok için yazın. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Lokanta Kurumsal
+Kazan Lokanta
+Kazan Lokanta: Gaziantep'te esnaf lokantası; her sabah yazılan günün tahtası, sakin saat grafiği ve aylık abonman kartı. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Fırın & Şerbet Kurumsal
+Kavurga
+Kavurga: Ankara Ulus’ta günde üç kez kavrulan kuruyemiş ve kuru meyve. Kavanozdan seçin, gramını tartın, kg fiyatını görün; PDF fiyat listesi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Emlak Danışmanlığı Kurumsal
+Çınarlı Bahçe
+Çınarlı Bahçe Konutları: Bursa Nilüfer’de dört bloklu, bahçe merkezli konut projesi. Kat ve daire seçimi, konum ve ulaşım. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Kebapçı Kurumsal
+Közhane
+Közhane: Gaziantep'te meşe kömürü ocakbaşı; kara tahta menü, ikiliden kalabalığa sofra setleri ve masa ayırtma. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Gıda Kurumsal
+Sofrana Antep
+Sofrana Antep: Gaziantep’te fıstık ezmesi, iç fıstık, pekmez, reçel, baklava, bal ve zeytinyağı üretimi. Toptan, otel-restoran ve özel etiket için ürün kataloğu. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Gebelik & Doğum Kurumsal
+Kumsal Gebe Okulu
+Kumsal Gebe Okulu: Eskişehir’de ebe liderliğinde doğuma hazırlık grupları, emzirme ve bebek bakımı oturumları; yüz yüze ya da görüntülü ön görüşme. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Dönerci Kurumsal
+Fener Döner
+Fener Döner: İncilipınar'da 04:00'e kadar açık yaprak döner büfesi; dürüm, yarım ekmek, porsiyon ve iskender, WhatsApp'tan sipariş. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Dekorasyon Kurumsal
+Kalem Stüdyo
+Kalem İç Mimarlık Stüdyosu: Ankara’da konut ve küçük ticari mekânlar için iç mimarlık, dekorasyon ve uygulama yönetimi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Galeri
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Dans & Müzik Kursu Kurumsal
+Kadife Dans
+Kadife Dans Stüdyosu: Gaziantep’te salsa, bachata, Arjantin tangosu, çağdaş dans, hip-hop ve çocuk balesi. Haftalık programdan seans seçin, ilk deneme dersi ücretsiz. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Çay Bahçesi Kurumsal
+Semaver Bahçeleri
+Semaver Bahçeleri: Rize’de sahilde, kale yamacında ve yaylada üç çay bahçesi. Mevsim bardağı takvimi, bahçe saatleri ve masaya semaver. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Butik Kurumsal
+Yaka Butik
+Yaka Butik: her sezon bir «sayı» gibi hazırlanan küçük koleksiyon, ölçüye göre prova ve terzi düzeltmesi. Sezon defterini indirin, provanızı mektupla isteyin. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Banyo & Tadilat Kurumsal
+Mozaik Banyo
+Mozaik Banyo Atölyesi: İzmir’de banyo ve ıslak hacim yenileme — çizim, su yalıtımı, seramik ve montaj tek atölyeden. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Galeri
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Fırın Kurumsal
+Somunhane
+Somunhane: Gaziantep’te taş fırın baget, sabah tabağı ve ofis kutusu. Tahtadaki fiyatlar, fırın sırası saatleri ve WhatsApp sipariş. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Ayakkabı Kurumsal
+Pençe Ayakkabı
+Pençe Ayakkabı: Gaziantep’te iki mağazada günlük, klasik ve yürüyüş ayakkabısı; numara cetveli, 14 gün numara değişimi ve deri bakım köşesi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Veteriner Kurumsal
+Patiyol Veteriner
+Patiyol Veteriner: Gaziantep’te üç şubede kedi, köpek ve küçük evcil hayvanlar için muayene, aşı, kısırlaştırma ve bakım. Size en yakın şubeyi bulun. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Oto galeri Kurumsal
+Selvi Otomotiv
+Selvi Otomotiv: ekspertiz raporlu ikinci el araç; ilan numarasıyla sorgu, takas değerleme ve ekspertiz–tramer–kasko sözlüğü. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Otel Kurumsal
+Begonvil Otel
+Begonvil Otel: Bozcaada’da begonvilli avlusu, havuzu ve zeytin bahçesiyle 18 odalı kurgusal ada oteli; odalar, konuk puanları ve konaklama talebi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Mobilya & Mutfak Kurumsal
+Ilgın Atölye
+Ilgın Atölye: ölçüye ısmarlama masa, kitaplık, gardırop ve TV ünitesi; malzemeyi birlikte seçer, haftalık takvimle üretiriz. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Mali Müşavirlik Kurumsal
+Mizan Mali Müşavirlik
+Mizan Mali Müşavirlik: beyanname, bordro, defter kayıtları ve şirket kuruluşu; beyanname takvimi ve ofis randevusu. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Proje filtresi
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Kuyumcu Kurumsal
+Lal Kuyum
+Lal Kuyum Atölyesi: bakırcılar çarşısında el işi altın; ölçüye yüzük, bilezik onarımı, altın ekspertizi ve bozdurma. Demo site; fiyatlar temsilîdir, içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Kuaför & Berber Kurumsal
+Ayna Atölye
+Ayna Atölye: kesim, renk, bakım ve tırnak; önce/sonra galerisi, hizmet sepetiyle randevu ve KDV dahil kurgusal fiyatlar. Demo site; görseller temsilîdir.
+Dahil olanlar
+Randevu
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Kolej Kurumsal
+Pusula Koleji
+Pusula Koleji: anaokulundan liseye ön başvuru, uyum haftaları ve kayıt kontrol listesi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Kargo & Dağıtım Kurumsal
+Durak Kargo
+Durak Kargo: size en yakın şube, nöbetçi şube ve gönderinin yolculuğu tek sayfada. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Kafe Kurumsal
+Çini Kahve
+Çini Kahve Durakları: kale altı, istasyon ve kampüste üç küçük kahve durağı; yolda içilecek filtre, espresso ve Türk kahvesi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Hukuk Kurumsal
+Sütun Hukuk
+Sütun Hukuk: ticaret, iş ve gayrimenkul hukukunda bilgilendirme ve ön görüşme; üç görüşme noktası. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Proje filtresi
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Fotoğraf Stüdyosu Kurumsal
+Mira Fotoğraf Evi
+Mira Fotoğraf Evi: portre, aile, ürün ve mekân fotoğrafı; tek sayfada çekim hikâyesi, albümler ve paketler. Demo site; görseller temsilîdir.
+Dahil olanlar
+Randevu
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Elektrik Kurumsal
+Amper Elektrik
+Amper Elektrik: tesisat, pano, topraklama, şarj ünitesi ve çatı GES bağlantısı; her işte ölçüm tutanağı. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Proje filtresi
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Poliklinik Kurumsal
+Erguvan Tıp Merkezi
+Erguvan Tıp Merkezi: dahiliye, kardiyoloji, çocuk ve kadın sağlığı, KBB ve laboratuvar; ölçülen bekleme ve sonuç süreleriyle randevulu muayene. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Ajans Kurumsal
+Lodos Ajans
+Lodos Ajans: kurumsal kimlik, ambalaj, kampanya ve kısa video işleri yapan kurgusal bir kreatif ajans; önce işler. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Veteriner Kurumsal
+Kumru Veteriner Kliniği
+Kumru Veteriner Kliniği: kedi ve köpekler için muayene, aşı takvimi ve kontrol randevuları. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Oto galeri Kurumsal
+Rota Otomotiv
+Rota Otomotiv: ekspertizli ikinci el araç ilanları; kasa, yakıt ve bütçeye göre süzün, takas ve ekspertiz randevusu alın. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Proje filtresi
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Otel Kurumsal
+Badem Taş Konak
+Badem Taş Konak: Datça’da badem ve zeytin ağaçları arasında 16 odalı taş konak; odalar, olanaklar ve konaklama talebi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Mobilya & Mutfak Kurumsal
+Kavak Ev
+Kavak Ev: oturma, yemek ve yatak odası koleksiyonları; üç showroomda dokunarak seçin, eve teslim ve kurulum dahil. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Mali Müşavirlik Kurumsal
+Vade Mali Ofis
+Vade Mali Ofis: muhasebe, beyanname, bordro ve şirket kuruluşu için ön görüşme ve teklif talebi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Kuyumcu Kurumsal
+Mihri Kuyum
+Mihri Kuyum: ayarı damgalı altın yüzük, kolye, bilezik ve küpe vitrini; fiyat için danışın, ölçü ayarı atölyede. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Kuaför & Berber Kurumsal
+Lina Saç Stüdyosu
+Lina Saç Stüdyosu: kesim, renk, örgü ve gelin saçı için çevrim içi randevu. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Proje filtresi
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Kolej Kurumsal
+Atlas Koleji
+Atlas Koleji: ortaokul ve lisede ders programı, kulüpler, akademik takvim ve ön kayıt. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Proje filtresi
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Kargo & Dağıtım Kurumsal
+Menzil Kargo
+Menzil Kargo: takip numarasıyla anlık durum, desi ile ücret hesabı ve adresten alım. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Kafe Kurumsal
+Telve Kahve Evi
+Telve Kahve Evi: Türk kahvesi, menengiç, demleme kahve, serpme kahvaltı ve fıstıklı tatlılar; üç şube. Demo site; içerik ve fiyatlar kurgusaldır.
+Dahil olanlar
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Hukuk Kurumsal
+Defne Hukuk
+Defne Hukuk: aile, miras ve gayrimenkul hukukunda bilgilendirme ve ön görüşme. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Fotoğraf Stüdyosu Kurumsal
+Tuz Atelier
+Tuz Atelier: siyah-beyaz portre, belgesel, natürmort ve manzara fotoğrafı; arşiv baskı. Demo site; görseller temsilîdir.
+Dahil olanlar
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Elektrik Kurumsal
+Faz Elektrik
+Faz Elektrik: arıza, pano, tesisat ve şarj ünitesi için üç adımda online teklif; 07:00–23:00 saha ekibi. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Poliklinik Kurumsal
+Nehir Aile Kliniği
+Nehir Aile Kliniği: aile hekimliği muayenesi, çocuk izlemi ve kronik hastalık takibi için çevrim içi randevu. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Ajans Kurumsal
+Ritim Kreatif
+Ritim Kreatif: marka stratejisi, kimlik, kampanya ve içerik üretimi yapan kurgusal bir editoryal ajans. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Proje filtresi
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Yüzme Kursu Kurumsal
+Dalga Yüzme
+Yüzme dersi.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Oto yedek parça Kurumsal
+Yeşil Vites Yedek Parça
+Yeşil Vites Yedek Parça: fren, filtre, motor ve süspansiyon parçaları; OEM ve eşdeğer etiketi, stok sorma, 14 gün iade. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Oto yedek parça Kurumsal
+Mavi Dingil Oto Parça
+Mavi Dingil Oto Parça: fren, filtre, motor ve süspansiyon parçaları; OEM ve eşdeğer parça açıkça etiketli, stok sorma. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Yapı Market Kurumsal
+Beton Market
+Malzeme ve ekipman.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Veteriner Kurumsal
+Pati Klinik
+Muayene ve aşı.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Turizm & Konaklama Kurumsal
+Otel Sahil
+Konaklama ve kahvaltı.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Tarım Kurumsal
+Doğa Tarım
+Üretim ve hasat.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Dernek Kurumsal
+Mavi Nehir Vakfı
+Mavi Nehir Vakfı: çevre ve fidan dikimi çalışmaları, gönüllülük ve şeffaf bağış bilgisi. (Demo site — gerçek bağış alınmaz)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Dernek Kurumsal
+Toprak Kökleri Derneği
+Toprak Kökleri Derneği: çevre ve fidan dikimi çalışmaları, gönüllülük ve şeffaf bağış bilgisi. (Demo site — gerçek bağış alınmaz)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Spor salonu Kurumsal
+Mor Salon Stüdyo
+Mor Salon Stüdyo: küçük grup dersleri, havuz, üyelik paketleri ve deneme dersi; üyelik koşulları açık. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Spor salonu Kurumsal
+Nabız Fitness Kulübü
+Nabız Fitness Kulübü: serbest ağırlık, grup dersleri, havuz, üyelik paketleri ve deneme dersi; üyelik koşulları açık. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Spa & Hamam Kurumsal
+Kayrak Spa
+Kayrak Spa: geleneksel hamam, masaj ve yüz bakımı.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Yazılım (SaaS) Kurumsal
+Düzkanban
+Düzkanban: ekipler için proje ve görev yönetimi yazılımı; özellikler, fiyatlar, veri güvenliği ve demo talebi. (Demo site — gerçek kayıt yoktur)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+8 sayfa
+Demoyu gör Bu temayı iste
+Yazılım (SaaS) Kurumsal
+Dalgaboard
+Dalgaboard: ekipler için proje ve görev yönetimi yazılımı; özellikler, fiyatlar, veri güvenliği ve demo talebi. (Demo site — gerçek kayıt yoktur)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+8 sayfa
+Demoyu gör Bu temayı iste
 Restoran Kurumsal
-Kervan Sofrası
-Menü, alerjen bilgisi, galeri ve masa rezervasyonlu restoran sitesi.
+Zeytindalı
+Zeytindalı: zeytin bahçesinde mevsim mutfağı; üreticisi adıyla yazılan menü, alerjen kartı ve çevrimiçi masa rezervasyonu. (Demo site)
 Dahil olanlar
 Randevu
 QR menü
 Alerjen bilgisi
 Galeri
 Harita
-7 sayfa
+6 sayfa
 Demoyu gör Bu temayı iste
-Klinik Kurumsal
-Berrak Tıp Merkezi
-Hekim kartları, tedaviler ve randevu talebi olan sakin bir klinik sitesi.
+Restoran Kurumsal
+Ateşhane
+Ateşhane: meşe közünde mangal ve taş fırın lezzetleri; alerjen kodlu menü ve çevrimiçi masa rezervasyonu. (Demo site)
 Dahil olanlar
 Randevu
-Galeri
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Emlak Kurumsal
-Anka Gayrimenkul
-Filtreli ilan listesi, danışmanlar ve değerleme talebi olan emlak sitesi.
-Dahil olanlar
-Randevu
-Galeri
-Proje filtresi
-Harita
-8 sayfa
-Demoyu gör Bu temayı iste
-Sanayi Kurumsal
-Orvak Makina
-Ürün grupları, kalite belgeleri, katalog ve teklif formu olan sanayi sitesi.
-Dahil olanlar
-Randevu
-Galeri
-Proje filtresi
-Harita
-9 sayfa
-Demoyu gör Bu temayı iste
-Dekorasyon E-ticaret
-Meşe Ev
-Sepet ve demo ödeme akışıyla uçtan uca denenebilen dekorasyon mağazası.
-Dahil olanlar
-Randevu
-Sepet
-Demo ödeme
-Galeri
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Kuyumcu E-ticaret
-Zümra Kuyum
-Altın fiyat bandı, koleksiyonlar ve sepetli kuyumcu mağazası.
-Dahil olanlar
-Randevu
-Sepet
-Demo ödeme
+QR menü
+Alerjen bilgisi
 Galeri
 Harita
 6 sayfa
 Demoyu gör Bu temayı iste
-Gıda E-ticaret
-Yeşil Kervan
-Kategori filtreli ürün listesi ve sepetli paketli gıda mağazası.
-Dahil olanlar
-Sepet
-Demo ödeme
-Galeri
-Proje filtresi
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-İnşaat Galeri
-Kalesu Yapı
-Proje filtreli portföy, ilerleme galerisi ve teklif formu olan inşaat sitesi.
+Radyoloji Kurumsal
+Net Görüntü
+Görüntüleme ve rapor.
 Dahil olanlar
 Galeri
-Proje filtresi
 Harita
-10 sayfa
+WhatsApp
+7 sayfa
 Demoyu gör Bu temayı iste
-Güzellik Galeri
-Sedef Studio
-Hizmet ve fiyat listesi, ekip, öncesi-sonrası ve online randevulu güzellik sitesi.
+Radyo Kurumsal
+Gece Frekansı
+Gece Frekansı: yayın akışı, programlar ve reklam talebi; künye ve lisans bilgileri açık. (Demo site — ses yayını yoktur)
 Dahil olanlar
 Randevu
 Galeri
 Harita
-10 sayfa
+6 sayfa
+Demoyu gör Bu temayı iste
+Radyo Kurumsal
+Mercan FM
+Mercan FM: yayın akışı, programlar ve reklam talebi; künye ve lisans bilgileri açık. (Demo site — ses yayını yoktur)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+6 sayfa
 Demoyu gör Bu temayı iste
 Portfolyo Galeri
-Deniz Altan
-Kategori filtreli galeri, paketler ve çekim rezervasyonlu fotoğrafçı portfolyosu.
+Gölge ve Işık
+Gölge ve Işık: Gaziantep merkezli kurgusal fotoğrafçı Nehir Kaya. Portre, sokak, mimari ve ürün fotoğrafçılığı; çekim paketleri ve çevrimiçi rezervasyon. (Demo site)
 Dahil olanlar
 Randevu
 Galeri
 Harita
 7 sayfa
 Demoyu gör Bu temayı iste
-Hukuk Kurumsal
-Kaya Hukuk Bürosu
-Çalışma alanları, ön görüşme talebi ve meslek kuralları sayfalı, reklam yasağına uygun hukuk bürosu sitesi.
+Portfolyo Galeri
+Atölye Mono
+Atölye Mono: Gaziantep merkezli kurgusal fotoğraf stüdyosu. Portre, sokak, mimari ve ürün fotoğrafçılığı; çekim paketleri ve çevrimiçi rezervasyon. (Demo site)
 Dahil olanlar
 Randevu
 Galeri
 Harita
 7 sayfa
 Demoyu gör Bu temayı iste
-Otel Kurumsal
-Zeytinlik Butik Otel
-Odalar, olanaklar, konaklama talebi ve iptal koşulları sayfalı butik otel sitesi.
+Oyun Stüdyosu Kurumsal
+Kare Studio
+Oyun ve 3D içerik.
 Dahil olanlar
-Randevu
 Galeri
 Harita
+WhatsApp
 7 sayfa
 Demoyu gör Bu temayı iste
-Oto galeri Kurumsal
-Anadolu Oto Galeri
-Filtreli araç ilanları, ekspertiz randevusu ve satış koşulları olan oto galeri sitesi.
+Otopark Kurumsal
+Park Nokta
+Otopark ve güvenlik.
 Dahil olanlar
-Randevu
 Galeri
-Proje filtresi
 Harita
+WhatsApp
 7 sayfa
 Demoyu gör Bu temayı iste
-Ajans Kurumsal
-Pusula Ajans
-Hizmetler, işler galerisi, ekip ve teklif talebi olan reklam ve dijital ajans sitesi.
+Müzik Stüdyosu Kurumsal
+Frekans Stüdyo
+Kayıt ve miksaj.
 Dahil olanlar
-Randevu
 Galeri
 Harita
-6 sayfa
+WhatsApp
+7 sayfa
 Demoyu gör Bu temayı iste
-Eğitim Kurumsal
-Bilgi Fidanı Okulları
-Kademeler, önkayıt görüşmesi, akademik takvim ve kurum bilgileri olan özel okul sitesi.
+Moda E-ticaret
+Yün Studio
+Yün Studio: keten, yün ve denim parçalarla zamansız giyim — kadın ve erkek koleksiyonları, 14 gün iade. (Demo site)
 Dahil olanlar
-Randevu
+Sepet
+Demo ödeme
+Harita
+2 sayfa
+Demoyu gör Bu temayı iste
+Moda E-ticaret
+Lale Atelier
+Lale Atelier: keten, yün ve denim parçalarla zamansız giyim — kadın ve erkek koleksiyonları, 14 gün iade. (Demo site)
+Dahil olanlar
+Sepet
+Demo ödeme
+Harita
+2 sayfa
+Demoyu gör Bu temayı iste
+Mobilya & Mutfak Kurumsal
+Masif Mobilya
+Mobilya ve mutfak.
+Dahil olanlar
 Galeri
 Harita
-8 sayfa
+WhatsApp
+7 sayfa
 Demoyu gör Bu temayı iste
-Spor salonu Kurumsal
-Ritim Spor Merkezi
-Ders programı, üyelik paketleri, üyelik koşulları ve deneme dersi randevusu olan spor salonu sitesi.
+Masaj Kurumsal
+Sedir Masaj
+Sedir Masaj: klasik, derin doku ve aromaterapi masajı; randevulu, sakin seanslar. (Demo site)
 Dahil olanlar
-Randevu
 Galeri
 Harita
-8 sayfa
+WhatsApp
+7 sayfa
 Demoyu gör Bu temayı iste
-Çiçekçi Kurumsal
-Gül Dalı Çiçekçilik
-Buketler, teslimat ve iade bilgisi ve sipariş talebi olan çiçekçi sitesi.
+Mali Müşavirlik Kurumsal
+Eksen Finans
+Muhasebe ve danışmanlık.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Teknoloji Mağazası Kurumsal
+Tekno Mağaza
+Cihaz ve aksesuar.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Lokanta Kurumsal
+Bahçe Lokanta
+Ev yemeği ve tatlı.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Lojistik Kurumsal
+Kervan Ekspres
+Kervan Ekspres: parsiyel ve komple nakliye, kargo-kurye, depolama ve evden eve taşıma; teklif talebi ve yetki belgeleri. (Demo site)
 Dahil olanlar
 Randevu
 Galeri
@@ -294,8 +1186,251 @@ Harita
 6 sayfa
 Demoyu gör Bu temayı iste
 Lojistik Kurumsal
-Anadolu Hat Lojistik
-Hizmetler, teklif talebi ve yetki belgeleri sayfalı lojistik ve nakliye sitesi.
+Yeşil Yol Lojistik
+Yeşil Yol Lojistik: yurt içi ve yurt dışı nakliye, depolama ve evden eve taşıma; teklif talebi ve yetki belgeleri. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Fırın & Şerbet Kurumsal
+Taze Ekmek
+Tuzlu hamur ve şerbet.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Kuaför & Berber Kurumsal
+Sakal & Saç
+Saç ve sakal işi.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Yapı Kimyasalları Kurumsal
+Kore Yapı
+Cephe ve kimya ürünü.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Emlak Danışmanlığı Kurumsal
+Emlak Danışman
+Satış ve kiralama.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Kolej Kurumsal
+Fen Koleji
+Ders ve deneme.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Klinik Kurumsal
+Mavi Yonca
+Mavi Yonca Aile Sağlığı: çocuk, aile hekimliği ve kadın sağlığı başta sekiz branş; randevu esaslı, erişilebilir bir merkez. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Klinik Kurumsal
+Nokta Tıp
+Nokta Tıp: sekiz branşta uzman hekim, randevu esaslı muayene ve erişilebilir bir merkez. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Kebapçı Kurumsal
+Kömür Kebap
+Izgara ve pide.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Baskı & Kartvizit Kurumsal
+Baskı Atölye
+Baskı ve kartvizit.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Kargo & Dağıtım Kurumsal
+Nakliye Kargo
+Kargo ve dağıtım.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Ofis & Tedarik Kurumsal
+Ekvit Ofis
+Ofis ve tedarik.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Kafe Kurumsal
+Kafe Nokta
+Kavrum kahve ve tatlı.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+İş makinesi Kurumsal
+Kızıl Vinç
+Kızıl Vinç: ekskavatör, vinç ve yükleyici kiralama; operatörlü hizmet, periyodik kontrollü ekipman. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+İş makinesi Kurumsal
+Demir Kule Makine
+Demir Kule Makine: ekskavatör, vinç ve yükleyici kiralama; operatörlü hizmet, periyodik kontrollü ekipman. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+İnşaat Galeri
+Sarnıç Yapı
+Sarnıç Yapı: konut ve ticari projeler, sözleşmeli teslim, daire tipi karşılaştırması ve aynı kadrajdan şantiye ilerlemesi. Görseller temsilidir. (Demo site)
+Dahil olanlar
+Galeri
+Proje filtresi
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+İnşaat Galeri
+Mavera Yapı
+Mavera Yapı: konut ve ticari projeler, sözleşmeli teslim tarihi, aylık şantiye ilerlemesi ve kat planları. Görseller temsilidir. (Demo site)
+Dahil olanlar
+Galeri
+Proje filtresi
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Fitness & Havuz Kurumsal
+Fit Havuz
+Fitness ve havuz.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Haber ve rehber Kurumsal
+Nokta Haber
+Nokta Haber: yerel haber ve şehir rehberi; künye ana sayfadan erişilir, her haberde yayın tarihi yer alır. (Demo site — haberler kurgusaldır)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+5 sayfa
+Demoyu gör Bu temayı iste
+Haber ve rehber Kurumsal
+Kent Sayfası
+Kent Sayfası: yerel haber ve şehir rehberi; künye ana sayfadan erişilir, her haberde yayın tarihi yer alır. (Demo site — haberler kurgusaldır)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Güzellik Galeri
+Lila Studio
+Lila Studio: saç, tırnak, cilt bakımı, makyaj ve masaj; KDV dahil fiyat listesi, uzman ve saat seçmeli online randevu, ön bilgilendirme. Yalnızca estetik amaçlı bakım. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Güzellik Galeri
+Nar Atölye
+Nar Atölye: saç, tırnak, cilt bakımı, makyaj ve masaj; KDV dahil fiyat listesi, uzman ve saat seçmeli online randevu, ön bilgilendirme. Yalnızca estetik amaçlı bakım. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Güzellik Galeri
+Ten Güzellik
+Cilt ve masaj bakımı.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Girişim (SaaS) Kurumsal
+Bulut Panel
+Ürün ve API.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Gebelik & Doğum Kurumsal
+Anne Kısım
+Gebelik ve doğum.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Fuar & Etkinlik Kurumsal
+Etkinlik Sahnesi
+Fuar ve etkinlik kurulumu.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Fotoğraf Stüdyosu Kurumsal
+Kare Fotoğraf
+Seans ve video.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Enerji Kurumsal
+Mavi Güneş Enerji
+Mavi Güneş Enerji: çatı GES, şarj istasyonu ve depolama ön etüdü, elektrik taahhüt; teklif talebi ve belgeler. (Demo site)
 Dahil olanlar
 Randevu
 Galeri
@@ -303,26 +1438,291 @@ Harita
 6 sayfa
 Demoyu gör Bu temayı iste
 Enerji Kurumsal
-Güneşhat Enerji
-Hizmetler, keşif randevusu ve belgeler sayfalı GES ve elektrik taahhüt sitesi.
+Volt Hat Enerji
+Volt Hat Enerji: GES kurulumu, elektrik taahhüt ve bakım-izleme; teklif talebi ve belgeler. (Demo site)
 Dahil olanlar
 Randevu
 Galeri
 Harita
 6 sayfa
 Demoyu gör Bu temayı iste
-Dış ticaret Kurumsal
-Pazar Köprüsü
-Ürün grupları, pazarlar, sertifikalar ve teklif talebi olan çok dilli dış ticaret sitesi.
+Emlak Kurumsal
+Yuva Nokta
+Yuva Nokta: ilk ev alıcısı ve kiracı dostu satılık-kiralık ilanlar; her ilanda yetki belgesi numarası, çevrimiçi gösterim randevusu. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Proje filtresi
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Emlak Kurumsal
+Kuzey Yaka
+Kuzey Yaka Gayrimenkul: seçkin satılık ve kiralık konut, villa, arsa ve işyeri portföyü; her ilanda yetki belgesi numarası. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Proje filtresi
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Elektronik E-ticaret
+Tekno Nokta
+Tekno Nokta: kulaklık, akıllı saat, bilgisayar ve aksesuarlar — 2 yıl garanti ve açık iade koşulları. (Demo site)
+Dahil olanlar
+Sepet
+Demo ödeme
+Harita
+2 sayfa
+Demoyu gör Bu temayı iste
+Elektronik E-ticaret
+VoltBazaar
+VoltBazaar: kulaklık, akıllı saat, bilgisayar ve aksesuarlar — 2 yıl garanti ve açık iade koşulları. (Demo site)
+Dahil olanlar
+Sepet
+Demo ödeme
+Harita
+2 sayfa
+Demoyu gör Bu temayı iste
+Elektrik Kurumsal
+Volt Elektrik
+Elektrik projesi ve tesisat.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Eğitim Kurumsal
+Ufuk Okulları
+Ufuk Okulları: anaokulundan liseye dört kademe, 12 kişilik sınıflar, önkayıt görüşmesi ve akademik takvim. (Demo site)
 Dahil olanlar
 Randevu
 Galeri
 Harita
 7 sayfa
 Demoyu gör Bu temayı iste
-Oto yedek parça Kurumsal
-Dişli Oto Yedek Parça
-Parça grupları, stok sorma ve garanti-iade sayfalı oto yedek parça sitesi.
+Eğitim Kurumsal
+Meşe Koleji
+Meşe Koleji: anaokulundan liseye küçük sınıflar, önkayıt görüşmesi ve akademik takvim. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Dönerci Kurumsal
+Fıçı Döner
+Fırın döner ve pide.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Poliklinik Kurumsal
+Aile Poliklinik
+Muayene ve test.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Dış ticaret Kurumsal
+Anka Trade
+Anka Trade: kuru gıda, tekstil ve ambalaj ihracatı; hedef pazarlar, sertifikalar ve üç dilde teklif talebi. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Dış ticaret Kurumsal
+Liman Global Ticaret
+Liman Global Ticaret: kuru gıda, tekstil ve ambalaj ihracatı; hedef pazarlar, sertifikalar ve teklif talebi. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Dans & Müzik Kursu Kurumsal
+Nota Dans
+Dans ve müzik dersi.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Çiçekçi Kurumsal
+Sarı Papatya Çiçekçilik
+Sarı Papatya Çiçekçilik: renkli buketler, aranjmanlar, düğün ve organizasyon çiçekleri; aynı gün teslimat talebi. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Çiçekçi Kurumsal
+Gülce Çiçek Evi
+Gülce Çiçek Evi: mevsimlik buketler, aranjmanlar, düğün ve organizasyon çiçekleri; aynı gün teslimat talebi. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Çay Bahçesi Kurumsal
+Çay Molası
+Demlik çay ve tatlı.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Butik Kurumsal
+Ipek Butik
+Özel dikim butik.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Burç & Danışmanlık Kurumsal
+Yıldız Köşkü
+Burç ve rüya danışmanlığı.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Banyo & Tadilat Kurumsal
+Krom Banyo
+Banyo ve mutfak tadilatı.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Fırın Kurumsal
+Altın Baget
+Sıcak ekmek ve tatlı fırını.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Ayakkabı Kurumsal
+Kadife Deri
+Deri ayakkabı ve aksesuar atölyesi.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Ar-Ge Kurumsal
+Vira Ar-Ge
+Donanım ve yazılım prototip geliştirme.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Araç kiralama Kurumsal
+Kuzey Rent
+Kuzey Rent: günlük ve uzun dönem araç kiralama, havalimanı teslim ve açık kiralama koşulları. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Proje filtresi
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Araç kiralama Kurumsal
+Rota Filo
+Rota Filo: günlük ve uzun dönem araç kiralama, havalimanı teslim ve açık kiralama koşulları. (Demo site)
+Dahil olanlar
+Randevu
+Galeri
+Proje filtresi
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Ambalaj Kurumsal
+Pakira Ambalaj
+Karton, cam ve plastik ambalaj üretimi.
+Dahil olanlar
+Galeri
+Harita
+WhatsApp
+7 sayfa
+Demoyu gör Bu temayı iste
+Yazılım (SaaS) Kurumsal
+Akışpano
+Özellikler, fiyatlar, demo talebi ve veri güvenliği sayfalı yazılım ürünü sitesi.
+Dahil olanlar
+Randevu
+Galeri
+Harita
+8 sayfa
+Demoyu gör Bu temayı iste
+Elektronik E-ticaret
+Voltaj Elektronik
+Sepet ve demo ödeme akışıyla uçtan uca denenebilen, 2 yıl garantili elektronik mağazası.
+Dahil olanlar
+Sepet
+Demo ödeme
+Harita
+2 sayfa
+Demoyu gör Bu temayı iste
+Moda E-ticaret
+Lâl Moda
+Sepet ve demo ödeme akışıyla uçtan uca denenebilen giyim ve aksesuar mağazası.
+Dahil olanlar
+Sepet
+Demo ödeme
+Harita
+2 sayfa
+Demoyu gör Bu temayı iste
+Haber ve rehber Kurumsal
+Şehir Gündemi
+Kategoriler, künye ve haber gönderimi olan yerel haber ve şehir rehberi sitesi.
+Dahil olanlar
+Randevu
+Galeri
+Harita
+6 sayfa
+Demoyu gör Bu temayı iste
+Dernek Kurumsal
+Yeşil Umut Derneği
+Faaliyetler, gönüllü formu, şeffaflık ve bağışçı hakları sayfalı dernek ve vakıf sitesi.
+Dahil olanlar
+Randevu
+Galeri
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+Radyo Kurumsal
+Dalga FM
+Programlar, yayın akışı, reklam talebi ve künye sayfalı yerel radyo sitesi (ses yayını yok).
+Dahil olanlar
+Randevu
+Galeri
+Harita
+7 sayfa
+Demoyu gör Bu temayı iste
+İş makinesi Kurumsal
+Sarıkazan İş Makineleri
+Makine parkı, keşif randevusu ve kiralama koşulları sayfalı iş makinesi ve vinç kiralama sitesi.
 Dahil olanlar
 Randevu
 Galeri
@@ -339,1038 +1739,27 @@ Proje filtresi
 Harita
 7 sayfa
 Demoyu gör Bu temayı iste
-İş makinesi Kurumsal
-Sarıkazan İş Makineleri
-Makine parkı, keşif randevusu ve kiralama koşulları sayfalı iş makinesi ve vinç kiralama sitesi.
+Oto yedek parça Kurumsal
+Dişli Oto Yedek Parça
+Parça grupları, stok sorma ve garanti-iade sayfalı oto yedek parça sitesi.
 Dahil olanlar
 Randevu
 Galeri
 Harita
 6 sayfa
-Demoyu gör Bu temayı iste
-Radyo Kurumsal
-Dalga FM
-Programlar, yayın akışı, reklam talebi ve künye sayfalı yerel radyo sitesi (ses yayını yok).
-Dahil olanlar
-Randevu
-Galeri
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Dernek Kurumsal
-Yeşil Umut Derneği
-Faaliyetler, gönüllü formu, şeffaflık ve bağışçı hakları sayfalı dernek ve vakıf sitesi.
-Dahil olanlar
-Randevu
-Galeri
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Haber ve rehber Kurumsal
-Şehir Gündemi
-Kategoriler, künye ve haber gönderimi olan yerel haber ve şehir rehberi sitesi.
-Dahil olanlar
-Randevu
-Galeri
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Moda E-ticaret
-Lâl Moda
-Sepet ve demo ödeme akışıyla uçtan uca denenebilen giyim ve aksesuar mağazası.
-Dahil olanlar
-Sepet
-Demo ödeme
-Harita
-2 sayfa
-Demoyu gör Bu temayı iste
-Elektronik E-ticaret
-Voltaj Elektronik
-Sepet ve demo ödeme akışıyla uçtan uca denenebilen, 2 yıl garantili elektronik mağazası.
-Dahil olanlar
-Sepet
-Demo ödeme
-Harita
-2 sayfa
-Demoyu gör Bu temayı iste
-Yazılım (SaaS) Kurumsal
-Akışpano
-Özellikler, fiyatlar, demo talebi ve veri güvenliği sayfalı yazılım ürünü sitesi.
-Dahil olanlar
-Randevu
-Galeri
-Harita
-8 sayfa
-Demoyu gör Bu temayı iste
-Ajans Kurumsal
-Ritim Kreatif
-Ritim Kreatif: marka stratejisi, kimlik, kampanya ve içerik üretimi yapan kurgusal bir editoryal ajans. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Proje filtresi
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Ajans Kurumsal
-Lodos Ajans
-Lodos Ajans: kurumsal kimlik, ambalaj, kampanya ve kısa video işleri yapan kurgusal bir kreatif ajans; önce işler. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-Ambalaj Kurumsal
-Pakira Ambalaj
-Karton, cam ve plastik ambalaj üretimi.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Ambalaj Kurumsal
-Tabaka Ambalaj
-Tabaka Ambalaj: Bursa’da baskılı karton kutu, oluklu koli, etiket ve mağaza standı üretimi. Katalogdan seçin, siparişinizi takip edin. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Ambalaj Kurumsal
-Kolibant
-Kolibant Paketleme: İzmir’de e-ticaret ürünleri için ölçüye göre koli, paketleme hattı ve anlaşmalı kargo teslimi. Koli ölçünüzü girin, desiyi görün. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Araç kiralama Kurumsal
-Rota Filo
-Rota Filo: günlük ve uzun dönem araç kiralama, havalimanı teslim ve açık kiralama koşulları. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Proje filtresi
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Araç kiralama Kurumsal
-Kuzey Rent
-Kuzey Rent: günlük ve uzun dönem araç kiralama, havalimanı teslim ve açık kiralama koşulları. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Proje filtresi
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Ar-Ge Kurumsal
-Vira Ar-Ge
-Donanım ve yazılım prototip geliştirme.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Ar-Ge Kurumsal
-Mercek Lab
-Mercek Lab: Urla, İzmir’de optik sensör, kamera kalibrasyonu ve görüntü işleme üzerine çalışan Ar-Ge laboratuvarı; her projeyi deney notu olarak yayımlar. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Ar-Ge Kurumsal
-Tezgâh Ar-Ge
-Tezgâh Ar-Ge: Gebze’de gömülü yazılım (firmware) ve elektronik kartlar için doğrulama laboratuvarı; dayanım, ısı ve EMC ön tarama testleri, her koşu kayıtlı. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Ayakkabı Kurumsal
-Kadife Deri
-Deri ayakkabı ve aksesuar atölyesi.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Ayakkabı Kurumsal
-Pençe Ayakkabı
-Pençe Ayakkabı: Gaziantep’te iki mağazada günlük, klasik ve yürüyüş ayakkabısı; numara cetveli, 14 gün numara değişimi ve deri bakım köşesi. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-Ayakkabı Kurumsal
-Adımlık
-Adımlık: Gaziantep’te şehir ayakkabısı mağazası; sneaker, loafer, babet ve bot. Kombin destesi, taban katmanları ve numara kartı. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-Fırın Kurumsal
-Altın Baget
-Sıcak ekmek ve tatlı fırını.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Fırın Kurumsal
-Somunhane
-Somunhane: Gaziantep’te taş fırın baget, sabah tabağı ve ofis kutusu. Tahtadaki fiyatlar, fırın sırası saatleri ve WhatsApp sipariş. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-Fırın Kurumsal
-Kabuk Baget
-Kabuk Baget: Şehitkamil'de taş fırın baget ve katman katman sandviç; yarım, tam ya da paylaşım boyu, gel-al saati WhatsApp'tan. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Galeri
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-Banyo & Tadilat Kurumsal
-Krom Banyo
-Banyo ve mutfak tadilatı.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Banyo & Tadilat Kurumsal
-Mozaik Banyo
-Mozaik Banyo Atölyesi: İzmir’de banyo ve ıslak hacim yenileme — çizim, su yalıtımı, seramik ve montaj tek atölyeden. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Galeri
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-Banyo & Tadilat Kurumsal
-Duru Banyo
-Duru Banyo: Eskişehir’de banyo yenileme — üç adımlı teklif formu, haftalık iş takvimi, kat planına göre banyo tipi ve proje arşivi. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Burç & Danışmanlık Kurumsal
-Yıldız Köşkü
-Burç ve rüya danışmanlığı.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Burç & Danışmanlık Kurumsal
-Ay Durağı
-Ay Durağı: burç çarkı sohbetleri, ay döngüsü atölyeleri ve yıldız gözlemi geceleri. Eğlence ve kişisel farkındalık amaçlıdır; kesin öngörü değildir. Demo site; görseller temsilîdir.
-Dahil olanlar
-Randevu
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Burç & Danışmanlık Kurumsal
-Gök Defteri
-Gök Defteri: on iki burç için kısa notlar, yılın dört kapısı ve günün eğlenceli notu. Eğlence ve yorum amaçlıdır; kesin öngörü değildir. Demo site.
-Dahil olanlar
-Harita
-2 sayfa
-Demoyu gör Bu temayı iste
-Butik Kurumsal
-Ipek Butik
-Özel dikim butik.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Butik Kurumsal
-Yaka Butik
-Yaka Butik: her sezon bir «sayı» gibi hazırlanan küçük koleksiyon, ölçüye göre prova ve terzi düzeltmesi. Sezon defterini indirin, provanızı mektupla isteyin. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Butik Kurumsal
-Ardıç Butik
-Ardıç Butik: Şahinbey’de hazır giyim butiği; sezon kataloğu, beden cetveli, ücretsiz prova ve tadilat. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Çay Bahçesi Kurumsal
-Çay Molası
-Demlik çay ve tatlı.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Çay Bahçesi Kurumsal
-Semaver Bahçeleri
-Semaver Bahçeleri: Rize’de sahilde, kale yamacında ve yaylada üç çay bahçesi. Mevsim bardağı takvimi, bahçe saatleri ve masaya semaver. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-Çay Bahçesi Kurumsal
-İnce Belli
-İnce Belli: Moda’da tek salonlu çay evi; yamaçtan bardağa bir çayın yolculuğu, taze dem, ikramlar ve saat çarkıyla masa ayırtma. Demo site; içerik kurgusal, görseller temsilîdir.
-Dahil olanlar
-Randevu
-Galeri
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Çiçekçi Kurumsal
-Gülce Çiçek Evi
-Gülce Çiçek Evi: mevsimlik buketler, aranjmanlar, düğün ve organizasyon çiçekleri; aynı gün teslimat talebi. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Çiçekçi Kurumsal
-Sarı Papatya Çiçekçilik
-Sarı Papatya Çiçekçilik: renkli buketler, aranjmanlar, düğün ve organizasyon çiçekleri; aynı gün teslimat talebi. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Dans & Müzik Kursu Kurumsal
-Nota Dans
-Dans ve müzik dersi.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Dans & Müzik Kursu Kurumsal
-Kadife Dans
-Kadife Dans Stüdyosu: Gaziantep’te salsa, bachata, Arjantin tangosu, çağdaş dans, hip-hop ve çocuk balesi. Haftalık programdan seans seçin, ilk deneme dersi ücretsiz. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Dans & Müzik Kursu Kurumsal
-Pist Dans
-Pist Dans Kolektifi: Kadıköy’de yetişkinler için lindy hop, salsa, kizomba, Arjantin tangosu ve çağdaş dans. Seviye merdiveni, haftalık ders tablosu ve ücretsiz deneme dersi. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Dekorasyon Kurumsal
-Kalem Stüdyo
-Kalem İç Mimarlık Stüdyosu: Ankara’da konut ve küçük ticari mekânlar için iç mimarlık, dekorasyon ve uygulama yönetimi. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Galeri
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-Dekorasyon Kurumsal
-Pervaz
-Pervaz Ev Defteri: Kadıköy’de dekorasyon stüdyosu ve ev dergisi — iki sayfalık oda hikâyeleri, odanın katmanları, haftalık takvim ve oda planından danışma. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-4 sayfa
 Demoyu gör Bu temayı iste
 Dış ticaret Kurumsal
-Liman Global Ticaret
-Liman Global Ticaret: kuru gıda, tekstil ve ambalaj ihracatı; hedef pazarlar, sertifikalar ve teklif talebi. (Demo site)
+Pazar Köprüsü
+Ürün grupları, pazarlar, sertifikalar ve teklif talebi olan çok dilli dış ticaret sitesi.
 Dahil olanlar
 Randevu
 Galeri
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Dış ticaret Kurumsal
-Anka Trade
-Anka Trade: kuru gıda, tekstil ve ambalaj ihracatı; hedef pazarlar, sertifikalar ve üç dilde teklif talebi. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Poliklinik Kurumsal
-Aile Poliklinik
-Muayene ve test.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Poliklinik Kurumsal
-Nehir Aile Kliniği
-Nehir Aile Kliniği: aile hekimliği muayenesi, çocuk izlemi ve kronik hastalık takibi için çevrim içi randevu. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Poliklinik Kurumsal
-Erguvan Tıp Merkezi
-Erguvan Tıp Merkezi: dahiliye, kardiyoloji, çocuk ve kadın sağlığı, KBB ve laboratuvar; ölçülen bekleme ve sonuç süreleriyle randevulu muayene. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Dönerci Kurumsal
-Fıçı Döner
-Fırın döner ve pide.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Dönerci Kurumsal
-Fener Döner
-Fener Döner: İncilipınar'da 04:00'e kadar açık yaprak döner büfesi; dürüm, yarım ekmek, porsiyon ve iskender, WhatsApp'tan sipariş. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Dönerci Kurumsal
-Sarmal Döner
-Sarmal Döner: Şahinbey'de gündüz dürüm salonu; yaprak döner, dürüm ve tabaklar, canlı açık/kapalı levhası ve telefonla sipariş. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Eğitim Kurumsal
-Meşe Koleji
-Meşe Koleji: anaokulundan liseye küçük sınıflar, önkayıt görüşmesi ve akademik takvim. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Eğitim Kurumsal
-Ufuk Okulları
-Ufuk Okulları: anaokulundan liseye dört kademe, 12 kişilik sınıflar, önkayıt görüşmesi ve akademik takvim. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Elektrik Kurumsal
-Volt Elektrik
-Elektrik projesi ve tesisat.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Elektrik Kurumsal
-Faz Elektrik
-Faz Elektrik: arıza, pano, tesisat ve şarj ünitesi için üç adımda online teklif; 07:00–23:00 saha ekibi. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Elektrik Kurumsal
-Amper Elektrik
-Amper Elektrik: tesisat, pano, topraklama, şarj ünitesi ve çatı GES bağlantısı; her işte ölçüm tutanağı. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Proje filtresi
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Elektronik E-ticaret
-VoltBazaar
-VoltBazaar: kulaklık, akıllı saat, bilgisayar ve aksesuarlar — 2 yıl garanti ve açık iade koşulları. (Demo site)
-Dahil olanlar
-Sepet
-Demo ödeme
-Harita
-2 sayfa
-Demoyu gör Bu temayı iste
-Elektronik E-ticaret
-Tekno Nokta
-Tekno Nokta: kulaklık, akıllı saat, bilgisayar ve aksesuarlar — 2 yıl garanti ve açık iade koşulları. (Demo site)
-Dahil olanlar
-Sepet
-Demo ödeme
-Harita
-2 sayfa
-Demoyu gör Bu temayı iste
-Emlak Kurumsal
-Kuzey Yaka
-Kuzey Yaka Gayrimenkul: seçkin satılık ve kiralık konut, villa, arsa ve işyeri portföyü; her ilanda yetki belgesi numarası. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Proje filtresi
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Emlak Kurumsal
-Yuva Nokta
-Yuva Nokta: ilk ev alıcısı ve kiracı dostu satılık-kiralık ilanlar; her ilanda yetki belgesi numarası, çevrimiçi gösterim randevusu. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Proje filtresi
 Harita
 7 sayfa
 Demoyu gör Bu temayı iste
 Enerji Kurumsal
-Volt Hat Enerji
-Volt Hat Enerji: GES kurulumu, elektrik taahhüt ve bakım-izleme; teklif talebi ve belgeler. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Enerji Kurumsal
-Mavi Güneş Enerji
-Mavi Güneş Enerji: çatı GES, şarj istasyonu ve depolama ön etüdü, elektrik taahhüt; teklif talebi ve belgeler. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Fotoğraf Stüdyosu Kurumsal
-Kare Fotoğraf
-Seans ve video.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Fotoğraf Stüdyosu Kurumsal
-Tuz Atelier
-Tuz Atelier: siyah-beyaz portre, belgesel, natürmort ve manzara fotoğrafı; arşiv baskı. Demo site; görseller temsilîdir.
-Dahil olanlar
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Fotoğraf Stüdyosu Kurumsal
-Mira Fotoğraf Evi
-Mira Fotoğraf Evi: portre, aile, ürün ve mekân fotoğrafı; tek sayfada çekim hikâyesi, albümler ve paketler. Demo site; görseller temsilîdir.
-Dahil olanlar
-Randevu
-Galeri
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Fuar & Etkinlik Kurumsal
-Etkinlik Sahnesi
-Fuar ve etkinlik kurulumu.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Fuar & Etkinlik Kurumsal
-Lonca Expo
-Lonca Expo: 15–18 Nisan 2027’de Gaziantep’te Ev & Yaşam Fuarı — mobilya, aydınlatma, ev tekstili ve akıllı ev; geri sayım, gün gün program ve biletler. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Fuar & Etkinlik Kurumsal
-Bakırtepe Fuar Merkezi
-Bakırtepe Fuar Merkezi: dört kapalı salon, salon planından stand seçimi, katılımcı stand paketleri, ulaşım ve otopark. Sıradaki fuar: Antep Gıda & Baharat Fuarı, 9–12 Eylül 2027. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Gebelik & Doğum Kurumsal
-Anne Kısım
-Gebelik ve doğum.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Gebelik & Doğum Kurumsal
-Kumsal Gebe Okulu
-Kumsal Gebe Okulu: Eskişehir’de ebe liderliğinde doğuma hazırlık grupları, emzirme ve bebek bakımı oturumları; yüz yüze ya da görüntülü ön görüşme. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Gebelik & Doğum Kurumsal
-Fidan Gebelik Evi
-Fidan Gebelik Evi: İzmir Karşıyaka’da gebelik takibi, ultrason randevusu, doğuma hazırlık akşamları ve emzirme danışmanlığı; kırk haftayı hafta hafta anlatan rehber. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Galeri
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Gıda Kurumsal
-Sofrana Antep
-Sofrana Antep: Gaziantep’te fıstık ezmesi, iç fıstık, pekmez, reçel, baklava, bal ve zeytinyağı üretimi. Toptan, otel-restoran ve özel etiket için ürün kataloğu. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Gıda Kurumsal
-Kabukçu
-Kabukçu Kavurma Evi: Gaziantep’te Antep fıstığı, fındık, badem, leblebi ve kaju kavurma atölyesi. Toptan, otel-restoran, hediye kutusu ve etkinlik kavurma standı. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Girişim (SaaS) Kurumsal
-Bulut Panel
-Ürün ve API.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Girişim (SaaS) Kurumsal
-Kovan Sensör
-Kovan Sensör: arıcılar için kovan tartısı ve sıcaklık, nem, ses sensörü geliştiren Muğla merkezli tarım teknolojisi girişimi; kovanı açmadan durumunu telefonda gösterir. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Girişim (SaaS) Kurumsal
-Adımlık
-Adımlık: şirket ekiplerini haftalık adım yarışmasıyla hareketlendiren mobil uygulama girişimi; takım skor tablosu, yarışma biçimleri ve 14 günlük pilot. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Güzellik Galeri
-Ten Güzellik
-Cilt ve masaj bakımı.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Güzellik Galeri
-Nar Atölye
-Nar Atölye: saç, tırnak, cilt bakımı, makyaj ve masaj; KDV dahil fiyat listesi, uzman ve saat seçmeli online randevu, ön bilgilendirme. Yalnızca estetik amaçlı bakım. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Güzellik Galeri
-Lila Studio
-Lila Studio: saç, tırnak, cilt bakımı, makyaj ve masaj; KDV dahil fiyat listesi, uzman ve saat seçmeli online randevu, ön bilgilendirme. Yalnızca estetik amaçlı bakım. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Haber ve rehber Kurumsal
-Kent Sayfası
-Kent Sayfası: yerel haber ve şehir rehberi; künye ana sayfadan erişilir, her haberde yayın tarihi yer alır. (Demo site — haberler kurgusaldır)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Haber ve rehber Kurumsal
-Nokta Haber
-Nokta Haber: yerel haber ve şehir rehberi; künye ana sayfadan erişilir, her haberde yayın tarihi yer alır. (Demo site — haberler kurgusaldır)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-Fitness & Havuz Kurumsal
-Fit Havuz
-Fitness ve havuz.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Fitness & Havuz Kurumsal
-Kepçe Havuz
-Kepçe Havuz: havuz bakım paketinizi onay kutularıyla kurun, su yüzeyi alanına göre aylık bütçeyi görün, keşif randevusu ya da geri arama isteyin. Demo site; fiyatlar kurgusal, görseller temsilîdir.
-Dahil olanlar
-Randevu
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Fitness & Havuz Kurumsal
-Lagün Atölye
-Lagün Atölye: Bodrum’da villa ve butik otel havuzları için yenileme ve sezonluk bakım — taş kenar, mozaik, su dengesi ve pompa dairesi. Demo site; içerik kurgusaldır, görseller temsilîdir.
-Dahil olanlar
-Galeri
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Hukuk Kurumsal
-Defne Hukuk
-Defne Hukuk: aile, miras ve gayrimenkul hukukunda bilgilendirme ve ön görüşme. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Hukuk Kurumsal
-Sütun Hukuk
-Sütun Hukuk: ticaret, iş ve gayrimenkul hukukunda bilgilendirme ve ön görüşme; üç görüşme noktası. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Proje filtresi
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-İnşaat Galeri
-Mavera Yapı
-Mavera Yapı: konut ve ticari projeler, sözleşmeli teslim tarihi, aylık şantiye ilerlemesi ve kat planları. Görseller temsilidir. (Demo site)
-Dahil olanlar
-Galeri
-Proje filtresi
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-İnşaat Galeri
-Sarnıç Yapı
-Sarnıç Yapı: konut ve ticari projeler, sözleşmeli teslim, daire tipi karşılaştırması ve aynı kadrajdan şantiye ilerlemesi. Görseller temsilidir. (Demo site)
-Dahil olanlar
-Galeri
-Proje filtresi
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-İş makinesi Kurumsal
-Demir Kule Makine
-Demir Kule Makine: ekskavatör, vinç ve yükleyici kiralama; operatörlü hizmet, periyodik kontrollü ekipman. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-İş makinesi Kurumsal
-Kızıl Vinç
-Kızıl Vinç: ekskavatör, vinç ve yükleyici kiralama; operatörlü hizmet, periyodik kontrollü ekipman. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Kafe Kurumsal
-Kafe Nokta
-Kavrum kahve ve tatlı.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Kafe Kurumsal
-Telve Kahve Evi
-Telve Kahve Evi: Türk kahvesi, menengiç, demleme kahve, serpme kahvaltı ve fıstıklı tatlılar; üç şube. Demo site; içerik ve fiyatlar kurgusaldır.
-Dahil olanlar
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Kafe Kurumsal
-Çini Kahve
-Çini Kahve Durakları: kale altı, istasyon ve kampüste üç küçük kahve durağı; yolda içilecek filtre, espresso ve Türk kahvesi. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Ofis & Tedarik Kurumsal
-Ekvit Ofis
-Ofis ve tedarik.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Ofis & Tedarik Kurumsal
-Sedirkent
-Sedirkent Belediyesi (kurgusal): e-hizmet dizini, birim rehberi, kent projeleri ve ödeme takvimi. Demo site; resmî bir kurum değildir, görseller temsilîdir.
-Dahil olanlar
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Ofis & Tedarik Kurumsal
-Kıyıbaşı
-Kıyıbaşı Belediyesi hizmet noktaları (kurgusal): canlı bekleme panosu, harita, e-sıra, randevu, ödeme takvimi ve dilekçe. Demo site; resmî bir kurum değildir.
-Dahil olanlar
-Randevu
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Kargo & Dağıtım Kurumsal
-Nakliye Kargo
-Kargo ve dağıtım.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Kargo & Dağıtım Kurumsal
-Menzil Kargo
-Menzil Kargo: takip numarasıyla anlık durum, desi ile ücret hesabı ve adresten alım. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Kargo & Dağıtım Kurumsal
-Durak Kargo
-Durak Kargo: size en yakın şube, nöbetçi şube ve gönderinin yolculuğu tek sayfada. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Baskı & Kartvizit Kurumsal
-Baskı Atölye
-Baskı ve kartvizit.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Baskı & Kartvizit Kurumsal
-Emre Sayın
-Emre Sayın’ın kişisel kartvizit sitesi: ürün tasarımı, arayüz sadeleştirme ve tasarım mentorluğu. Kurgusal demo; görseller temsilîdir.
-Dahil olanlar
-Randevu
-2 sayfa
-Demoyu gör Bu temayı iste
-Baskı & Kartvizit Kurumsal
-Leyla Çınar
-Leyla Çınar’ın kişisel sitesi: haftalık köşe yazıları, deneme atölyeleri ve konuşmalar. Kurgusal demo; görseller temsilîdir.
-Dahil olanlar
-Galeri
-4 sayfa
-Demoyu gör Bu temayı iste
-Kebapçı Kurumsal
-Kömür Kebap
-Izgara ve pide.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Kebapçı Kurumsal
-Közhane
-Közhane: Gaziantep'te meşe kömürü ocakbaşı; kara tahta menü, ikiliden kalabalığa sofra setleri ve masa ayırtma. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Kebapçı Kurumsal
-Safran Kebap
-Safran Kebap: 1987'den beri Tahtani'de meşe kömürü ocakbaşı; kırk yılın hikâyesi, porsiyon tahtası ve telefonla masa ayırtma. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Klinik Kurumsal
-Nokta Tıp
-Nokta Tıp: sekiz branşta uzman hekim, randevu esaslı muayene ve erişilebilir bir merkez. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Klinik Kurumsal
-Mavi Yonca
-Mavi Yonca Aile Sağlığı: çocuk, aile hekimliği ve kadın sağlığı başta sekiz branş; randevu esaslı, erişilebilir bir merkez. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Kolej Kurumsal
-Fen Koleji
-Ders ve deneme.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Kolej Kurumsal
-Atlas Koleji
-Atlas Koleji: ortaokul ve lisede ders programı, kulüpler, akademik takvim ve ön kayıt. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Proje filtresi
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Kolej Kurumsal
-Pusula Koleji
-Pusula Koleji: anaokulundan liseye ön başvuru, uyum haftaları ve kayıt kontrol listesi. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Emlak Danışmanlığı Kurumsal
-Emlak Danışman
-Satış ve kiralama.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Emlak Danışmanlığı Kurumsal
-Çınarlı Bahçe
-Çınarlı Bahçe Konutları: Bursa Nilüfer’de dört bloklu, bahçe merkezli konut projesi. Kat ve daire seçimi, konum ve ulaşım. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Emlak Danışmanlığı Kurumsal
-Kademe Teras
-Kademe Teras Konutları: Konyaaltı’nda teraslı konut projesi — rakamlarla proje künyesi, yıl ekseninde inşaat takvimi, puanlı alıcı yorumları ve adım adım satın alma süreci. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-Yapı Kimyasalları Kurumsal
-Kore Yapı
-Cephe ve kimya ürünü.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Yapı Kimyasalları Kurumsal
-Deniz Yalçıner
-Deniz Yalçıner (kurgusal): kent, dil ve gündelik hayat üzerine haftalık köşe yazıları; ay ay arşiv, kitaplar ve söyleşi daveti. Demo site; içerik kurgusaldır.
-3 sayfa
-Demoyu gör Bu temayı iste
-Yapı Kimyasalları Kurumsal
-Mürekkep Masası
-Mürekkep Masası (kurgusal): altı bağımsız köşe yazarının kolektifi; haftanın yazıları, yazar sütunları, söyleşi ve atölye daveti. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-4 sayfa
-Demoyu gör Bu temayı iste
-Kuaför & Berber Kurumsal
-Sakal & Saç
-Saç ve sakal işi.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Kuaför & Berber Kurumsal
-Lina Saç Stüdyosu
-Lina Saç Stüdyosu: kesim, renk, örgü ve gelin saçı için çevrim içi randevu. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Proje filtresi
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Kuaför & Berber Kurumsal
-Ayna Atölye
-Ayna Atölye: kesim, renk, bakım ve tırnak; önce/sonra galerisi, hizmet sepetiyle randevu ve KDV dahil kurgusal fiyatlar. Demo site; görseller temsilîdir.
-Dahil olanlar
-Randevu
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Kuyumcu Kurumsal
-Mihri Kuyum
-Mihri Kuyum: ayarı damgalı altın yüzük, kolye, bilezik ve küpe vitrini; fiyat için danışın, ölçü ayarı atölyede. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Kuyumcu Kurumsal
-Lal Kuyum
-Lal Kuyum Atölyesi: bakırcılar çarşısında el işi altın; ölçüye yüzük, bilezik onarımı, altın ekspertizi ve bozdurma. Demo site; fiyatlar temsilîdir, içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Fırın & Şerbet Kurumsal
-Taze Ekmek
-Tuzlu hamur ve şerbet.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Fırın & Şerbet Kurumsal
-Kavurga
-Kavurga: Ankara Ulus’ta günde üç kez kavrulan kuruyemiş ve kuru meyve. Kavanozdan seçin, gramını tartın, kg fiyatını görün; PDF fiyat listesi. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Fırın & Şerbet Kurumsal
-Kese Kuruyemiş
-Kese Kuruyemiş: Kemeraltı’nda her sabah kavrulan fıstık, fındık, leblebi ve kabak çekirdeği; hazır keseler, gramla karışık ve WhatsApp’tan sipariş fişi. Demo site; fiyatlar kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Lojistik Kurumsal
-Yeşil Yol Lojistik
-Yeşil Yol Lojistik: yurt içi ve yurt dışı nakliye, depolama ve evden eve taşıma; teklif talebi ve yetki belgeleri. (Demo site)
+Güneşhat Enerji
+Hizmetler, keşif randevusu ve belgeler sayfalı GES ve elektrik taahhüt sitesi.
 Dahil olanlar
 Randevu
 Galeri
@@ -1378,261 +1767,72 @@ Harita
 6 sayfa
 Demoyu gör Bu temayı iste
 Lojistik Kurumsal
-Kervan Ekspres
-Kervan Ekspres: parsiyel ve komple nakliye, kargo-kurye, depolama ve evden eve taşıma; teklif talebi ve yetki belgeleri. (Demo site)
+Anadolu Hat Lojistik
+Hizmetler, teklif talebi ve yetki belgeleri sayfalı lojistik ve nakliye sitesi.
 Dahil olanlar
 Randevu
 Galeri
 Harita
 6 sayfa
 Demoyu gör Bu temayı iste
-Lokanta Kurumsal
-Bahçe Lokanta
-Ev yemeği ve tatlı.
+Çiçekçi Kurumsal
+Gül Dalı Çiçekçilik
+Buketler, teslimat ve iade bilgisi ve sipariş talebi olan çiçekçi sitesi.
 Dahil olanlar
+Randevu
 Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Lokanta Kurumsal
-Kazan Lokanta
-Kazan Lokanta: Gaziantep'te esnaf lokantası; her sabah yazılan günün tahtası, sakin saat grafiği ve aylık abonman kartı. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Lokanta Kurumsal
-Üç Kapı Lokantası
-Üç Kapı Lokantası: Bursa’da üç şubeli ev yemeği lokantası; şube adresleri, günün kara tahtası, mevsim takvimi ve örnek fiyatlar. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Teknoloji Mağazası Kurumsal
-Tekno Mağaza
-Cihaz ve aksesuar.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Teknoloji Mağazası Kurumsal
-Voltaj Mağaza
-Voltaj Mağaza: dizüstü, ses, giyilebilir, güç ve oyun ürünleriyle teknoloji mağazası. Aradığınız ürünün reyonunu haritadan bulun, stok için yazın. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Teknoloji Mağazası Kurumsal
-Kavşak Teknoloji
-Kavşak Teknoloji: Gaziantep’te üç şubeli teknoloji mağazası; dizüstü, ses, giyilebilir ve aksesuar. Size en yakın şubeyi bulun, yol tarifi alın, stok sorun. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-Mali Müşavirlik Kurumsal
-Eksen Finans
-Muhasebe ve danışmanlık.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Mali Müşavirlik Kurumsal
-Vade Mali Ofis
-Vade Mali Ofis: muhasebe, beyanname, bordro ve şirket kuruluşu için ön görüşme ve teklif talebi. Demo site; içerik kurgusaldır.
-Dahil olanlar
 Harita
 6 sayfa
 Demoyu gör Bu temayı iste
-Mali Müşavirlik Kurumsal
-Mizan Mali Müşavirlik
-Mizan Mali Müşavirlik: beyanname, bordro, defter kayıtları ve şirket kuruluşu; beyanname takvimi ve ofis randevusu. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Proje filtresi
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-Masaj Kurumsal
-Sedir Masaj
-Sedir Masaj: klasik, derin doku ve aromaterapi masajı; randevulu, sakin seanslar. (Demo site)
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Masaj Kurumsal
-Nehir Masaj Evi
-Nehir Masaj Evi: Antalya Muratpaşa’da klasik, sıcak taş, aromaterapi ve ayak masajı; paketinizi seçin, gün ve saati çarktan belirleyin. Demo site; içerik ve fiyatlar kurgusaldır.
-Dahil olanlar
-Randevu
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-Masaj Kurumsal
-Kehribar Masaj
-Kehribar Masaj Odası: İzmir Alsancak’ta akşam saatlerine kadar açık, loş ışıklı masaj odası; dakikası belli ritüeller ve saat eksenli randevu. Demo site; Görseller temsilîdir; içerik ve fiyatlar kurgusaldır.
+Spor salonu Kurumsal
+Ritim Spor Merkezi
+Ders programı, üyelik paketleri, üyelik koşulları ve deneme dersi randevusu olan spor salonu sitesi.
 Dahil olanlar
 Randevu
 Galeri
 Harita
-4 sayfa
+8 sayfa
 Demoyu gör Bu temayı iste
-Mobilya & Mutfak Kurumsal
-Masif Mobilya
-Mobilya ve mutfak.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Mobilya & Mutfak Kurumsal
-Kavak Ev
-Kavak Ev: oturma, yemek ve yatak odası koleksiyonları; üç showroomda dokunarak seçin, eve teslim ve kurulum dahil. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Mobilya & Mutfak Kurumsal
-Ilgın Atölye
-Ilgın Atölye: ölçüye ısmarlama masa, kitaplık, gardırop ve TV ünitesi; malzemeyi birlikte seçer, haftalık takvimle üretiriz. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-Moda E-ticaret
-Lale Atelier
-Lale Atelier: keten, yün ve denim parçalarla zamansız giyim — kadın ve erkek koleksiyonları, 14 gün iade. (Demo site)
-Dahil olanlar
-Sepet
-Demo ödeme
-Harita
-2 sayfa
-Demoyu gör Bu temayı iste
-Moda E-ticaret
-Yün Studio
-Yün Studio: keten, yün ve denim parçalarla zamansız giyim — kadın ve erkek koleksiyonları, 14 gün iade. (Demo site)
-Dahil olanlar
-Sepet
-Demo ödeme
-Harita
-2 sayfa
-Demoyu gör Bu temayı iste
-Müzik Stüdyosu Kurumsal
-Frekans Stüdyo
-Kayıt ve miksaj.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Müzik Stüdyosu Kurumsal
-Revak Akustik
-Revak Akustik: Gaziantep’te taş revaklı avluda akustik konserler — ud, kanun, gitar ve vokal geceleri; hikâye galerisi, sıradaki konsere geri sayım ve yer ayırtma. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Müzik Stüdyosu Kurumsal
-Mızrap Akademi
-Mızrap Akademi: Gaziantep’te bağlama, klasik gitar, piyano, keman, davul ve şan dersleri. Haftalık programdan seans seçin; ilk deneme dersi ücretsiz, dönem sonunda sahne konseri. Demo site; içerik kurgusaldır.
+Eğitim Kurumsal
+Bilgi Fidanı Okulları
+Kademeler, önkayıt görüşmesi, akademik takvim ve kurum bilgileri olan özel okul sitesi.
 Dahil olanlar
 Randevu
 Galeri
 Harita
-3 sayfa
+8 sayfa
 Demoyu gör Bu temayı iste
-Otel Kurumsal
-Badem Taş Konak
-Badem Taş Konak: Datça’da badem ve zeytin ağaçları arasında 16 odalı taş konak; odalar, olanaklar ve konaklama talebi. Demo site; içerik kurgusaldır.
+Ajans Kurumsal
+Pusula Ajans
+Hizmetler, işler galerisi, ekip ve teklif talebi olan reklam ve dijital ajans sitesi.
 Dahil olanlar
 Randevu
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Otel Kurumsal
-Begonvil Otel
-Begonvil Otel: Bozcaada’da begonvilli avlusu, havuzu ve zeytin bahçesiyle 18 odalı kurgusal ada oteli; odalar, konuk puanları ve konaklama talebi. Demo site; içerik kurgusaldır.
-Dahil olanlar
 Galeri
-Harita
-5 sayfa
-Demoyu gör Bu temayı iste
-Oto galeri Kurumsal
-Rota Otomotiv
-Rota Otomotiv: ekspertizli ikinci el araç ilanları; kasa, yakıt ve bütçeye göre süzün, takas ve ekspertiz randevusu alın. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Proje filtresi
 Harita
 6 sayfa
 Demoyu gör Bu temayı iste
 Oto galeri Kurumsal
-Selvi Otomotiv
-Selvi Otomotiv: ekspertiz raporlu ikinci el araç; ilan numarasıyla sorgu, takas değerleme ve ekspertiz–tramer–kasko sözlüğü. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Otopark Kurumsal
-Park Nokta
-Otopark ve güvenlik.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Otopark Kurumsal
-Halka Park
-Halka Park: İzmir’de Konak, Bornova ve Karşıyaka’da katlı otopark; kat kat doluluk, saatlik ve aylık tarife, abonelik. Demo site; görseller temsilîdir.
-Dahil olanlar
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Otopark Kurumsal
-Dakika Park
-Dakika Park: Şehitkamil’de 7/24 açık otopark; süreyle orantılı tarife cetveli, saat eksenli yer ayırma ve KDV dahil kurgusal fiyatlar. Demo site.
+Anadolu Oto Galeri
+Filtreli araç ilanları, ekspertiz randevusu ve satış koşulları olan oto galeri sitesi.
 Dahil olanlar
 Randevu
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Oyun Stüdyosu Kurumsal
-Kare Studio
-Oyun ve 3D içerik.
-Dahil olanlar
 Galeri
+Proje filtresi
 Harita
-WhatsApp
 7 sayfa
 Demoyu gör Bu temayı iste
-Oyun Stüdyosu Kurumsal
-Sekizbit
-Sekizbit Oyun Atölyesi: İzmir’de piksel sanatlı bulmaca, keşif ve platform oyunları geliştiren küçük bağımsız ekip; ses tasarımı ve oyun testi. Demo site; içerik kurgusaldır.
+Otel Kurumsal
+Zeytinlik Butik Otel
+Odalar, olanaklar, konaklama talebi ve iptal koşulları sayfalı butik otel sitesi.
 Dahil olanlar
+Randevu
 Galeri
 Harita
-4 sayfa
+7 sayfa
 Demoyu gör Bu temayı iste
-Oyun Stüdyosu Kurumsal
-Fırıldak
-Fırıldak Oyun Evi: Eskişehir’de ailece oynanan bulmaca, kelime, renk ve ritim oyunları tasarlayan küçük mobil oyun stüdyosu. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Portfolyo Galeri
-Atölye Mono
-Atölye Mono: Gaziantep merkezli kurgusal fotoğraf stüdyosu. Portre, sokak, mimari ve ürün fotoğrafçılığı; çekim paketleri ve çevrimiçi rezervasyon. (Demo site)
+Hukuk Kurumsal
+Kaya Hukuk Bürosu
+Çalışma alanları, ön görüşme talebi ve meslek kuralları sayfalı, reklam yasağına uygun hukuk bürosu sitesi.
 Dahil olanlar
 Randevu
 Galeri
@@ -1640,315 +1840,104 @@ Harita
 7 sayfa
 Demoyu gör Bu temayı iste
 Portfolyo Galeri
-Gölge ve Işık
-Gölge ve Işık: Gaziantep merkezli kurgusal fotoğrafçı Nehir Kaya. Portre, sokak, mimari ve ürün fotoğrafçılığı; çekim paketleri ve çevrimiçi rezervasyon. (Demo site)
+Deniz Altan
+Kategori filtreli galeri, paketler ve çekim rezervasyonlu fotoğrafçı portfolyosu.
 Dahil olanlar
 Randevu
 Galeri
 Harita
 7 sayfa
 Demoyu gör Bu temayı iste
-Radyo Kurumsal
-Mercan FM
-Mercan FM: yayın akışı, programlar ve reklam talebi; künye ve lisans bilgileri açık. (Demo site — ses yayını yoktur)
+Güzellik Galeri
+Sedef Studio
+Hizmet ve fiyat listesi, ekip, öncesi-sonrası ve online randevulu güzellik sitesi.
 Dahil olanlar
 Randevu
 Galeri
 Harita
-6 sayfa
+10 sayfa
 Demoyu gör Bu temayı iste
-Radyo Kurumsal
-Gece Frekansı
-Gece Frekansı: yayın akışı, programlar ve reklam talebi; künye ve lisans bilgileri açık. (Demo site — ses yayını yoktur)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Radyoloji Kurumsal
-Net Görüntü
-Görüntüleme ve rapor.
+İnşaat Galeri
+Kalesu Yapı
+Proje filtreli portföy, ilerleme galerisi ve teklif formu olan inşaat sitesi.
 Dahil olanlar
 Galeri
+Proje filtresi
 Harita
-WhatsApp
-7 sayfa
+10 sayfa
 Demoyu gör Bu temayı iste
-Radyoloji Kurumsal
-Kesit Radyoloji
-Kesit Radyoloji: Bursa Nilüfer’de MR, tomografi, röntgen, ultrason, mamografi ve kemik yoğunluğu ölçümü için randevulu görüntüleme; tetkik öncesi hazırlık rehberi. Demo site; içerik kurgusaldır.
+Gıda E-ticaret
+Yeşil Kervan
+Kategori filtreli ürün listesi ve sepetli paketli gıda mağazası.
 Dahil olanlar
-Randevu
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Radyoloji Kurumsal
-Lumen Radyoloji
-Lumen Radyoloji: Ankara Çankaya’da MR, tomografi, röntgen, ultrason, mamografi ve kemik yoğunluğu; rapor süresi, bekleme ve kalite kontrol sayılarını açıkça paylaşan görüntüleme merkezi. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Restoran Kurumsal
-Ateşhane
-Ateşhane: meşe közünde mangal ve taş fırın lezzetleri; alerjen kodlu menü ve çevrimiçi masa rezervasyonu. (Demo site)
-Dahil olanlar
-Randevu
-QR menü
-Alerjen bilgisi
+Sepet
+Demo ödeme
 Galeri
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Restoran Kurumsal
-Zeytindalı
-Zeytindalı: zeytin bahçesinde mevsim mutfağı; üreticisi adıyla yazılan menü, alerjen kartı ve çevrimiçi masa rezervasyonu. (Demo site)
-Dahil olanlar
-Randevu
-QR menü
-Alerjen bilgisi
-Galeri
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Yazılım (SaaS) Kurumsal
-Dalgaboard
-Dalgaboard: ekipler için proje ve görev yönetimi yazılımı; özellikler, fiyatlar, veri güvenliği ve demo talebi. (Demo site — gerçek kayıt yoktur)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-8 sayfa
-Demoyu gör Bu temayı iste
-Yazılım (SaaS) Kurumsal
-Düzkanban
-Düzkanban: ekipler için proje ve görev yönetimi yazılımı; özellikler, fiyatlar, veri güvenliği ve demo talebi. (Demo site — gerçek kayıt yoktur)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-8 sayfa
-Demoyu gör Bu temayı iste
-Sanayi Kurumsal
-Demkar Metal
-Demkar Metal: Kayseri’de sfero ve gri döküm, CNC işleme ve boyalı sevkiyat. Tarım makinesi, pompa ve vana üreticilerine seri parça. Demo site; rakamlar kurgusaldır.
-Dahil olanlar
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Sanayi Kurumsal
-Eksen Redüktör
-Eksen Redüktör: Bursa’da helisel, konik-helisel, planet ve servo redüktör üretimi; her redüktör yük altında denenir. Eksen Defteri’nde ürün kuşakları, test standı ve saha keşfi. Demo site; rakamlar kurgusaldır.
-Dahil olanlar
-Randevu
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Spa & Hamam Kurumsal
-Kayrak Spa
-Kayrak Spa: geleneksel hamam, masaj ve yüz bakımı.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Spa & Hamam Kurumsal
-Zeytinlik Spa
-Zeytinlik Hamam & Spa: Gaziantep’te taş hamam, kese-köpük, zeytinyağlı masaj ve yüz bakımı ritüelleri. En yakın boş saati seçin. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Galeri
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Spa & Hamam Kurumsal
-Akçakum Tuz Spa
-Akçakum Tuz Spa: Bodrum’da tuz odası, hamam, köpük, kese ve yüz bakımı; hizmet sepetiyle randevu, süreleri önceden belli ritüeller. Demo site; görseller temsilîdir.
-Dahil olanlar
-Randevu
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Spor salonu Kurumsal
-Nabız Fitness Kulübü
-Nabız Fitness Kulübü: serbest ağırlık, grup dersleri, havuz, üyelik paketleri ve deneme dersi; üyelik koşulları açık. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Spor salonu Kurumsal
-Mor Salon Stüdyo
-Mor Salon Stüdyo: küçük grup dersleri, havuz, üyelik paketleri ve deneme dersi; üyelik koşulları açık. (Demo site)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Dernek Kurumsal
-Toprak Kökleri Derneği
-Toprak Kökleri Derneği: çevre ve fidan dikimi çalışmaları, gönüllülük ve şeffaf bağış bilgisi. (Demo site — gerçek bağış alınmaz)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Dernek Kurumsal
-Mavi Nehir Vakfı
-Mavi Nehir Vakfı: çevre ve fidan dikimi çalışmaları, gönüllülük ve şeffaf bağış bilgisi. (Demo site — gerçek bağış alınmaz)
-Dahil olanlar
-Randevu
-Galeri
-Harita
-7 sayfa
-Demoyu gör Bu temayı iste
-Tarım Kurumsal
-Doğa Tarım
-Üretim ve hasat.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Tarım Kurumsal
-Ova Birlik
-Ova Birlik Kooperatifi: Birecik’te 214 üretici ailenin fıstık, zeytin, bal, pekmez ve buğdayı. Mevsim takvimi, üyelik ve toplu satış. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Tarım Kurumsal
-Toprakbil
-Toprakbil Tarım: Çumra’da toprak analiz laboratuvarı ve sertifikalı tohum işleme. Numune takvimi, analiz parametreleri, parsel kayıtları. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
+Proje filtresi
 Harita
 5 sayfa
 Demoyu gör Bu temayı iste
-Turizm & Konaklama Kurumsal
-Otel Sahil
-Konaklama ve kahvaltı.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Turizm & Konaklama Kurumsal
-Seyyah Rota
-Seyyah Rota: Ayvalık’ta zeytinlikler arasında dokuz odalı taş konak ve rehberli köy rotaları. Gece aralığıyla rezervasyon talebi. Demo site; içerik kurgusaldır.
+Kuyumcu E-ticaret
+Zümra Kuyum
+Altın fiyat bandı, koleksiyonlar ve sepetli kuyumcu mağazası.
 Dahil olanlar
 Randevu
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Turizm & Konaklama Kurumsal
-Kayaev Göreme
-Kayaev Göreme: kayaya oyulmuş yedi odalı butik konak; albümler, gün planı, mevsim takvimi ve oda/deneyim rezervasyon talebi. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Galeri
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Veteriner Kurumsal
-Pati Klinik
-Muayene ve aşı.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Veteriner Kurumsal
-Kumru Veteriner Kliniği
-Kumru Veteriner Kliniği: kedi ve köpekler için muayene, aşı takvimi ve kontrol randevuları. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Veteriner Kurumsal
-Patiyol Veteriner
-Patiyol Veteriner: Gaziantep’te üç şubede kedi, köpek ve küçük evcil hayvanlar için muayene, aşı, kısırlaştırma ve bakım. Size en yakın şubeyi bulun. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Randevu
-Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Yapı Market Kurumsal
-Beton Market
-Malzeme ve ekipman.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
-7 sayfa
-Demoyu gör Bu temayı iste
-Yapı Market Kurumsal
-Malta Yapı Market
-Malta Yapı Market: Ankara Yenimahalle’de boya, hırdavat, el aletleri, elektrik, tesisat ve bahçe ürünleri; kelimeyle reyon bulun, boya bütçesini hesaplayın. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Yapı Market Kurumsal
-Üçyol Yapı
-Üçyol Yapı Depoları: Konya’da üç şubeden çimento, demir, tuğla, yalıtım ve ince iş malzemesi; vinçli indirme ve şantiyeye teslim. Size en yakın depoyu bulun. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Galeri
-Harita
-3 sayfa
-Demoyu gör Bu temayı iste
-Oto yedek parça Kurumsal
-Mavi Dingil Oto Parça
-Mavi Dingil Oto Parça: fren, filtre, motor ve süspansiyon parçaları; OEM ve eşdeğer parça açıkça etiketli, stok sorma. (Demo site)
-Dahil olanlar
-Randevu
+Sepet
+Demo ödeme
 Galeri
 Harita
 6 sayfa
 Demoyu gör Bu temayı iste
-Oto yedek parça Kurumsal
-Yeşil Vites Yedek Parça
-Yeşil Vites Yedek Parça: fren, filtre, motor ve süspansiyon parçaları; OEM ve eşdeğer etiketi, stok sorma, 14 gün iade. (Demo site)
+Dekorasyon E-ticaret
+Meşe Ev
+Sepet ve demo ödeme akışıyla uçtan uca denenebilen dekorasyon mağazası.
+Dahil olanlar
+Randevu
+Sepet
+Demo ödeme
+Galeri
+Harita
+4 sayfa
+Demoyu gör Bu temayı iste
+Sanayi Kurumsal
+Orvak Makina
+Ürün grupları, kalite belgeleri, katalog ve teklif formu olan sanayi sitesi.
+Dahil olanlar
+Randevu
+Galeri
+Proje filtresi
+Harita
+9 sayfa
+Demoyu gör Bu temayı iste
+Emlak Kurumsal
+Anka Gayrimenkul
+Filtreli ilan listesi, danışmanlar ve değerleme talebi olan emlak sitesi.
+Dahil olanlar
+Randevu
+Galeri
+Proje filtresi
+Harita
+8 sayfa
+Demoyu gör Bu temayı iste
+Klinik Kurumsal
+Berrak Tıp Merkezi
+Hekim kartları, tedaviler ve randevu talebi olan sakin bir klinik sitesi.
 Dahil olanlar
 Randevu
 Galeri
 Harita
-6 sayfa
-Demoyu gör Bu temayı iste
-Yüzme Kursu Kurumsal
-Dalga Yüzme
-Yüzme dersi.
-Dahil olanlar
-Galeri
-Harita
-WhatsApp
 7 sayfa
 Demoyu gör Bu temayı iste
-Yüzme Kursu Kurumsal
-Martı Yüzme Okulu
-Martı Yüzme Okulu: 4 yaştan yetişkine küçük gruplarla yüzme dersleri, haftalık seans tablosu ve çevrim içi kayıt talebi. Her seansta cankurtaran gözetimi. Demo site; içerik kurgusaldır.
+Restoran Kurumsal
+Kervan Sofrası
+Menü, alerjen bilgisi, galeri ve masa rezervasyonlu restoran sitesi.
 Dahil olanlar
 Randevu
+QR menü
+Alerjen bilgisi
+Galeri
 Harita
-4 sayfa
-Demoyu gör Bu temayı iste
-Yüzme Kursu Kurumsal
-Pruva Kulvar
-Pruva Kulvar: Antalya Muratpaşa’da altı kulvarlı kapalı havuzda çocuk ve yetişkin yüzme dersleri; gün × saat ders tablosu, seviye merdiveni, tek seans ve abonelik biletleri. Demo site; içerik kurgusaldır.
-Dahil olanlar
-Harita
-4 sayfa
+7 sayfa
 Demoyu gör Bu temayı iste
 Eşleşen tema yok
 Aramanızı değiştirin ya da filtreleri temizleyin.
@@ -2030,7 +2019,7 @@ Temaları gör Teklif al
 ## Hizmetler
 https://webyapar.com/tr/hizmetler/
 
-Hazır tema, özel tasarım, e-ticaret kurulumu, yayın ve bakım hizmetleri.
+Webyapar hizmetleri: 29 sektöre hazır tema, özel web tasarım, e-ticaret sitesi kurulumu, yayın ve bakım, mobil uygulama geliştirme.
 
 Hizmetler — Webyapar
 Web tasarım stüdyosu
@@ -2041,9 +2030,21 @@ Hazır tema
 Özel tasarım
 Referansınızdaki işi ya da markanızın dilinden yola çıkarak sıfırdan sayfa yapısı, modül ve görsel dil tasarlıyoruz. Hazır temaya sığmayan her detay — ürün vitrini, hizmet haritası, başvuru akışı — markanıza göre biçimlendirilir; sonuçta yalnızca size özgü bir web sitesi kalır.
 E-ticaret kurulumu
-Ürün kataloğu, sepet, sipariş ve müşteri hesaplarını tek çatı altında kurarız. Ödeme sağlayıcınızı, kargo entegrasyonunuzu ve stok akışınızı ihtiyacınıza göre bağlar; kampanya, indirim ve kupon kurgusu mağazanızın iş modeline göre ayarlanır.
+Ürün kataloğu, sepet, sipariş ve müşteri hesaplarını tek çatı altında kurarız. Ödeme sağlayıcınızı, kargo entegrasyonunuzu ve stok akışınızı ihtiyacınıza göre bağlar; kampanya, indirim ve kupon kurgusu mağazanızın iş modeline göre ayarlanır. Kurulum kapsamı ve süreci →
 Yayın ve bakım
 Alan adı bağlama, https, e-posta ve performans optimizasyonuyla sitenizi güvenle yayına alırız. İçerik güncellemeleri, yeni sayfa ve modül eklemeleri, yedekleme ve güvenlik taramaları düzenli bakım kapsamında sürer — siz işinize odaklanın, web sitenize biz bakarız.
+Mobil uygulama
+Kurumsal web sitesi ve e-ticaret mağazasının yanında, markanızı yansıtan ve sorunsuz çalışan mobil uygulamalar geliştiriyoruz. Tasarım, yazılım ve içerik aynı ekipte yürüdüğü için uygulama, web sitenizle aynı dili konuşur.
+SSS
+Hizmetler hakkında sık sorulanlar
+Hangi hizmetin size uygun olduğuna karar vermeden önce.
+Webyapar; kurumsal web siteleri, e-ticaret mağazaları ve mobil uygulamalar geliştiren bir dijital tasarım ve yazılım ekibidir. 29 sektör için hazır, üç dilli (TR · EN · AR) ve mobil uyumlu web sitesi temaları sunar; ihtiyaca göre özel web tasarım, e-ticaret sitesi kurulumu, yayın ve bakım hizmeti verir.
+Sektörünüze uygun bir tema varsa en hızlı yol hazır temadır: logo, renk ve metinleriniz uyarlanır, site mobil uyumlu ve üç dilli yayına alınır. Hazır temaya sığmayan bir sayfa yapısı, yeni modül ya da özgün görsel gerekiyorsa özel tasarım teklifi hazırlanır. Temaları Temalar sayfasında canlı demoyla deneyebilirsiniz.
+Ürün vitrini ve kategoriler, sepet ve sipariş akışı, üyelik ve adres sayfaları ile yasal sayfalar kurulur. Ödeme sağlayıcısı, kargo ve stok bağlantıları ihtiyacınıza göre ayrıca bağlanır. Ayrıntılar E-ticaret sitesi kurulumu sayfasında.
+Kapsam (sayfa, dil, e-ticaret, özel tasarım) fiyatı belirlediği için teklif ihtiyacınıza göre hazırlanır; e-ticaret kurulumunda teklif ürün sayısına göre verilir. Paketlerin kapsamı Fiyatlar sayfasındadır.
+Evet. Temalarımız Türkçe, İngilizce ve Arapça yayınlanır; Arapça sayfalar sağdan sola (RTL) düzende açılır. Bu site de üç dilde yayındadır: Arapça Hizmetler sayfası .
+Gaziantep merkezliyiz; çalışmalar çevrim içi yürüdüğü için Türkiye genelinde hizmet veriyoruz. Teklif için WhatsApp ya da info@webyapar.com adresinden yazabilir, 0531 679 10 14 numarasından ulaşabilirsiniz.
+Alan adı bağlama, https, e-posta ve performans ayarlarıyla site yayına alınır. İçerik güncellemeleri, yeni sayfa ve modül eklemeleri, yedekleme ve güvenlik taramaları düzenli bakım kapsamında sürer.
 Sektörünüze uygun temayı seçin
 Canlı demoları gezin, beğendiğinizi isteyin; kalanını biz hallederiz.
 Temaları gör Teklif al
@@ -2160,7 +2161,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Yazılım (SaaS) Kurumsal
+Son eklenen Yazılım (SaaS) Kurumsal
 Akışpano
 Özellikler, fiyatlar, demo talebi ve veri güvenliği sayfalı yazılım ürünü sitesi.
 Dahil olanlar
@@ -2202,7 +2203,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Elektronik E-ticaret
+Son eklenen Elektronik E-ticaret
 Voltaj Elektronik
 Sepet ve demo ödeme akışıyla uçtan uca denenebilen, 2 yıl garantili elektronik mağazası.
 Dahil olanlar
@@ -2244,7 +2245,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Moda E-ticaret
+Son eklenen Moda E-ticaret
 Lâl Moda
 Sepet ve demo ödeme akışıyla uçtan uca denenebilen giyim ve aksesuar mağazası.
 Dahil olanlar
@@ -2288,7 +2289,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Haber ve rehber Kurumsal
+Son eklenen Haber ve rehber Kurumsal
 Şehir Gündemi
 Kategoriler, künye ve haber gönderimi olan yerel haber ve şehir rehberi sitesi.
 Dahil olanlar
@@ -2334,7 +2335,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Dernek Kurumsal
+Son eklenen Dernek Kurumsal
 Yeşil Umut Derneği
 Faaliyetler, gönüllü formu, şeffaflık ve bağışçı hakları sayfalı dernek ve vakıf sitesi.
 Dahil olanlar
@@ -2380,7 +2381,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Radyo Kurumsal
+Son eklenen Radyo Kurumsal
 Dalga FM
 Programlar, yayın akışı, reklam talebi ve künye sayfalı yerel radyo sitesi (ses yayını yok).
 Dahil olanlar
@@ -2424,7 +2425,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-İş makinesi Kurumsal
+Son eklenen İş makinesi Kurumsal
 Sarıkazan İş Makineleri
 Makine parkı, keşif randevusu ve kiralama koşulları sayfalı iş makinesi ve vinç kiralama sitesi.
 Dahil olanlar
@@ -2470,7 +2471,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Araç kiralama Kurumsal
+Son eklenen Araç kiralama Kurumsal
 Yol Arkadaşı Rent a Car
 Filtreli kiralık araç listesi, rezervasyon talebi ve kiralama koşulları olan araç kiralama sitesi.
 Dahil olanlar
@@ -2515,7 +2516,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Oto yedek parça Kurumsal
+Son eklenen Oto yedek parça Kurumsal
 Dişli Oto Yedek Parça
 Parça grupları, stok sorma ve garanti-iade sayfalı oto yedek parça sitesi.
 Dahil olanlar
@@ -2561,7 +2562,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Dış ticaret Kurumsal
+Son eklenen Dış ticaret Kurumsal
 Pazar Köprüsü
 Ürün grupları, pazarlar, sertifikalar ve teklif talebi olan çok dilli dış ticaret sitesi.
 Dahil olanlar
@@ -2605,7 +2606,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Enerji Kurumsal
+Son eklenen Enerji Kurumsal
 Güneşhat Enerji
 Hizmetler, keşif randevusu ve belgeler sayfalı GES ve elektrik taahhüt sitesi.
 Dahil olanlar
@@ -2649,7 +2650,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Lojistik Kurumsal
+Son eklenen Lojistik Kurumsal
 Anadolu Hat Lojistik
 Hizmetler, teklif talebi ve yetki belgeleri sayfalı lojistik ve nakliye sitesi.
 Dahil olanlar
@@ -2693,7 +2694,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Çiçekçi Kurumsal
+Son eklenen Çiçekçi Kurumsal
 Gül Dalı Çiçekçilik
 Buketler, teslimat ve iade bilgisi ve sipariş talebi olan çiçekçi sitesi.
 Dahil olanlar
@@ -2739,7 +2740,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Spor salonu Kurumsal
+Son eklenen Spor salonu Kurumsal
 Ritim Spor Merkezi
 Ders programı, üyelik paketleri, üyelik koşulları ve deneme dersi randevusu olan spor salonu sitesi.
 Dahil olanlar
@@ -2785,7 +2786,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Eğitim Kurumsal
+Son eklenen Eğitim Kurumsal
 Bilgi Fidanı Okulları
 Kademeler, önkayıt görüşmesi, akademik takvim ve kurum bilgileri olan özel okul sitesi.
 Dahil olanlar
@@ -2829,7 +2830,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Ajans Kurumsal
+Son eklenen Ajans Kurumsal
 Pusula Ajans
 Hizmetler, işler galerisi, ekip ve teklif talebi olan reklam ve dijital ajans sitesi.
 Dahil olanlar
@@ -2875,7 +2876,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Oto galeri Kurumsal
+Son eklenen Oto galeri Kurumsal
 Anadolu Oto Galeri
 Filtreli araç ilanları, ekspertiz randevusu ve satış koşulları olan oto galeri sitesi.
 Dahil olanlar
@@ -2922,7 +2923,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Otel Kurumsal
+Son eklenen Otel Kurumsal
 Zeytinlik Butik Otel
 Odalar, olanaklar, konaklama talebi ve iptal koşulları sayfalı butik otel sitesi.
 Dahil olanlar
@@ -2968,7 +2969,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Hukuk Kurumsal
+Son eklenen Hukuk Kurumsal
 Kaya Hukuk Bürosu
 Çalışma alanları, ön görüşme talebi ve meslek kuralları sayfalı, reklam yasağına uygun hukuk bürosu sitesi.
 Dahil olanlar
@@ -3014,7 +3015,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Portfolyo Galeri
+Son eklenen Portfolyo Galeri
 Deniz Altan
 Kategori filtreli galeri, paketler ve çekim rezervasyonlu fotoğrafçı portfolyosu.
 Dahil olanlar
@@ -3060,7 +3061,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Güzellik Galeri
+Son eklenen Güzellik Galeri
 Sedef Studio
 Hizmet ve fiyat listesi, ekip, öncesi-sonrası ve online randevulu güzellik sitesi.
 Dahil olanlar
@@ -3106,7 +3107,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-İnşaat Galeri
+Son eklenen İnşaat Galeri
 Kalesu Yapı
 Proje filtreli portföy, ilerleme galerisi ve teklif formu olan inşaat sitesi.
 Dahil olanlar
@@ -3152,7 +3153,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Gıda E-ticaret
+Son eklenen Gıda E-ticaret
 Yeşil Kervan
 Kategori filtreli ürün listesi ve sepetli paketli gıda mağazası.
 Dahil olanlar
@@ -3200,7 +3201,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Kuyumcu E-ticaret
+Son eklenen Kuyumcu E-ticaret
 Zümra Kuyum
 Altın fiyat bandı, koleksiyonlar ve sepetli kuyumcu mağazası.
 Dahil olanlar
@@ -3248,7 +3249,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Dekorasyon E-ticaret
+Son eklenen Dekorasyon E-ticaret
 Meşe Ev
 Sepet ve demo ödeme akışıyla uçtan uca denenebilen dekorasyon mağazası.
 Dahil olanlar
@@ -3296,7 +3297,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Sanayi Kurumsal
+Son eklenen Sanayi Kurumsal
 Orvak Makina
 Ürün grupları, kalite belgeleri, katalog ve teklif formu olan sanayi sitesi.
 Dahil olanlar
@@ -3343,7 +3344,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Emlak Kurumsal
+Son eklenen Emlak Kurumsal
 Anka Gayrimenkul
 Filtreli ilan listesi, danışmanlar ve değerleme talebi olan emlak sitesi.
 Dahil olanlar
@@ -3390,7 +3391,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Klinik Kurumsal
+Son eklenen Klinik Kurumsal
 Berrak Tıp Merkezi
 Hekim kartları, tedaviler ve randevu talebi olan sakin bir klinik sitesi.
 Dahil olanlar
@@ -3436,7 +3437,7 @@ Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Restoran Kurumsal
+Son eklenen Restoran Kurumsal
 Kervan Sofrası
 Menü, alerjen bilgisi, galeri ve masa rezervasyonlu restoran sitesi.
 Dahil olanlar
@@ -3472,6 +3473,69 @@ Bu site çerçeve içinde gösterilmeye izin vermiyor ya da zamanında yanıt ve
 Yeni sekmede aç
 Gösterilecek tema yok.
 Önizleme görünmüyorsa demoyu yeni sekmede açın.
+
+---
+
+## E-ticaret sitesi kurulumu
+https://webyapar.com/tr/e-ticaret-sitesi-kurulumu/
+
+E-ticaret sitesi kurulumu: ürün vitrini, sepet, sipariş ve üyelik sayfaları; ödeme, kargo ve stok bağlantıları.
+
+Hizmet
+E-ticaret sitesi kurulumu
+Ürün vitrini, sepet, sipariş ve üyelik sayfaları hazır bir mağaza temasıyla kurulur; ödeme, kargo ve stok bağlantıları ihtiyacınıza göre eklenir. Türkçe · İngilizce · Arapça ve mobil uyumlu.
+Mağaza demolarını gör Teklif iste
+Kapsam
+Kurulumda neler var?
+E-ticaret kurulumu paketinin kapsamı; teklif ürün sayısına göre hazırlanır.
+Ürün vitrini ve kategoriler
+Ürün kataloğunuz kategorilere ayrılır; ürün sayfalarında görsel, açıklama ve fiyat alanları hazırdır.
+Sepet ve sipariş akışı
+Sepetten siparişe uçtan uca akış kurulur; kampanya, indirim ve kupon kurgusu mağazanızın iş modeline göre ayarlanır.
+Üyelik ve adres sayfaları
+Müşteri hesabı, adres ve sipariş geçmişi sayfaları mağazayla birlikte gelir.
+Ödeme, kargo ve stok
+Ödeme sağlayıcınız, kargo entegrasyonunuz ve stok akışınız ihtiyacınıza göre bağlanır; ödeme sağlayıcısı entegrasyonu ayrı kapsamdır.
+Yasal sayfalar ve üç dil
+Yasal sayfalar hazır gelir; mağaza Türkçe, İngilizce ve Arapça (sağdan sola) yayınlanabilir ve mobil uyumludur.
+Süreç
+Kurulum nasıl ilerler?
+Demodan yayına dört adım.
+1. Demoyu deneyin
+Mağaza temalarının canlı demosunda ürün listesi, sepet ve demo ödeme akışını uçtan uca deneyin. Demoda içerik kurgusaldır, ödeme alınmaz.
+2. Teklif isteyin
+Demodaki «Bu temayı iste» düğmesiyle ya da WhatsApp ve e-postayla ürün sayınızı ve ihtiyaçlarınızı yazın; teklif kapsama göre hazırlanır.
+3. Uyarlama ve kurulum
+Logo, marka renkleri ve metinleriniz temaya uygulanır; kategoriler, ürünler ve gereken ödeme, kargo, stok bağlantıları kurulur.
+4. Yayın ve bakım
+Alan adı ve https ile mağaza yayına alınır; içerik güncellemeleri, yedekleme ve güvenlik taramaları bakım kapsamında sürer.
+Hazır mağaza temaları
+Sektörünüze göre e-ticaret teması
+Her temanın sayfasında canlı demo ve kapsam bilgisi var.
+Elektronik e-ticaret sitesi
+Ses, giyilebilir ve bilgisayar ürünleri, sepet ve demo ödeme akışı; 2 yıl garanti ve iade koşulları açık. Temayı incele →
+Moda e-ticaret sitesi
+Giyim ve aksesuar vitrini, sepet ve demo ödeme akışı; iade ve iç giyim istisnası açık yazılı. Temayı incele →
+Gıda e-ticaret sitesi
+Kategori filtreli ürün listesi, içerik ve alerjen etiketi, sepet ve demo ödeme: paketli gıda satışı için hazır vitrin. Temayı incele →
+Kuyumcu e-ticaret sitesi
+Ürün vitrini, altın fiyat bandı, sepet ve demo ödeme: değerli ürünler için sade ve güven veren bir mağaza. Temayı incele →
+Dekorasyon e-ticaret sitesi
+Ürün vitrini, sepet ve ödeme akışıyla uçtan uca denenebilen statik mağaza; sepet tarayıcıda tutulur. Temayı incele →
+Oto yedek parça web sitesi
+Parça grupları, stok sorma ve garanti-iade bilgisi; OEM ve eşdeğer parça açıkça etiketli. Temayı incele →
+SSS
+E-ticaret kurulumu hakkında sorular
+Karar vermeden önce en çok sorulanlar.
+Vitrin, sepet, sipariş, üyelik ve yasal sayfalar hazır geldiği için mağaza sıfırdan tasarlanmaz; temayı satın almadan önce canlı demoda deneyebilir, yalnız marka ve ürün uyarlamasına odaklanırsınız. Tema yetmezse özel tasarımla genişletilir.
+Sektörünüze uygun ürün sayfası alanlarına (ör. elektronikte garanti ve iade, gıdada içerik ve alerjen, kuyumcuda altın fiyat bandı), sepet ve ödeme akışına, mobil görünüme ve ihtiyacınız olan dillere bakın. Bunların hepsini demoda deneyebilirsiniz.
+Evet, kurulum teklifle yapılır. Fiyat listesi henüz yayımlanmadı; teklif ürün sayısına ve kapsama (dil, özel tasarım, ödeme sağlayıcısı entegrasyonu) göre hazırlanır. Paket kapsamı Fiyatlar sayfasında.
+Temalar sayfasında türü «e-ticaret» seçin ya da yukarıdaki sektör temalarından birini açın; «Canlı demoyu gör» ile ürün listesi, sepet ve demo ödeme akışını deneyin. Demoda ödeme alınmaz, sepet tarayıcınızda tutulur.
+Hayır. Uyarlama, kurulum ve yayını biz yaparız; içerik güncellemeleri, yeni sayfa ve modül eklemeleri bakım kapsamında sürdürülür.
+Evet. Mağaza temaları Türkçe, İngilizce ve Arapça yayınlanabilir; Arapça sayfalar sağdan sola (RTL) düzende açılır.
+Sektörünüze uygun temayı seçin
+Canlı demoları gezin, beğendiğinizi isteyin; kalanını biz hallederiz.
+Temaları gör Teklif al
 
 ---
 

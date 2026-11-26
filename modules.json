@@ -20716,9 +20716,9 @@
             "ar": "إعداد التجارة الإلكترونية"
           },
           "description": {
-            "tr": "Ürün kataloğu, sepet, sipariş ve müşteri hesaplarını tek çatı altında kurarız. Ödeme sağlayıcınızı, kargo entegrasyonunuzu ve stok akışınızı ihtiyacınıza göre bağlar; kampanya, indirim ve kupon kurgusu mağazanızın iş modeline göre ayarlanır.",
-            "en": "We build your product catalogue, cart, orders and customer accounts under one roof. We connect your payment provider, shipping and inventory flow as needed; promotions and coupons are tuned to your store's model.",
-            "ar": "نُجهّز كتالوج المنتجات والسلة والطلبات وحسابات العملاء تحت سقف واحد، ونربط مزود الدفع والشحن والمخزون حسب احتياجك، مع ضبط العروض والخصومات."
+            "tr": "Ürün kataloğu, sepet, sipariş ve müşteri hesaplarını tek çatı altında kurarız. Ödeme sağlayıcınızı, kargo entegrasyonunuzu ve stok akışınızı ihtiyacınıza göre bağlar; kampanya, indirim ve kupon kurgusu mağazanızın iş modeline göre ayarlanır. <a href=\"/tr/e-ticaret-sitesi-kurulumu/\">Kurulum kapsamı ve süreci →</a>",
+            "en": "We build your product catalogue, cart, orders and customer accounts under one roof. We connect your payment provider, shipping and inventory flow as needed; promotions and coupons are tuned to your store's model. <a href=\"/en/e-ticaret-sitesi-kurulumu/\">Setup scope and process →</a>",
+            "ar": "نُجهّز كتالوج المنتجات والسلة والطلبات وحسابات العملاء تحت سقف واحد، ونربط مزود الدفع والشحن والمخزون حسب احتياجك، مع ضبط العروض والخصومات. <a href=\"/ar/e-ticaret-sitesi-kurulumu/\">نطاق الإعداد ومراحله ←</a>"
           }
         },
         {
@@ -20732,6 +20732,19 @@
             "tr": "Alan adı bağlama, https, e-posta ve performans optimizasyonuyla sitenizi güvenle yayına alırız. İçerik güncellemeleri, yeni sayfa ve modül eklemeleri, yedekleme ve güvenlik taramaları düzenli bakım kapsamında sürer — siz işinize odaklanın, web sitenize biz bakarız.",
             "en": "We take your site live safely with domain binding, https, e-mail and performance optimisation. Content updates, new pages and modules, backups and security scans continue under regular maintenance — you focus on your business, we look after your site.",
             "ar": "ننشر موقعك بأمان مع ربط النطاق و https والبريد وتحسين الأداء، وتستمر التحديثات والاحتياطي والنظرة الأمنية ضمن الصيانة الدورية."
+          }
+        },
+        {
+          "icon": "smartphone",
+          "name": {
+            "tr": "Mobil uygulama",
+            "en": "Mobile app",
+            "ar": "تطبيق الجوال"
+          },
+          "description": {
+            "tr": "Kurumsal web sitesi ve e-ticaret mağazasının yanında, markanızı yansıtan ve sorunsuz çalışan mobil uygulamalar geliştiriyoruz. Tasarım, yazılım ve içerik aynı ekipte yürüdüğü için uygulama, web sitenizle aynı dili konuşur.",
+            "en": "Alongside corporate websites and online stores, we develop mobile apps that reflect your brand and run smoothly. Design, software and content are handled by one team, so the app speaks the same language as your website.",
+            "ar": "إلى جانب المواقع المؤسسية والمتاجر الإلكترونية، نطوّر تطبيقات جوال تعكس علامتك التجارية وتعمل بسلاسة. ويتولى فريق واحد التصميم والبرمجة والمحتوى، فيتحدث التطبيق بلغة موقعك نفسها."
           }
         }
       ],
@@ -36116,6 +36129,614 @@
       "path": "sektor-vitrin",
       "local": "body",
       "index": 146
+    },
+    {
+      "name": "SSS Akordeon 1",
+      "desing": {
+        "max": "900px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "badge": {
+          "tr": "SSS",
+          "en": "FAQ",
+          "ar": "الأسئلة الشائعة"
+        },
+        "title": {
+          "tr": "Hizmetler hakkında sık sorulanlar",
+          "en": "Frequently asked about our services",
+          "ar": "أسئلة شائعة عن خدماتنا"
+        },
+        "description": {
+          "tr": "Hangi hizmetin size uygun olduğuna karar vermeden önce.",
+          "en": "Before you decide which service fits you.",
+          "ar": "قبل أن تقرر أي خدمة تناسبك."
+        },
+        "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)"
+      },
+      "data": [
+        {
+          "question": {
+            "tr": "Webyapar ne yapar?",
+            "en": "What does Webyapar do?",
+            "ar": "ماذا تقدّم ويب ياپار؟"
+          },
+          "answer": {
+            "tr": "Webyapar; kurumsal web siteleri, e-ticaret mağazaları ve mobil uygulamalar geliştiren bir dijital tasarım ve yazılım ekibidir. 29 sektör için hazır, üç dilli (TR · EN · AR) ve mobil uyumlu web sitesi temaları sunar; ihtiyaca göre özel web tasarım, e-ticaret sitesi kurulumu, yayın ve bakım hizmeti verir.",
+            "en": "Webyapar is a digital design and software team that builds corporate websites, online stores and mobile apps. It offers ready-made, trilingual (TR · EN · AR) and mobile-friendly website themes for 29 industries, plus custom web design, e-commerce setup, publishing and maintenance as needed.",
+            "ar": "ويب ياپار فريق تصميم رقمي وبرمجيات يطوّر المواقع المؤسسية والمتاجر الإلكترونية وتطبيقات الجوال. يقدّم قوالب مواقع جاهزة لـ29 قطاعًا بثلاث لغات (TR · EN · AR) ومتوافقة مع الجوال، إضافة إلى التصميم المخصّص وإنشاء المتاجر الإلكترونية والنشر والصيانة حسب الحاجة."
+          }
+        },
+        {
+          "question": {
+            "tr": "Hazır tema mı, özel tasarım mı seçmeliyim?",
+            "en": "Should I choose a ready-made theme or a custom design?",
+            "ar": "هل أختار قالبًا جاهزًا أم تصميمًا مخصّصًا؟"
+          },
+          "answer": {
+            "tr": "Sektörünüze uygun bir tema varsa en hızlı yol hazır temadır: logo, renk ve metinleriniz uyarlanır, site mobil uyumlu ve üç dilli yayına alınır. Hazır temaya sığmayan bir sayfa yapısı, yeni modül ya da özgün görsel gerekiyorsa özel tasarım teklifi hazırlanır. Temaları <a href=\"/tr/temalar/\">Temalar</a> sayfasında canlı demoyla deneyebilirsiniz.",
+            "en": "If a theme fits your industry, a ready-made theme is the fastest route: your logo, colours and copy are applied and the site goes live mobile-friendly and in three languages. If you need a page structure, new module or original visuals that a theme cannot hold, we prepare a custom design quote. You can try the themes with a live demo on the <a href=\"/en/temalar/\">Themes</a> page.",
+            "ar": "إذا وُجد قالب يناسب قطاعك فالقالب الجاهز هو الطريق الأسرع: نطبّق شعارك وألوانك ونصوصك ويُنشر الموقع متوافقًا مع الجوال وبثلاث لغات. وإذا احتجت بنية صفحات أو وحدة جديدة أو مرئيات أصلية لا يتسع لها القالب، نعدّ عرضًا للتصميم المخصّص. يمكنك تجربة القوالب بعرض مباشر في صفحة <a href=\"/ar/temalar/\">القوالب</a>."
+          }
+        },
+        {
+          "question": {
+            "tr": "E-ticaret sitesi kurulumunda neler var?",
+            "en": "What does e-commerce setup include?",
+            "ar": "ماذا يشمل إنشاء المتجر الإلكتروني؟"
+          },
+          "answer": {
+            "tr": "Ürün vitrini ve kategoriler, sepet ve sipariş akışı, üyelik ve adres sayfaları ile yasal sayfalar kurulur. Ödeme sağlayıcısı, kargo ve stok bağlantıları ihtiyacınıza göre ayrıca bağlanır. Ayrıntılar <a href=\"/tr/e-ticaret-sitesi-kurulumu/\">E-ticaret sitesi kurulumu</a> sayfasında.",
+            "en": "We set up the product showcase and categories, cart and order flow, account and address pages, and the legal pages. Payment provider, shipping and stock connections are added separately as you need. Details are on the <a href=\"/en/e-ticaret-sitesi-kurulumu/\">E-commerce website setup</a> page.",
+            "ar": "نُجهّز واجهة المنتجات والتصنيفات، ومسار السلة والطلب، وصفحات العضوية والعناوين، والصفحات القانونية. ويُربط مزوّد الدفع والشحن والمخزون بشكل منفصل حسب حاجتك. التفاصيل في صفحة <a href=\"/ar/e-ticaret-sitesi-kurulumu/\">إنشاء متجر إلكتروني</a>."
+          }
+        },
+        {
+          "question": {
+            "tr": "Fiyatlar nasıl belirleniyor?",
+            "en": "How are prices set?",
+            "ar": "كيف تُحدَّد الأسعار؟"
+          },
+          "answer": {
+            "tr": "Kapsam (sayfa, dil, e-ticaret, özel tasarım) fiyatı belirlediği için teklif ihtiyacınıza göre hazırlanır; e-ticaret kurulumunda teklif ürün sayısına göre verilir. Paketlerin kapsamı <a href=\"/tr/fiyatlar/\">Fiyatlar</a> sayfasındadır.",
+            "en": "Because scope (pages, languages, e-commerce, custom design) sets the price, the quote is prepared for your needs; for e-commerce setup it depends on the number of products. Package scopes are on the <a href=\"/en/fiyatlar/\">Pricing</a> page.",
+            "ar": "لأن النطاق (الصفحات واللغات والتجارة الإلكترونية والتصميم المخصّص) هو ما يحدد السعر، يُعدّ العرض حسب حاجتك؛ وفي إنشاء المتجر يعتمد العرض على عدد المنتجات. نطاق الباقات في صفحة <a href=\"/ar/fiyatlar/\">الأسعار</a>."
+          }
+        },
+        {
+          "question": {
+            "tr": "Arapça ve çok dilli web sitesi yapıyor musunuz?",
+            "en": "Do you build Arabic and multilingual websites?",
+            "ar": "هل تصممون مواقع باللغة العربية ومتعددة اللغات؟"
+          },
+          "answer": {
+            "tr": "Evet. Temalarımız Türkçe, İngilizce ve Arapça yayınlanır; Arapça sayfalar sağdan sola (RTL) düzende açılır. Bu site de üç dilde yayındadır: <a href=\"/ar/hizmetler/\">Arapça Hizmetler sayfası</a>.",
+            "en": "Yes. Our themes are published in Turkish, English and Arabic; Arabic pages open in a right-to-left (RTL) layout. This site itself runs in three languages: <a href=\"/ar/hizmetler/\">Services page in Arabic</a>.",
+            "ar": "نعم. تُنشر قوالبنا بالتركية والإنجليزية والعربية، وتُفتح الصفحات العربية بتخطيط من اليمين إلى اليسار (RTL). وهذا الموقع نفسه منشور بثلاث لغات: <a href=\"/tr/hizmetler/\">صفحة الخدمات بالتركية</a>."
+          }
+        },
+        {
+          "question": {
+            "tr": "Hangi bölgeye hizmet veriyorsunuz?",
+            "en": "Which area do you serve?",
+            "ar": "ما المناطق التي تخدمونها؟"
+          },
+          "answer": {
+            "tr": "Gaziantep merkezliyiz; çalışmalar çevrim içi yürüdüğü için Türkiye genelinde hizmet veriyoruz. Teklif için WhatsApp ya da info@webyapar.com adresinden yazabilir, 0531 679 10 14 numarasından ulaşabilirsiniz.",
+            "en": "We are based in Gaziantep and, since we work online, serve clients across Türkiye. For a quote, write via WhatsApp or to info@webyapar.com, or call 0531 679 10 14.",
+            "ar": "مقرّنا في غازي عنتاب، ولأن العمل يجري عبر الإنترنت نخدم العملاء في أنحاء تركيا. للحصول على عرض راسلنا عبر واتساب أو على info@webyapar.com أو اتصل على 0531 679 10 14."
+          }
+        },
+        {
+          "question": {
+            "tr": "Yayın ve bakım neleri kapsar?",
+            "en": "What do publishing and maintenance cover?",
+            "ar": "ماذا يشمل النشر والصيانة؟"
+          },
+          "answer": {
+            "tr": "Alan adı bağlama, https, e-posta ve performans ayarlarıyla site yayına alınır. İçerik güncellemeleri, yeni sayfa ve modül eklemeleri, yedekleme ve güvenlik taramaları düzenli bakım kapsamında sürer.",
+            "en": "The site goes live with domain binding, https, e-mail and performance settings. Content updates, new pages and modules, backups and security scans continue under regular maintenance.",
+            "ar": "يُنشر الموقع مع ربط النطاق و https والبريد الإلكتروني وضبط الأداء. وتستمر تحديثات المحتوى وإضافة الصفحات والوحدات والنسخ الاحتياطي والفحوص الأمنية ضمن الصيانة الدورية."
+          }
+        }
+      ],
+      "category": "faq",
+      "description": "SSS akordeon modülü. Soru-cevap listesini tek seferde bir açık olacak şekilde akordeon düzende gösterir. Çok dilli veri, animasyonlu açılış, mobil uyum ve erişilebilirlik (aria-expanded) desteği içerir.",
+      "version": "1.0.0",
+      "icon": "quiz",
+      "id": "hz5sss",
+      "path": "faq-1",
+      "local": "body",
+      "index": 147
+    },
+    {
+      "name": "Hero 1",
+      "desing": {
+        "max": "1200px",
+        "gradient": "linear-gradient(135deg, color-mix(in srgb, var(--mx-site-primary, #2563eb) 42%, #000), color-mix(in srgb, var(--mx-site-primary, #2563eb) 24%, #000))",
+        "overlay": "linear-gradient(135deg, rgba(0,0,0,.55), rgba(0,0,0,.35))",
+        "title_accent": "linear-gradient(135deg, #ffffff, #ffffff)",
+        "btn_primary_bg": "var(--mx-site-primary, #2563eb)",
+        "btn_primary_color": "var(--mx-site-primary-contrast, #ffffff)",
+        "stat_accent": "#ffffff",
+        "shape1": "linear-gradient(135deg, rgba(255,255,255,.18), rgba(255,255,255,.04))",
+        "shape2": "linear-gradient(135deg, rgba(255,255,255,.12), rgba(255,255,255,.03))",
+        "shape3": "linear-gradient(135deg, rgba(255,255,255,.1), rgba(255,255,255,.02))",
+        "title": {
+          "tr": "E-ticaret sitesi kurulumu",
+          "en": "E-commerce website setup",
+          "ar": "إنشاء متجر إلكتروني"
+        },
+        "description": {
+          "tr": "Ürün vitrini, sepet, sipariş ve üyelik sayfaları hazır bir mağaza temasıyla kurulur; ödeme, kargo ve stok bağlantıları ihtiyacınıza göre eklenir. Türkçe · İngilizce · Arapça ve mobil uyumlu.",
+          "en": "A ready-made store theme sets up your product showcase, cart, orders and account pages; payment, shipping and stock connections are added as you need. Turkish · English · Arabic and mobile-friendly.",
+          "ar": "يُجهَّز المتجر بقالب جاهز يضم واجهة المنتجات والسلة والطلبات وصفحات العضوية، وتُضاف روابط الدفع والشحن والمخزون حسب حاجتك. بالتركية والإنجليزية والعربية ومتوافق مع الجوال."
+        },
+        "badge": {
+          "tr": "Hizmet",
+          "en": "Service",
+          "ar": "خدمة"
+        },
+        "image": "/img/hero-elektronik.webp",
+        "alt": {
+          "tr": "E-ticaret mağaza teması önizlemesi",
+          "en": "E-commerce store theme preview",
+          "ar": "معاينة قالب متجر إلكتروني"
+        },
+        "btn1": {
+          "tr": "Mağaza demolarını gör",
+          "en": "See store demos",
+          "ar": "شاهد عروض المتاجر"
+        },
+        "btn1_url": "temalar",
+        "btn2": {
+          "tr": "Teklif iste",
+          "en": "Request a quote",
+          "ar": "اطلب عرض سعر"
+        },
+        "btn2_url": "iletisim",
+        "stats": "",
+        "stil": ""
+      },
+      "category": "hero",
+      "description": "Gradient hero: istatistikler, CTA, görsel alanı. Metinler cok dilli (tr/en); renkler --gradient--, --btn_primary_bg-- ile markaya uyumlanır. Buton URL pathnext (urunler, iletisim).",
+      "version": "1.1.0",
+      "icon": "hero",
+      "id": "et1hro",
+      "path": "hero-1",
+      "local": "body",
+      "data": [],
+      "index": 148
+    },
+    {
+      "name": "Kurumsal Değerler 1",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #CC1F1B)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "badge": {
+          "tr": "Kapsam",
+          "en": "Scope",
+          "ar": "النطاق"
+        },
+        "title": {
+          "tr": "Kurulumda neler var?",
+          "en": "What the setup includes",
+          "ar": "ماذا يشمل الإعداد؟"
+        },
+        "description": {
+          "tr": "E-ticaret kurulumu paketinin kapsamı; teklif ürün sayısına göre hazırlanır.",
+          "en": "Scope of the e-commerce setup package; the quote depends on the number of products.",
+          "ar": "نطاق باقة إنشاء المتجر؛ ويُعدّ العرض حسب عدد المنتجات."
+        },
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "badgebg": "#CC1F1B",
+        "badgecolor": "#ffffff"
+      },
+      "data": [
+        {
+          "icon": "storefront",
+          "name": {
+            "tr": "Ürün vitrini ve kategoriler",
+            "en": "Product showcase and categories",
+            "ar": "واجهة المنتجات والتصنيفات"
+          },
+          "description": {
+            "tr": "Ürün kataloğunuz kategorilere ayrılır; ürün sayfalarında görsel, açıklama ve fiyat alanları hazırdır.",
+            "en": "Your catalogue is organised into categories; product pages come with image, description and price fields.",
+            "ar": "يُنظَّم كتالوجك في تصنيفات، وتأتي صفحات المنتجات بحقول للصورة والوصف والسعر."
+          }
+        },
+        {
+          "icon": "shopping_cart",
+          "name": {
+            "tr": "Sepet ve sipariş akışı",
+            "en": "Cart and order flow",
+            "ar": "السلة ومسار الطلب"
+          },
+          "description": {
+            "tr": "Sepetten siparişe uçtan uca akış kurulur; kampanya, indirim ve kupon kurgusu mağazanızın iş modeline göre ayarlanır.",
+            "en": "An end-to-end flow from cart to order; promotions, discounts and coupons are tuned to your store model.",
+            "ar": "مسار متكامل من السلة إلى الطلب، مع ضبط العروض والخصومات والقسائم حسب نموذج متجرك."
+          }
+        },
+        {
+          "icon": "person",
+          "name": {
+            "tr": "Üyelik ve adres sayfaları",
+            "en": "Account and address pages",
+            "ar": "صفحات العضوية والعناوين"
+          },
+          "description": {
+            "tr": "Müşteri hesabı, adres ve sipariş geçmişi sayfaları mağazayla birlikte gelir.",
+            "en": "Customer account, address and order history pages come with the store.",
+            "ar": "تأتي صفحات حساب العميل والعناوين وسجل الطلبات مع المتجر."
+          }
+        },
+        {
+          "icon": "local_shipping",
+          "name": {
+            "tr": "Ödeme, kargo ve stok",
+            "en": "Payment, shipping and stock",
+            "ar": "الدفع والشحن والمخزون"
+          },
+          "description": {
+            "tr": "Ödeme sağlayıcınız, kargo entegrasyonunuz ve stok akışınız ihtiyacınıza göre bağlanır; ödeme sağlayıcısı entegrasyonu ayrı kapsamdır.",
+            "en": "Your payment provider, shipping integration and stock flow are connected as needed; payment provider integration is a separate scope.",
+            "ar": "يُربط مزوّد الدفع والشحن والمخزون حسب حاجتك، وربط مزوّد الدفع نطاق منفصل."
+          }
+        },
+        {
+          "icon": "gavel",
+          "name": {
+            "tr": "Yasal sayfalar ve üç dil",
+            "en": "Legal pages and three languages",
+            "ar": "الصفحات القانونية وثلاث لغات"
+          },
+          "description": {
+            "tr": "Yasal sayfalar hazır gelir; mağaza Türkçe, İngilizce ve Arapça (sağdan sola) yayınlanabilir ve mobil uyumludur.",
+            "en": "Legal pages come ready; the store can run in Turkish, English and Arabic (right-to-left) and is mobile-friendly.",
+            "ar": "تأتي الصفحات القانونية جاهزة، ويمكن نشر المتجر بالتركية والإنجليزية والعربية (من اليمين إلى اليسار) وهو متوافق مع الجوال."
+          }
+        }
+      ],
+      "category": "values",
+      "description": "Kurumsal değer kartları (MLA tarzı dört sütun). Rakam yok; ikon, başlık ve kısa açıklama. Animasyon, mobil tek sütun ve prefers-reduced-motion destekler.",
+      "version": "1.0.0",
+      "icon": "diamond",
+      "id": "et2kps",
+      "path": "values-1",
+      "local": "body",
+      "index": 149
+    },
+    {
+      "name": "Kurumsal Değerler 1",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #CC1F1B)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "badge": {
+          "tr": "Süreç",
+          "en": "Process",
+          "ar": "المراحل"
+        },
+        "title": {
+          "tr": "Kurulum nasıl ilerler?",
+          "en": "How the setup works",
+          "ar": "كيف يسير الإعداد؟"
+        },
+        "description": {
+          "tr": "Demodan yayına dört adım.",
+          "en": "Four steps from demo to launch.",
+          "ar": "أربع خطوات من العرض التجريبي إلى النشر."
+        },
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "badgebg": "#CC1F1B",
+        "badgecolor": "#ffffff"
+      },
+      "data": [
+        {
+          "icon": "travel_explore",
+          "name": {
+            "tr": "1. Demoyu deneyin",
+            "en": "1. Try the demo",
+            "ar": "1. جرّب العرض"
+          },
+          "description": {
+            "tr": "Mağaza temalarının canlı demosunda ürün listesi, sepet ve demo ödeme akışını uçtan uca deneyin. Demoda içerik kurgusaldır, ödeme alınmaz.",
+            "en": "In the live demo of the store themes, try the product list, cart and demo checkout end to end. Demo content is fictional and no payment is taken.",
+            "ar": "جرّب في العرض المباشر لقوالب المتاجر قائمة المنتجات والسلة ومسار الدفع التجريبي من البداية إلى النهاية. المحتوى في العرض افتراضي ولا يُحصَّل أي دفع."
+          }
+        },
+        {
+          "icon": "chat",
+          "name": {
+            "tr": "2. Teklif isteyin",
+            "en": "2. Request a quote",
+            "ar": "2. اطلب عرضًا"
+          },
+          "description": {
+            "tr": "Demodaki «Bu temayı iste» düğmesiyle ya da WhatsApp ve e-postayla ürün sayınızı ve ihtiyaçlarınızı yazın; teklif kapsama göre hazırlanır.",
+            "en": "Use the “Request this theme” button in the demo, or WhatsApp and e-mail, to tell us your product count and needs; the quote follows the scope.",
+            "ar": "استخدم زر «اطلب هذا القالب» في العرض، أو واتساب والبريد الإلكتروني، لتخبرنا بعدد منتجاتك واحتياجاتك؛ ويُعدّ العرض حسب النطاق."
+          }
+        },
+        {
+          "icon": "tune",
+          "name": {
+            "tr": "3. Uyarlama ve kurulum",
+            "en": "3. Adaptation and setup",
+            "ar": "3. التهيئة والإعداد"
+          },
+          "description": {
+            "tr": "Logo, marka renkleri ve metinleriniz temaya uygulanır; kategoriler, ürünler ve gereken ödeme, kargo, stok bağlantıları kurulur.",
+            "en": "Your logo, brand colours and copy are applied; categories, products and the required payment, shipping and stock connections are set up.",
+            "ar": "نطبّق شعارك وألوان علامتك ونصوصك، ونُجهّز التصنيفات والمنتجات وروابط الدفع والشحن والمخزون المطلوبة."
+          }
+        },
+        {
+          "icon": "rocket_launch",
+          "name": {
+            "tr": "4. Yayın ve bakım",
+            "en": "4. Launch and maintenance",
+            "ar": "4. النشر والصيانة"
+          },
+          "description": {
+            "tr": "Alan adı ve https ile mağaza yayına alınır; içerik güncellemeleri, yedekleme ve güvenlik taramaları bakım kapsamında sürer.",
+            "en": "The store goes live with your domain and https; content updates, backups and security scans continue under maintenance.",
+            "ar": "يُنشر المتجر بنطاقك و https، وتستمر تحديثات المحتوى والنسخ الاحتياطي والفحوص الأمنية ضمن الصيانة."
+          }
+        }
+      ],
+      "category": "values",
+      "description": "Kurumsal değer kartları (MLA tarzı dört sütun). Rakam yok; ikon, başlık ve kısa açıklama. Animasyon, mobil tek sütun ve prefers-reduced-motion destekler.",
+      "version": "1.0.0",
+      "icon": "diamond",
+      "id": "et3adm",
+      "path": "values-1",
+      "local": "body",
+      "index": 150
+    },
+    {
+      "name": "Kurumsal Değerler 1",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #CC1F1B)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "badge": {
+          "tr": "Hazır mağaza temaları",
+          "en": "Ready-made store themes",
+          "ar": "قوالب متاجر جاهزة"
+        },
+        "title": {
+          "tr": "Sektörünüze göre e-ticaret teması",
+          "en": "E-commerce themes by industry",
+          "ar": "قوالب تجارة إلكترونية حسب القطاع"
+        },
+        "description": {
+          "tr": "Her temanın sayfasında canlı demo ve kapsam bilgisi var.",
+          "en": "Each theme page has a live demo and scope details.",
+          "ar": "في صفحة كل قالب عرض مباشر وتفاصيل النطاق."
+        },
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "badgebg": "#CC1F1B",
+        "badgecolor": "#ffffff"
+      },
+      "data": [
+        {
+          "icon": "devices",
+          "name": {
+            "tr": "Elektronik e-ticaret sitesi",
+            "en": "Electronics e-commerce site",
+            "ar": "متجر إلكتروني للإلكترونيات"
+          },
+          "description": {
+            "tr": "Ses, giyilebilir ve bilgisayar ürünleri, sepet ve demo ödeme akışı; 2 yıl garanti ve iade koşulları açık. <a href=\"/tr/elektronik-eticaret-sitesi/\">Temayı incele →</a>",
+            "en": "Audio, wearables and computer products with a cart and a demo checkout, with the 2-year warranty and return terms stated clearly. <a href=\"/en/elektronik-eticaret-sitesi/\">View the theme →</a>",
+            "ar": "منتجات الصوت والقابلة للارتداء والحواسيب بسلة ودفع تجريبي مع وضوح ضمان السنتين وشروط الإرجاع. <a href=\"/ar/elektronik-eticaret-sitesi/\">استعرض القالب ←</a>"
+          }
+        },
+        {
+          "icon": "checkroom",
+          "name": {
+            "tr": "Moda e-ticaret sitesi",
+            "en": "Fashion e-commerce site",
+            "ar": "متجر إلكتروني للموضة"
+          },
+          "description": {
+            "tr": "Giyim ve aksesuar vitrini, sepet ve demo ödeme akışı; iade ve iç giyim istisnası açık yazılı. <a href=\"/tr/moda-eticaret-sitesi/\">Temayı incele →</a>",
+            "en": "A clothing and accessories storefront with a cart and a demo checkout, with the returns policy and the underwear exception stated clearly. <a href=\"/en/moda-eticaret-sitesi/\">View the theme →</a>",
+            "ar": "واجهة متجر ملابس وإكسسوارات بسلة وخطوات دفع تجريبية مع وضوح سياسة الإرجاع واستثناء الملابس الداخلية. <a href=\"/ar/moda-eticaret-sitesi/\">استعرض القالب ←</a>"
+          }
+        },
+        {
+          "icon": "nutrition",
+          "name": {
+            "tr": "Gıda e-ticaret sitesi",
+            "en": "Food online store",
+            "ar": "متجر إلكتروني للأغذية"
+          },
+          "description": {
+            "tr": "Kategori filtreli ürün listesi, içerik ve alerjen etiketi, sepet ve demo ödeme: paketli gıda satışı için hazır vitrin. <a href=\"/tr/gida-eticaret-sitesi/\">Temayı incele →</a>",
+            "en": "A category-filtered product list, ingredient and allergen labels, cart and demo checkout: a ready showcase for packaged food. <a href=\"/en/gida-eticaret-sitesi/\">View the theme →</a>",
+            "ar": "قائمة منتجات بتصفية الفئات وملصقات المكونات والحساسية وسلة ودفع تجريبي: واجهة جاهزة لبيع الأغذية المعبأة. <a href=\"/ar/gida-eticaret-sitesi/\">استعرض القالب ←</a>"
+          }
+        },
+        {
+          "icon": "diamond",
+          "name": {
+            "tr": "Kuyumcu e-ticaret sitesi",
+            "en": "Jewelry online store",
+            "ar": "متجر إلكتروني للمجوهرات"
+          },
+          "description": {
+            "tr": "Ürün vitrini, altın fiyat bandı, sepet ve demo ödeme: değerli ürünler için sade ve güven veren bir mağaza. <a href=\"/tr/kuyumcu-eticaret-sitesi/\">Temayı incele →</a>",
+            "en": "A showcase, gold-price ribbon, cart and demo checkout: a clean, trust-building store for valuable goods. <a href=\"/en/kuyumcu-eticaret-sitesi/\">View the theme →</a>",
+            "ar": "واجهة منتجات وشريط أسعار الذهب وسلة ودفع تجريبي: متجر بسيط يبعث على الثقة للمنتجات الثمينة. <a href=\"/ar/kuyumcu-eticaret-sitesi/\">استعرض القالب ←</a>"
+          }
+        },
+        {
+          "icon": "chair",
+          "name": {
+            "tr": "Dekorasyon e-ticaret sitesi",
+            "en": "Interior decor online store",
+            "ar": "متجر إلكتروني للديكور"
+          },
+          "description": {
+            "tr": "Ürün vitrini, sepet ve ödeme akışıyla uçtan uca denenebilen statik mağaza; sepet tarayıcıda tutulur. <a href=\"/tr/dekorasyon-eticaret-sitesi/\">Temayı incele →</a>",
+            "en": "A static store you can try end to end with a showcase, cart and checkout flow; the cart lives in the browser. <a href=\"/en/dekorasyon-eticaret-sitesi/\">View the theme →</a>",
+            "ar": "متجر ثابت يمكن تجربته من البداية إلى النهاية بواجهة منتجات وسلة وعملية دفع، وتُحفظ السلة في المتصفح. <a href=\"/ar/dekorasyon-eticaret-sitesi/\">استعرض القالب ←</a>"
+          }
+        },
+        {
+          "icon": "car_repair",
+          "name": {
+            "tr": "Oto yedek parça web sitesi",
+            "en": "Auto parts website",
+            "ar": "موقع إلكتروني لقطع غيار السيارات"
+          },
+          "description": {
+            "tr": "Parça grupları, stok sorma ve garanti-iade bilgisi; OEM ve eşdeğer parça açıkça etiketli. <a href=\"/tr/oto-yedek-parca-web-sitesi/\">Temayı incele →</a>",
+            "en": "Part groups, stock enquiries and warranty and returns information, with OEM and equivalent parts clearly labelled. <a href=\"/en/oto-yedek-parca-web-sitesi/\">View the theme →</a>",
+            "ar": "مجموعات قطع واستعلام عن المخزون ومعلومات الضمان والإرجاع، مع وسم واضح للقطع OEM والمكافئة. <a href=\"/ar/oto-yedek-parca-web-sitesi/\">استعرض القالب ←</a>"
+          }
+        }
+      ],
+      "category": "values",
+      "description": "Kurumsal değer kartları (MLA tarzı dört sütun). Rakam yok; ikon, başlık ve kısa açıklama. Animasyon, mobil tek sütun ve prefers-reduced-motion destekler.",
+      "version": "1.0.0",
+      "icon": "diamond",
+      "id": "et4tma",
+      "path": "values-1",
+      "local": "body",
+      "index": 151
+    },
+    {
+      "name": "SSS Akordeon 1",
+      "desing": {
+        "max": "900px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "badge": {
+          "tr": "SSS",
+          "en": "FAQ",
+          "ar": "الأسئلة الشائعة"
+        },
+        "title": {
+          "tr": "E-ticaret kurulumu hakkında sorular",
+          "en": "Questions about e-commerce setup",
+          "ar": "أسئلة عن إنشاء المتجر الإلكتروني"
+        },
+        "description": {
+          "tr": "Karar vermeden önce en çok sorulanlar.",
+          "en": "The most common questions before deciding.",
+          "ar": "أكثر الأسئلة شيوعًا قبل اتخاذ القرار."
+        },
+        "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)"
+      },
+      "data": [
+        {
+          "question": {
+            "tr": "Hazır e-ticaret teması ile başlamanın avantajı nedir?",
+            "en": "What is the advantage of starting with a ready-made e-commerce theme?",
+            "ar": "ما ميزة البدء بقالب متجر جاهز؟"
+          },
+          "answer": {
+            "tr": "Vitrin, sepet, sipariş, üyelik ve yasal sayfalar hazır geldiği için mağaza sıfırdan tasarlanmaz; temayı satın almadan önce canlı demoda deneyebilir, yalnız marka ve ürün uyarlamasına odaklanırsınız. Tema yetmezse özel tasarımla genişletilir.",
+            "en": "Because the showcase, cart, orders, accounts and legal pages come ready, the store is not designed from scratch; you can try the theme in a live demo before committing and focus only on brand and product adaptation. If the theme is not enough, it is extended with custom design.",
+            "ar": "لأن الواجهة والسلة والطلبات والعضوية والصفحات القانونية تأتي جاهزة، لا يُصمَّم المتجر من الصفر؛ يمكنك تجربة القالب في عرض مباشر قبل الالتزام والتركيز على تهيئة العلامة والمنتجات فقط. وإن لم يكفِ القالب يُوسَّع بتصميم مخصّص."
+          }
+        },
+        {
+          "question": {
+            "tr": "E-ticaret teması seçerken nelere dikkat etmeliyim?",
+            "en": "What should I look for when choosing an e-commerce theme?",
+            "ar": "ما الذي أنتبه له عند اختيار قالب متجر؟"
+          },
+          "answer": {
+            "tr": "Sektörünüze uygun ürün sayfası alanlarına (ör. elektronikte garanti ve iade, gıdada içerik ve alerjen, kuyumcuda altın fiyat bandı), sepet ve ödeme akışına, mobil görünüme ve ihtiyacınız olan dillere bakın. Bunların hepsini demoda deneyebilirsiniz.",
+            "en": "Look at product page fields that suit your industry (e.g. warranty and returns for electronics, ingredients and allergens for food, a gold price band for jewellery), the cart and checkout flow, the mobile view and the languages you need. You can try all of these in the demo.",
+            "ar": "انظر إلى حقول صفحة المنتج المناسبة لقطاعك (مثل الضمان والإرجاع في الإلكترونيات، والمكوّنات ومسببات الحساسية في الأغذية، وشريط سعر الذهب في المجوهرات)، ومسار السلة والدفع، والعرض على الجوال، واللغات التي تحتاجها. ويمكنك تجربة كل ذلك في العرض."
+          }
+        },
+        {
+          "question": {
+            "tr": "E-ticaret sitesi kurulumu için ücret alınıyor mu?",
+            "en": "Is there a fee for e-commerce setup?",
+            "ar": "هل يُدفع مقابل إنشاء المتجر؟"
+          },
+          "answer": {
+            "tr": "Evet, kurulum teklifle yapılır. Fiyat listesi henüz yayımlanmadı; teklif ürün sayısına ve kapsama (dil, özel tasarım, ödeme sağlayıcısı entegrasyonu) göre hazırlanır. Paket kapsamı <a href=\"/tr/fiyatlar/\">Fiyatlar</a> sayfasında.",
+            "en": "Yes, setup is done on a quote basis. The price list has not been published yet; the quote depends on the number of products and the scope (languages, custom design, payment provider integration). Package scope is on the <a href=\"/en/fiyatlar/\">Pricing</a> page.",
+            "ar": "نعم، يتم الإعداد بعرض سعر. لم تُنشر قائمة الأسعار بعد؛ ويُعدّ العرض حسب عدد المنتجات والنطاق (اللغات، التصميم المخصّص، ربط مزوّد الدفع). نطاق الباقة في صفحة <a href=\"/ar/fiyatlar/\">الأسعار</a>."
+          }
+        },
+        {
+          "question": {
+            "tr": "Mağaza temalarının demosunu nasıl incelerim?",
+            "en": "How do I review the store theme demos?",
+            "ar": "كيف أستعرض عروض قوالب المتاجر؟"
+          },
+          "answer": {
+            "tr": "<a href=\"/tr/temalar/\">Temalar</a> sayfasında türü «e-ticaret» seçin ya da yukarıdaki sektör temalarından birini açın; «Canlı demoyu gör» ile ürün listesi, sepet ve demo ödeme akışını deneyin. Demoda ödeme alınmaz, sepet tarayıcınızda tutulur.",
+            "en": "On the <a href=\"/en/temalar/\">Themes</a> page pick the e-commerce type, or open one of the industry themes above; use “View the live demo” to try the product list, cart and demo checkout. No payment is taken in the demo and the cart is kept in your browser.",
+            "ar": "في صفحة <a href=\"/ar/temalar/\">القوالب</a> اختر نوع المتجر، أو افتح أحد قوالب القطاعات أعلاه؛ واستخدم «شاهد العرض المباشر» لتجربة قائمة المنتجات والسلة والدفع التجريبي. لا يُحصَّل أي دفع في العرض وتُحفظ السلة في متصفحك."
+          }
+        },
+        {
+          "question": {
+            "tr": "Kurulum için yazılım bilmem gerekir mi?",
+            "en": "Do I need to know software to set up?",
+            "ar": "هل أحتاج إلى معرفة برمجية للإعداد؟"
+          },
+          "answer": {
+            "tr": "Hayır. Uyarlama, kurulum ve yayını biz yaparız; içerik güncellemeleri, yeni sayfa ve modül eklemeleri bakım kapsamında sürdürülür.",
+            "en": "No. We handle adaptation, setup and launch; content updates and new pages or modules continue under maintenance.",
+            "ar": "لا. نتولى التهيئة والإعداد والنشر، وتستمر تحديثات المحتوى وإضافة الصفحات والوحدات ضمن الصيانة."
+          }
+        },
+        {
+          "question": {
+            "tr": "Mağazam Arapça da yayınlanabilir mi?",
+            "en": "Can my store also run in Arabic?",
+            "ar": "هل يمكن نشر متجري بالعربية أيضًا؟"
+          },
+          "answer": {
+            "tr": "Evet. Mağaza temaları Türkçe, İngilizce ve Arapça yayınlanabilir; Arapça sayfalar sağdan sola (RTL) düzende açılır.",
+            "en": "Yes. Store themes can run in Turkish, English and Arabic; Arabic pages open in a right-to-left (RTL) layout.",
+            "ar": "نعم. يمكن نشر قوالب المتاجر بالتركية والإنجليزية والعربية، وتُفتح الصفحات العربية بتخطيط من اليمين إلى اليسار (RTL)."
+          }
+        }
+      ],
+      "category": "faq",
+      "description": "SSS akordeon modülü. Soru-cevap listesini tek seferde bir açık olacak şekilde akordeon düzende gösterir. Çok dilli veri, animasyonlu açılış, mobil uyum ve erişilebilirlik (aria-expanded) desteği içerir.",
+      "version": "1.0.0",
+      "icon": "quiz",
+      "id": "et5sss",
+      "path": "faq-1",
+      "local": "body",
+      "index": 152
     }
   ]
 }

@@ -1384,6 +1384,23 @@
     background: var(--tg-accent);
     color: var(--tg-accent-text);
   }
+  
+  .b0002-tg-badge--new {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    border-color: var(--tg-accent);
+    color: var(--tg-text);
+    animation: b0002-tg-yeni 2.4s ease-in-out 2;
+  }
+  .b0002-tg-badge--new .material-symbols-outlined {
+    font-size: 1rem;
+    color: var(--tg-accent);
+  }
+  @keyframes b0002-tg-yeni {
+    0%, 100% { box-shadow: 0 0 0 0 transparent; }
+    50% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--tg-accent) 22%, transparent); }
+  }
   .b0002-tg-name {
     margin: 0;
     font-size: 1.2rem;
@@ -1487,7 +1504,8 @@
     }
   }
   @media (prefers-reduced-motion: reduce) {
-    .b0002-tg-card {
+    .b0002-tg-card,
+    .b0002-tg-badge--new {
       animation: none;
       transition: none;
     }
