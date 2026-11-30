@@ -549,11 +549,6 @@
     height: 100%;
     object-fit: cover;
     object-position: center top;
-    transition: transform 0.4s ease;
-  }
-
-  .b0000-sv-card:hover .b0000-sv-media img {
-    transform: scale(1.04);
   }
 
   .b0000-sv-body {
@@ -652,15 +647,13 @@
   @media (prefers-reduced-motion: reduce) {
     .b0000-sv-item,
     .b0000-sv-card,
-    .b0000-sv-media img,
     .b0000-sv-arrow,
     .b0000-sv-chip {
       animation: none !important;
       transition: none !important;
     }
 
-    .b0000-sv-card:hover,
-    .b0000-sv-card:hover .b0000-sv-media img {
+    .b0000-sv-card:hover {
       transform: none;
     }
   }
