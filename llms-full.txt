@@ -2117,6 +2117,7 @@ Neden Biz
 Projeleri, teslimat sonrası destek ve iyileştirme süreçleriyle birlikte kurarız. Amacımız yalnızca güzel değil, işe yarayan dijital ürünler sunmaktır. Her iş, ölçülebilir sonuç üretmek için planlanır ve müşteriyle birlikte yürütülür.
 Ekibin Yaklaşımı
 Tasarım, yazılım ve içerik ekipleri aynı masada çalışır; böylece projede kopukluk olmaz. Müşteriyle doğrudan iletişim kurar, kararı birlikte alır ve sonucu birlikte ölçeriz. Bu yaklaşım, projenin hem hızını hem kalitesini artırır.
+Temanın ötesinde marka, reklam metni ve sosyal medya desteği gerektiğinde aynı ekibin Ajans Mobil reklam ajansı hizmetiyle birlikte çalışırız.
 Odak. Her projede tasarım, teknik altyapı ve içerik tek standartta ilerler.
 
 ---
@@ -2144,7 +2145,7 @@ https://webyapar.com/tr/saas-web-sitesi/
 Özellikler, fiyatlar, demo talebi ve veri güvenliği; otomatik yenileme ve KVKK bilgisi açık.
 
 Yazılım (SaaS)
-SaaS web sitesi
+SaaS web sitesi — Webyapar
 Özellikler, fiyatlar, demo talebi ve veri güvenliği; otomatik yenileme ve KVKK bilgisi açık.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2190,7 +2191,7 @@ https://webyapar.com/tr/elektronik-eticaret-sitesi/
 Ses, giyilebilir ve bilgisayar ürünleri, sepet ve demo ödeme akışı; 2 yıl garanti ve iade koşulları açık.
 
 Elektronik
-Elektronik e-ticaret sitesi
+Elektronik e-ticaret sitesi — Webyapar
 Ses, giyilebilir ve bilgisayar ürünleri, sepet ve demo ödeme akışı; 2 yıl garanti ve iade koşulları açık.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2232,7 +2233,7 @@ https://webyapar.com/tr/moda-eticaret-sitesi/
 Giyim ve aksesuar vitrini, sepet ve demo ödeme akışı; iade ve iç giyim istisnası açık yazılı.
 
 Moda
-Moda e-ticaret sitesi
+Moda e-ticaret sitesi — Webyapar
 Giyim ve aksesuar vitrini, sepet ve demo ödeme akışı; iade ve iç giyim istisnası açık yazılı.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2274,7 +2275,7 @@ https://webyapar.com/tr/haber-rehber-web-sitesi/
 Kategoriler, künye ve haber gönderimi; künye ana sayfadan erişilir, her haberde ilk yayın ve güncelleme tarihi yer alır.
 
 Haber ve rehber
-Haber ve şehir rehberi web sitesi
+Haber ve şehir rehberi web sitesi — Webyapar
 Kategoriler, künye ve haber gönderimi; künye ana sayfadan erişilir, her haberde ilk yayın ve güncelleme tarihi yer alır.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2318,7 +2319,7 @@ https://webyapar.com/tr/dernek-web-sitesi/
 Faaliyetler, gönüllü olma, şeffaflık ve bağış bilgisi; üye listesi ve telefonlar yayımlanmaz.
 
 Dernek
-Dernek web sitesi
+Dernek web sitesi — Webyapar
 Faaliyetler, gönüllü olma, şeffaflık ve bağış bilgisi; üye listesi ve telefonlar yayımlanmaz.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2364,7 +2365,7 @@ https://webyapar.com/tr/radyo-web-sitesi/
 Programlar, yayın akışı, reklam talebi ve künye; lisans bilgileri açık.
 
 Radyo
-Radyo web sitesi
+Radyo web sitesi — Webyapar
 Programlar, yayın akışı, reklam talebi ve künye; lisans bilgileri açık. (Demoda ses yayını yoktur.)
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2410,7 +2411,7 @@ https://webyapar.com/tr/is-makinesi-web-sitesi/
 Makine parkı, keşif randevusu ve kiralama koşulları; periyodik kontrol ve operatör belgeleri açık.
 
 İş makinesi
-İş makinesi kiralama web sitesi
+İş makinesi kiralama web sitesi — Webyapar
 Makine parkı, keşif randevusu ve kiralama koşulları; periyodik kontrol ve operatör belgeleri açık.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2454,7 +2455,7 @@ https://webyapar.com/tr/arac-kiralama-web-sitesi/
 Filtreli kiralık araçlar, rezervasyon talebi ve kiralama koşulları; depozito ve iptal baştan açık.
 
 Araç kiralama
-Araç kiralama web sitesi
+Araç kiralama web sitesi — Webyapar
 Filtreli kiralık araçlar, rezervasyon talebi ve kiralama koşulları; depozito ve iptal baştan açık.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2501,7 +2502,7 @@ https://webyapar.com/tr/oto-yedek-parca-web-sitesi/
 Parça grupları, stok sorma ve garanti-iade bilgisi; OEM ve eşdeğer parça açıkça etiketli.
 
 Oto yedek parça
-Oto yedek parça web sitesi
+Oto yedek parça web sitesi — Webyapar
 Parça grupları, stok sorma ve garanti-iade bilgisi; OEM ve eşdeğer parça açıkça etiketli.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2545,7 +2546,7 @@ https://webyapar.com/tr/dis-ticaret-web-sitesi/
 Ürün grupları, hedef pazarlar, sertifikalar ve teklif talebi; Türkçe, İngilizce ve Arapça birlikte.
 
 Dış ticaret
-Dış ticaret web sitesi
+Dış ticaret web sitesi — Webyapar
 Ürün grupları, hedef pazarlar, sertifikalar ve teklif talebi; Türkçe, İngilizce ve Arapça birlikte.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2591,7 +2592,7 @@ https://webyapar.com/tr/enerji-web-sitesi/
 GES ve elektrik taahhüt hizmetleri, keşif randevusu ve belgeler; tahminler açıkça varsayım olarak işaretli.
 
 Enerji
-Enerji ve GES web sitesi
+Enerji ve GES web sitesi — Webyapar
 GES ve elektrik taahhüt hizmetleri, keşif randevusu ve belgeler; tahminler açıkça varsayım olarak işaretli.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2635,7 +2636,7 @@ https://webyapar.com/tr/lojistik-web-sitesi/
 Hizmetler, teklif talebi ve belgeler; yetki belgesi türleri her teklifte ve belgeler sayfasında açık.
 
 Lojistik
-Lojistik web sitesi
+Lojistik web sitesi — Webyapar
 Hizmetler, teklif talebi ve belgeler; yetki belgesi türleri her teklifte ve belgeler sayfasında açık.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2679,7 +2680,7 @@ https://webyapar.com/tr/cicekci-web-sitesi/
 Buketler, aranjmanlar, teslimat penceresi ve sipariş talebi; çabuk bozulan mal için cayma bilgisi açık.
 
 Çiçekçi
-Çiçekçi web sitesi
+Çiçekçi web sitesi — Webyapar
 Buketler, aranjmanlar, teslimat penceresi ve sipariş talebi; çabuk bozulan mal için cayma bilgisi açık.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2723,7 +2724,7 @@ https://webyapar.com/tr/spor-salonu-web-sitesi/
 Dersler, ders programı, üyelik paketleri ve deneme dersi; fesih, dondurma ve yenileme koşulları açık.
 
 Spor salonu
-Spor salonu web sitesi
+Spor salonu web sitesi — Webyapar
 Dersler, ders programı, üyelik paketleri ve deneme dersi; fesih, dondurma ve yenileme koşulları açık.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2769,7 +2770,7 @@ https://webyapar.com/tr/okul-web-sitesi/
 Kademeler, önkayıt görüşmesi, akademik takvim ve kurum izin bilgileri; çocuk görseli olmadan güvenli bir anlatım.
 
 Eğitim
-Okul web sitesi
+Okul web sitesi — Webyapar
 Kademeler, önkayıt görüşmesi, akademik takvim ve kurum izin bilgileri; çocuk görseli olmadan güvenli bir anlatım.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2815,7 +2816,7 @@ https://webyapar.com/tr/ajans-web-sitesi/
 Hizmetler, örnek işler ve teklif talebi; işlerin görselleri önde, arayüz geri planda.
 
 Ajans
-Ajans web sitesi
+Ajans web sitesi — Webyapar
 Hizmetler, örnek işler ve teklif talebi; işlerin görselleri önde, arayüz geri planda.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2859,7 +2860,7 @@ https://webyapar.com/tr/oto-galeri-web-sitesi/
 Filtreli araç ilanları, ekspertiz randevusu ve satış koşulları; her ilanda yetki belgesi numarası görünür.
 
 Oto galeri
-Oto galeri web sitesi
+Oto galeri web sitesi — Webyapar
 Filtreli araç ilanları, ekspertiz randevusu ve satış koşulları; her ilanda yetki belgesi numarası görünür.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2906,7 +2907,7 @@ https://webyapar.com/tr/otel-web-sitesi/
 Odalar, olanaklar, konaklama talebi ve iptal koşulları tek yerde; belge numarası ve cayma bilgisi açık yazılı.
 
 Otel
-Otel web sitesi
+Otel web sitesi — Webyapar
 Odalar, olanaklar, konaklama talebi ve iptal koşulları tek yerde; belge numarası ve cayma bilgisi açık yazılı.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2952,7 +2953,7 @@ https://webyapar.com/tr/hukuk-burosu-web-sitesi/
 Çalışma alanları, ön görüşme talebi ve meslek kuralları sakin bir tasarımda; reklam yasağına uygun, sade bir yapı.
 
 Hukuk
-Hukuk bürosu web sitesi
+Hukuk bürosu web sitesi — Webyapar
 Çalışma alanları, ön görüşme talebi ve meslek kuralları sakin bir tasarımda; reklam yasağına uygun, sade bir yapı.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -2998,7 +2999,7 @@ https://webyapar.com/tr/portfolyo-web-sitesi/
 Kategori filtreli galeri, tam ekran görüntüleyici, çekim paketleri ve rezervasyon: işleriniz ön planda, ürün satan değil sanat gösteren bir site.
 
 Portfolyo
-Fotoğrafçı portfolyo web sitesi
+Fotoğrafçı portfolyo web sitesi — Webyapar
 Kategori filtreli galeri, tam ekran görüntüleyici, çekim paketleri ve rezervasyon: işleriniz ön planda, ürün satan değil sanat gösteren bir site.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -3044,7 +3045,7 @@ https://webyapar.com/tr/guzellik-merkezi-web-sitesi/
 Hizmet listesi ve fiyatlar, uzman ekip, öncesi-sonrası galeri ve randevu: güzellik merkezi için sıcak ve şık bir vitrin.
 
 Güzellik
-Güzellik merkezi web sitesi
+Güzellik merkezi web sitesi — Webyapar
 Hizmet listesi ve fiyatlar, uzman ekip, öncesi-sonrası galeri ve randevu: güzellik merkezi için sıcak ve şık bir vitrin.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -3090,7 +3091,7 @@ https://webyapar.com/tr/insaat-web-sitesi/
 Proje portföyü, filtreli referanslar, öncesi-sonrası ilerleme galerisi ve teknik tablolar: işinizi görerek anlatın.
 
 İnşaat
-İnşaat web sitesi
+İnşaat web sitesi — Webyapar
 Proje portföyü, filtreli referanslar, öncesi-sonrası ilerleme galerisi ve teknik tablolar: işinizi görerek anlatın.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -3136,7 +3137,7 @@ https://webyapar.com/tr/gida-eticaret-sitesi/
 Kategori filtreli ürün listesi, içerik ve alerjen etiketi, sepet ve demo ödeme: paketli gıda satışı için hazır vitrin.
 
 Gıda
-Gıda e-ticaret sitesi
+Gıda e-ticaret sitesi — Webyapar
 Kategori filtreli ürün listesi, içerik ve alerjen etiketi, sepet ve demo ödeme: paketli gıda satışı için hazır vitrin.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -3184,7 +3185,7 @@ https://webyapar.com/tr/kuyumcu-eticaret-sitesi/
 Ürün vitrini, altın fiyat bandı, sepet ve demo ödeme: değerli ürünler için sade ve güven veren bir mağaza.
 
 Kuyumcu
-Kuyumcu e-ticaret sitesi
+Kuyumcu e-ticaret sitesi — Webyapar
 Ürün vitrini, altın fiyat bandı, sepet ve demo ödeme: değerli ürünler için sade ve güven veren bir mağaza.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -3232,7 +3233,7 @@ https://webyapar.com/tr/dekorasyon-eticaret-sitesi/
 Ürün vitrini, sepet ve ödeme akışıyla uçtan uca denenebilen statik mağaza; sepet tarayıcıda tutulur.
 
 Dekorasyon
-Dekorasyon e-ticaret sitesi
+Dekorasyon e-ticaret sitesi — Webyapar
 Ürün vitrini, sepet ve ödeme akışıyla uçtan uca denenebilen statik mağaza; sepet tarayıcıda tutulur.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -3280,7 +3281,7 @@ https://webyapar.com/tr/sanayi-web-sitesi/
 Ürün grupları, teknik tablolar, sertifikalar ve teklif talebi: kurumsal alıcıya aradığı bilgiyi baştan verin.
 
 Sanayi
-Sanayi web sitesi
+Sanayi web sitesi — Webyapar
 Ürün grupları, teknik tablolar, sertifikalar ve teklif talebi: kurumsal alıcıya aradığı bilgiyi baştan verin.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -3327,7 +3328,7 @@ https://webyapar.com/tr/emlak-web-sitesi/
 İlan listesi, filtre, harita ve talep formu: alıcı aradığı ilanı hızlıca bulsun, siz de nitelikli talep alın.
 
 Emlak
-Emlak web sitesi
+Emlak web sitesi — Webyapar
 İlan listesi, filtre, harita ve talep formu: alıcı aradığı ilanı hızlıca bulsun, siz de nitelikli talep alın.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -3374,7 +3375,7 @@ https://webyapar.com/tr/klinik-web-sitesi/
 Branşlar, hekim tanıtımı ve randevu talebi güven veren, sakin bir tasarımda; hasta bilgilendirmesi açık ve anlaşılır.
 
 Klinik
-Klinik web sitesi
+Klinik web sitesi — Webyapar
 Branşlar, hekim tanıtımı ve randevu talebi güven veren, sakin bir tasarımda; hasta bilgilendirmesi açık ve anlaşılır.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -3420,7 +3421,7 @@ https://webyapar.com/tr/restoran-web-sitesi/
 Menü, alerjen bilgisi, masa rezervasyonu ve şubeler tek yerde: misafirleriniz ne yiyeceğini ve nasıl yer ayırtacağını saniyeler içinde bulsun.
 
 Restoran
-Restoran web sitesi
+Restoran web sitesi — Webyapar
 Menü, alerjen bilgisi, masa rezervasyonu ve şubeler tek yerde: misafirleriniz ne yiyeceğini ve nasıl yer ayırtacağını saniyeler içinde bulsun.
 Canlı demoyu gör Bu temayı iste
 Önerilen sayfalar
@@ -3482,7 +3483,7 @@ https://webyapar.com/tr/e-ticaret-sitesi-kurulumu/
 E-ticaret sitesi kurulumu: ürün vitrini, sepet, sipariş ve üyelik sayfaları; ödeme, kargo ve stok bağlantıları.
 
 Hizmet
-E-ticaret sitesi kurulumu
+E-ticaret sitesi kurulumu — Webyapar
 Ürün vitrini, sepet, sipariş ve üyelik sayfaları hazır bir mağaza temasıyla kurulur; ödeme, kargo ve stok bağlantıları ihtiyacınıza göre eklenir. Türkçe · İngilizce · Arapça ve mobil uyumlu.
 Mağaza demolarını gör Teklif iste
 Kapsam
@@ -3580,6 +3581,7 @@ Neden Biz
 Projeleri, teslimat sonrası destek ve iyileştirme süreçleriyle birlikte kurarız. Amacımız yalnızca güzel değil, işe yarayan dijital ürünler sunmaktır. Her iş, ölçülebilir sonuç üretmek için planlanır ve müşteriyle birlikte yürütülür.
 Ekibin Yaklaşımı
 Tasarım, yazılım ve içerik ekipleri aynı masada çalışır; böylece projede kopukluk olmaz. Müşteriyle doğrudan iletişim kurar, kararı birlikte alır ve sonucu birlikte ölçeriz. Bu yaklaşım, projenin hem hızını hem kalitesini artırır.
+Temanın ötesinde marka, reklam metni ve sosyal medya desteği gerektiğinde aynı ekibin Ajans Mobil reklam ajansı hizmetiyle birlikte çalışırız.
 Odak. Her projede tasarım, teknik altyapı ve içerik tek standartta ilerler.
 
 ---
