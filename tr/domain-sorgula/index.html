@@ -132,7 +132,7 @@
 </script>
   
   <meta name="mx-cerez-simge" content="gizle" />
-<link rel="stylesheet" href="style.css?v=42a2b9c4">
+<link rel="stylesheet" href="style.css?v=b7649faa">
 </head>
 
 <body>
@@ -383,7 +383,7 @@
     </div>
     <p class="b0000-aas-uyari">Bilgiler kayıt kuruluşlarının herkese açık RDAP/WHOIS kayıtlarından ve DNS&#39;ten anlık okunur; boşta görünen alan adı kesin kayıt garantisi değildir.</p>
   </div>
-  <script type="application/json" class="b0000-aas-veri">{"dil":"tr","kip":"tam","whoisApi":"/api/alan-adi/whois","sayfa":"/tr/domain-sorgula/","teklif":"/tr/iletisim/","wa":"905316791014","metin":{"bekleniyor":"Sorgulanıyor…","gecersiz":"Geçerli bir alan adı yazın (ör. ornek.com).","hata":"Sorgu şu anda tamamlanamadı. Lütfen biraz sonra yeniden deneyin.","cevrimdisi":"İnternet bağlantısı yok. Bağlantı gelince yeniden deneyin.","sahiplikBaslik":"Sahiplik (WHOIS)","dnsBaslik":"DNS kayıtları","kayitliRozet":"Kayıtlı","bostaRozet":"Boşta görünüyor","belirsizRozet":"Belirlenemedi","registrarEtiket":"Kayıt firması","sahipEtiket":"Kayıt sahibi","sahipGizli":"Gizli (KVKK/GDPR ya da gizlilik hizmeti)","kayitTarihEtiket":"Kayıt tarihi","bitisTarihEtiket":"Bitiş tarihi","guncellemeEtiket":"Son güncelleme","durumEtiket":"Durum","nsEtiket":"Ad sunucuları","dnssecEtiket":"DNSSEC","evet":"Açık","hayir":"Kapalı","kalanGun":"gün kaldı","kaynakEtiket":"Kaynak","whoisYok":"Sahiplik bilgisi bu uzantı için alınamadı.","hamGoster":"Ham WHOIS yanıtını göster","dnsYok":"kayıt yok","dnsHata":"DNS sorgusu yapılamadı.","turEtiket":"Tür","degerEtiket":"Değer","ttlEtiket":"TTL","bostaBaslik":"Bu alan adı boşta görünüyor!","bostaMetin":"Başkası almadan kaydedelim: alan adı, kurumsal e-posta ve web sitenizi tek elden kuruyoruz.","kayitliCagri":"Bu alan adına yeni bir web sitesi mi lazım? Hazır temalarımızla birkaç günde yayında olun.","teklifBtn":"Teklif al","whatsappBtn":"WhatsApp'tan yaz","whatsappMetin":"Merhaba, alan adını almak istiyorum:"}}</script>
+  <script type="application/json" class="b0000-aas-veri">{"dil":"tr","kip":"tam","whoisApi":"/api/alan-adi/whois","sayfa":"/tr/domain-sorgula/","teklif":"/tr/iletisim/","wa":"905316791014","metin":{"bekleniyor":"Sorgulanıyor…","gecersiz":"Geçerli bir alan adı yazın (ör. ornek.com).","hata":"Sorgu şu anda tamamlanamadı. Lütfen biraz sonra yeniden deneyin.","cevrimdisi":"İnternet bağlantısı yok. Bağlantı gelince yeniden deneyin.","sahiplikBaslik":"Sahiplik (WHOIS)","dnsBaslik":"DNS kayıtları","kayitliRozet":"Kayıtlı","bostaRozet":"Boşta görünüyor","belirsizRozet":"Belirlenemedi","registrarEtiket":"Kayıt firması","sahipEtiket":"Kayıt sahibi","sahipGizli":"Gizli (KVKK/GDPR ya da gizlilik hizmeti)","kayitTarihEtiket":"Kayıt tarihi","bitisTarihEtiket":"Bitiş tarihi","guncellemeEtiket":"Son güncelleme","durumEtiket":"Durum","nsEtiket":"Ad sunucuları","dnssecEtiket":"DNSSEC","evet":"Açık","hayir":"Kapalı","kalanGun":"gün kaldı","kaynakEtiket":"Kaynak","whoisYok":"Sahiplik bilgisi bu uzantı için alınamadı.","hamGoster":"Ham WHOIS yanıtını göster","dnsYok":"kayıt yok","dnsHata":"DNS sorgusu yapılamadı.","turEtiket":"Tür","degerEtiket":"Değer","ttlEtiket":"TTL","bostaBaslik":"Bu alan adı boşta görünüyor!","bostaMetin":"Başkası almadan kaydedelim: alan adı, kurumsal e-posta ve web sitenizi tek elden kuruyoruz.","kayitliCagri":"Bu alan adına yeni bir web sitesi mi lazım? Hazır temalarımızla birkaç günde yayında olun.","teklifBtn":"Teklif al","whatsappBtn":"WhatsApp'tan yaz","whatsappMetin":"Merhaba, alan adını almak istiyorum:","dahaFazla":"kayıt daha göster"}}</script>
 </section>
 
 
@@ -655,13 +655,29 @@
           tbody.appendChild(tr);
           continue;
         }
+        var grupNo = "g" + i;
         for (var k = 0; k < r.kayit.length; k++) {
           var tr2 = el("tr");
+          if (k >= 4) { tr2.hidden = true; tr2.setAttribute("data-grup", grupNo); }
           tr2.appendChild(el("td", "b0000-aas-tur", k === 0 ? etiket : ""));
           var td = el("td", "b0000-aas-deger", r.kayit[k].deger); td.setAttribute("dir", "ltr");
           tr2.appendChild(td);
           tr2.appendChild(el("td", "b0000-aas-kucuk", r.kayit[k].ttl == null ? "" : String(r.kayit[k].ttl)));
           tbody.appendChild(tr2);
+        }
+        if (r.kayit.length > 4) {
+          var trD = el("tr"), tdD = el("td");
+          tdD.colSpan = 3;
+          var db = el("button", "b0000-aas-daha", "+" + (r.kayit.length - 4) + " " + M.dahaFazla);
+          db.type = "button";
+          db.setAttribute("data-grup", grupNo);
+          db.addEventListener("click", function (ev) {
+            var g = ev.currentTarget.getAttribute("data-grup");
+            var gizli = tbody.querySelectorAll('tr[data-grup="' + g + '"]');
+            for (var z = 0; z < gizli.length; z++) { gizli[z].hidden = false; }
+            ev.currentTarget.parentNode.parentNode.hidden = true;
+          });
+          tdD.appendChild(db); trD.appendChild(tdD); tbody.appendChild(trD);
         }
       }
       tb.appendChild(tbody); sar.appendChild(tb); kart.appendChild(sar);

@@ -132,7 +132,7 @@
 </script>
   
   <meta name="mx-cerez-simge" content="gizle" />
-<link rel="stylesheet" href="style.css?v=42a2b9c4">
+<link rel="stylesheet" href="style.css?v=b7649faa">
 </head>
 
 <body>
@@ -383,7 +383,7 @@
     </div>
     <p class="b0000-aas-uyari">Data is read live from public RDAP/WHOIS registries and DNS; a domain that looks available is not a registration guarantee.</p>
   </div>
-  <script type="application/json" class="b0000-aas-veri">{"dil":"en","kip":"tam","whoisApi":"/api/alan-adi/whois","sayfa":"/en/domain-sorgula/","teklif":"/en/iletisim/","wa":"905316791014","metin":{"bekleniyor":"Looking up…","gecersiz":"Enter a valid domain name (e.g. example.com).","hata":"The lookup could not be completed right now. Please try again shortly.","cevrimdisi":"You are offline. Try again when the connection is back.","sahiplikBaslik":"Ownership (WHOIS)","dnsBaslik":"DNS records","kayitliRozet":"Registered","bostaRozet":"Looks available","belirsizRozet":"Unknown","registrarEtiket":"Registrar","sahipEtiket":"Registrant","sahipGizli":"Hidden (GDPR or privacy service)","kayitTarihEtiket":"Registered on","bitisTarihEtiket":"Expires on","guncellemeEtiket":"Last updated","durumEtiket":"Status","nsEtiket":"Name servers","dnssecEtiket":"DNSSEC","evet":"Signed","hayir":"Unsigned","kalanGun":"days left","kaynakEtiket":"Source","whoisYok":"Ownership data could not be retrieved for this extension.","hamGoster":"Show raw WHOIS response","dnsYok":"no record","dnsHata":"DNS lookup failed.","turEtiket":"Type","degerEtiket":"Value","ttlEtiket":"TTL","bostaBaslik":"This domain looks available!","bostaMetin":"Let us register it before someone else does: we set up the domain, business e-mail and your website in one go.","kayitliCagri":"Need a new website for this domain? Go live in a few days with our ready-made themes.","teklifBtn":"Get a quote","whatsappBtn":"Message on WhatsApp","whatsappMetin":"Hello, I would like to register this domain:"}}</script>
+  <script type="application/json" class="b0000-aas-veri">{"dil":"en","kip":"tam","whoisApi":"/api/alan-adi/whois","sayfa":"/en/domain-sorgula/","teklif":"/en/iletisim/","wa":"905316791014","metin":{"bekleniyor":"Looking up…","gecersiz":"Enter a valid domain name (e.g. example.com).","hata":"The lookup could not be completed right now. Please try again shortly.","cevrimdisi":"You are offline. Try again when the connection is back.","sahiplikBaslik":"Ownership (WHOIS)","dnsBaslik":"DNS records","kayitliRozet":"Registered","bostaRozet":"Looks available","belirsizRozet":"Unknown","registrarEtiket":"Registrar","sahipEtiket":"Registrant","sahipGizli":"Hidden (GDPR or privacy service)","kayitTarihEtiket":"Registered on","bitisTarihEtiket":"Expires on","guncellemeEtiket":"Last updated","durumEtiket":"Status","nsEtiket":"Name servers","dnssecEtiket":"DNSSEC","evet":"Signed","hayir":"Unsigned","kalanGun":"days left","kaynakEtiket":"Source","whoisYok":"Ownership data could not be retrieved for this extension.","hamGoster":"Show raw WHOIS response","dnsYok":"no record","dnsHata":"DNS lookup failed.","turEtiket":"Type","degerEtiket":"Value","ttlEtiket":"TTL","bostaBaslik":"This domain looks available!","bostaMetin":"Let us register it before someone else does: we set up the domain, business e-mail and your website in one go.","kayitliCagri":"Need a new website for this domain? Go live in a few days with our ready-made themes.","teklifBtn":"Get a quote","whatsappBtn":"Message on WhatsApp","whatsappMetin":"Hello, I would like to register this domain:","dahaFazla":"more records"}}</script>
 </section>
 
 
@@ -655,13 +655,29 @@
           tbody.appendChild(tr);
           continue;
         }
+        var grupNo = "g" + i;
         for (var k = 0; k < r.kayit.length; k++) {
           var tr2 = el("tr");
+          if (k >= 4) { tr2.hidden = true; tr2.setAttribute("data-grup", grupNo); }
           tr2.appendChild(el("td", "b0000-aas-tur", k === 0 ? etiket : ""));
           var td = el("td", "b0000-aas-deger", r.kayit[k].deger); td.setAttribute("dir", "ltr");
           tr2.appendChild(td);
           tr2.appendChild(el("td", "b0000-aas-kucuk", r.kayit[k].ttl == null ? "" : String(r.kayit[k].ttl)));
           tbody.appendChild(tr2);
+        }
+        if (r.kayit.length > 4) {
+          var trD = el("tr"), tdD = el("td");
+          tdD.colSpan = 3;
+          var db = el("button", "b0000-aas-daha", "+" + (r.kayit.length - 4) + " " + M.dahaFazla);
+          db.type = "button";
+          db.setAttribute("data-grup", grupNo);
+          db.addEventListener("click", function (ev) {
+            var g = ev.currentTarget.getAttribute("data-grup");
+            var gizli = tbody.querySelectorAll('tr[data-grup="' + g + '"]');
+            for (var z = 0; z < gizli.length; z++) { gizli[z].hidden = false; }
+            ev.currentTarget.parentNode.parentNode.hidden = true;
+          });
+          tdD.appendChild(db); trD.appendChild(tdD); tbody.appendChild(trD);
         }
       }
       tb.appendChild(tbody); sar.appendChild(tb); kart.appendChild(sar);

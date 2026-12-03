@@ -37489,6 +37489,11 @@
           "tr": "Sorgu için tarayıcınızda JavaScript açık olmalıdır.",
           "en": "JavaScript must be enabled in your browser to run the lookup.",
           "ar": "يجب تفعيل JavaScript في المتصفح لإجراء البحث."
+        },
+        "dahaFazla": {
+          "tr": "kayıt daha göster",
+          "en": "more records",
+          "ar": "سجلات أخرى"
         }
       },
       "data": [],
@@ -37760,6 +37765,11 @@
           "tr": "Sorgu için tarayıcınızda JavaScript açık olmalıdır.",
           "en": "JavaScript must be enabled in your browser to run the lookup.",
           "ar": "يجب تفعيل JavaScript في المتصفح لإجراء البحث."
+        },
+        "dahaFazla": {
+          "tr": "kayıt daha göster",
+          "en": "more records",
+          "ar": "سجلات أخرى"
         }
       },
       "data": [],
