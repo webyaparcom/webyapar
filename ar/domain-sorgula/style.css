@@ -556,9 +556,11 @@
     .b0000-aas-dl dd { margin-bottom: 8px; }
     .b0000-aas-cta-dugmeler, .b0000-aas-cta-btn { width: 100%; }
     .b0000-aas-kart { padding: 14px; }
-    .b0000-aas-satir-alan { grid-template-columns: minmax(0, 1fr) auto; padding: 10px 12px; }
-    .b0000-aas-satir-eylem { grid-column: 1 / -1; justify-content: stretch; }
-    .b0000-aas-satir-eylem > * { width: 100%; }
+    .b0000-aas-satir-alan { grid-template-columns: auto minmax(0, 1fr); gap: 8px 10px; padding: 10px 12px; }
+    .b0000-aas-satir-ad { grid-column: 1 / -1; overflow-wrap: break-word; }
+    .b0000-aas-satir-alan > .b0000-aas-rozet { grid-column: 1; grid-row: 2; justify-self: start; }
+    .b0000-aas-satir-eylem { grid-column: 2; grid-row: 2; justify-content: flex-end; }
+    .b0000-aas-satir-eylem > * { width: auto; }
     .b0000-aas-tablo thead { display: none; }
     .b0000-aas-tablo, .b0000-aas-tablo tbody { display: block; width: 100%; }
     .b0000-aas-tablo tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 8px 0; border-bottom: 1px solid color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent); }
