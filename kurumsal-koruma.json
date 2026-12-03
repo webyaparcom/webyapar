@@ -1,0 +1,17 @@
+{
+  "data": [
+    {
+      "tarih": "2026-12-03T16:13:50.933Z",
+      "islem": "sayfa yaması (yvi9dlb59o)",
+      "soz": "Yunus 3 Ara T94: ana menü en çok 6 kısa öğe; Kurumsal alt bilgiye",
+      "ihlaller": [
+        {
+          "tur": "menu",
+          "birim": "hub",
+          "satir": "yvi9dlb59o",
+          "mesaj": "kurumsal hub (page/kurumsal, id:yvi9dlb59o) menüden çıkarılamaz"
+        }
+      ]
+    }
+  ]
+}

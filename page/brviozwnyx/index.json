@@ -1,9 +1,9 @@
 {
   "id": "brviozwnyx",
   "name": {
-    "tr": "Domain Sorgulama",
-    "en": "Domain Lookup",
-    "ar": "البحث عن النطاق"
+    "tr": "Domain Sorgula",
+    "en": "Domain Search",
+    "ar": "بحث النطاق"
   },
   "description": {
     "tr": "Ücretsiz alan adı sorgulama: domain kime ait, kayıt firması, kayıt ve bitiş tarihi, ad sunucuları ve DNS kayıtları (A, AAAA, MX, NS, TXT, CNAME, SOA). Boştaysa hemen alalım.",
@@ -36,5 +36,5 @@
     "ar": "البحث عن النطاق — WHOIS و DNS | Webyapar"
   },
   "date": "2026-12-03T10:54:05.104Z",
-  "update": "2026-12-03T10:54:10.478Z"
+  "update": "2026-12-03T16:13:50.888Z"
 }

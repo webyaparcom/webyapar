@@ -109,9 +109,9 @@
     {
       "id": "brviozwnyx",
       "name": {
-        "tr": "Domain Sorgulama",
-        "en": "Domain Lookup",
-        "ar": "البحث عن النطاق"
+        "tr": "Domain Sorgula",
+        "en": "Domain Search",
+        "ar": "بحث النطاق"
       },
       "description": {
         "tr": "Ücretsiz alan adı sorgulama: domain kime ait, kayıt firması, kayıt ve bitiş tarihi, ad sunucuları ve DNS kayıtları (A, AAAA, MX, NS, TXT, CNAME, SOA). Boştaysa hemen alalım.",
@@ -155,7 +155,8 @@
         "tr": "Webyapar kimligi, gizlilik ve yasal bilgilendirme. Kisa ve guven veren kurumsal katman.",
         "en": "Webyapar identity, privacy and legal information.",
         "ar": "هوية Webyapar والخصوصية والمعلومات القانونية."
-      }
+      },
+      "menu": null
     },
     {
       "name": {

@@ -9,23 +9,16 @@ https://webyapar.com/tr/
 
 Webyapar: 29 sektör için hazır kurumsal, e-ticaret ve galeri web sitesi temaları. Canlı demo, Türkçe · İngilizce · Arapça, mobil uyumlu.
 
-Son eklenen tema · Yapı Market
-Yeni tema: Üçyol Yapı
-Üçyol Yapı Depoları: Konya’da üç şubeden çimento, demir, tuğla, yalıtım ve ince iş malzemesi; vinçli indirme ve şantiyeye teslim. Size en yakın depoyu bulun. Demo site; içerik kurgusaldır.
-Demoyu gör Bu temayı iste
 Hazır web sitesi temaları
 Sektörünüze hazır web sitesi — canlı deneyin
-29 sektör için tasarlanmış kurumsal, e-ticaret ve galeri temaları. Üç dilde (TR · EN · AR), mobil uyumlu; beğendiğinizi markanıza uyarlıyoruz.
-Temaları gör Sektörler
-E-ticaret temaları
-Ürününüzü vitrinden satışa
-Sepet, ödeme ve sipariş takibi hazır mağaza temaları. Ürünlerinizi ekleyin, kampanyalarınızı kurun; mağazanız üç dilde ve mobil uyumlu açılsın.
-Mağaza temaları Fiyatlar
-Galeri ve tanıtım temaları
-Markanızı çerçevelenmiş işlerle anlatın
-Otel, ajans, mimarlık ve portfolyo için görsel ağırlıklı galeri temaları. Projelerinizi, mekânlarınızı ve ekibinizi ilk bakışta okunur kılın.
-Galeri temaları Teklif alın
-01 / 04 Yeni tema
+29 sektör için kurumsal, e-ticaret ve galeri temaları. Üç dilde (TR · EN · AR), mobil uyumlu; beğendiğinizi markanıza uyarlıyoruz.
+Temaları gör Teklif al
+29
+Sektör teması
+3
+Dil
+3
+Site türü
 Alan adı
 Örnek: webyapar.com · alanadi.com.tr — uzantısız yazarsanız (ör. webyapar) 12 popüler uzantıda birden sorgularız.
 Bilgiler kayıt kuruluşlarının herkese açık RDAP/WHOIS kayıtlarından ve DNS'ten anlık okunur; boşta görünen alan adı kesin kayıt garantisi değildir.
@@ -80,24 +73,62 @@ Harita
 Demoyu gör Bu temayı iste
 Eşleşen tema yok
 Aramanızı değiştirin ya da filtreleri temizleyin.
-Nasıl çalışır?
-Dört adımda, sürprizsiz bir akış.
-1. Temayı canlı deneyin
-Sektörünüze uygun temayı seçin; masaüstü, tablet ve mobilde gerçek siteyi gezin.
-2. Markanıza uyarlayın
-Logo, renk, metin ve görseller sizin olur; üç dilde (TR · EN · AR) hazır gelir.
-3. Yayına alın
-Statik, hızlı ve https’li site; kendi alan adınız bağlanır.
-4. Birlikte büyüyün
-Yeni sayfa, yeni modül ve bakım için yanınızdayız.
-0
+Hazır sektör teması
+29 sektörden birini seçin; logo, renk ve metinleri markanıza uyarlayalım.
+Özel web tasarım
+Markanıza özel sayfa yapısı, yeni modüller ve özgün görseller.
+E-ticaret sitesi kurulumu
+Ürün, sepet, ödeme ve kargo adımlarıyla satışa hazır mağaza.
+Yayın ve bakım
+Alan adı bağlama, güvenli yayın, yedek ve içerik güncellemesi.
+Mobil uygulama
+Sitenizle aynı içerikten beslenen iOS ve Android uygulaması.
+29
 Sektör teması
-0
-Dil: TR · EN · AR
-0
-Tür: kurumsal · e-ticaret · galeri
-0 %
-Statik, hızlı yayın
+Her biri canlı demolu
+3
+Dil
+TR · EN · AR, RTL dahil
+3
+Site türü
+Kurumsal · e-ticaret · galeri
+12 +
+Yıllık deneyim
+2014'ten beri Gaziantep'te
+1
+Adım 1
+Temanı seç
+Sektörünüzün temasını canlı demoda gezin.
+2
+Adım 2
+Bize yaz
+WhatsApp'tan ya da formla isteğinizi iletin, aynı gün dönelim.
+3
+Adım 3
+Markana uyarlayalım
+Logo, renk, metin ve görselleri üç dilde yerleştiririz.
+4
+Adım 4
+Yayına alalım
+Alan adınıza bağlar, mobil ve hız denetimiyle teslim ederiz.
+Fiyatlar
+Kapsamınıza göre net teklif
+Hazır tema ya da özel tasarım — ihtiyacınızı yazın, aynı gün teklif gönderelim.
+Hazır tema
+—
+Fiyat için teklif alın
+Sektörünüze uygun tema
+Üç dil: TR · EN · AR
+Alan adı bağlama
+Teklif al
+En çok sorulan
+Özel tasarım
+—
+Kapsama göre teklif
+Markaya özel sayfa yapısı
+Yeni modül tasarımı
+Üç dil ve RTL
+Teklif al
 SSS
 Sık sorulanlar
 Temalar ve yayın hakkında kısa cevaplar.
@@ -105,9 +136,11 @@ Evet. Logo, renk paleti, metinler ve görseller değiştirilir; sayfa ve modüll
 Hayır. E-ticaret demolarında sepet tarayıcıda tutulur ve ödeme adımı simülasyondur; gerçek ödeme kurulum sırasında seçtiğiniz sağlayıcıya bağlanır.
 Evet. Arapça sayfalar tam RTL’dir: yerleşim aynalanır, Arapça yazı tipi kullanılır, fiyat ve telefon numaraları Latin hanelerle okunur kalır.
 Evet. Siteler statik olarak yayınlanır ve alan adınız CNAME kaydıyla bağlanır; https sertifikası otomatik gelir.
-Sektörünüze uygun temayı seçin
-Canlı demoları gezin, beğendiğinizi isteyin; kalanını biz hallederiz.
-Temaları gör Teklif al
+Yol tarifi al Gaziantep, Türkiye
+Telefon +90 531 679 10 14
+WhatsApp +905316791014
+E-posta info@webyapar.com
+Form İletişim formu
 
 ---
 
@@ -2102,7 +2135,7 @@ WhatsApp ile yaz E-posta gönder
 
 ---
 
-## Domain Sorgulama
+## Domain Sorgula
 https://webyapar.com/tr/domain-sorgula/
 
 Ücretsiz alan adı sorgulama: domain kime ait, kayıt firması, kayıt ve bitiş tarihi, ad sunucuları ve DNS kayıtları (A, AAAA, MX, NS, TXT, CNAME, SOA).

@@ -121,7 +121,48 @@
           "tr": "Üye menüsü",
           "en": "Member menu",
           "ar": "قائمة العضو"
-        }
+        },
+        "serit": "goster",
+        "seritbg": "#111318",
+        "serittext": "#ffffff",
+        "tel": "0531 679 10 14",
+        "eposta": "info@webyapar.com",
+        "whatsapp": "905316791014",
+        "whatsappText": {
+          "tr": "WhatsApp",
+          "en": "WhatsApp",
+          "ar": "واتساب"
+        },
+        "teklifhref": "iletisim",
+        "teklifText": {
+          "tr": "Teklif Al",
+          "en": "Get a Quote",
+          "ar": "اطلب عرضًا"
+        },
+        "altbar": "gizli",
+        "araText": {
+          "tr": "Ara",
+          "en": "Call",
+          "ar": "اتصال"
+        },
+        "menuText": {
+          "tr": "Menü",
+          "en": "Menu",
+          "ar": "القائمة"
+        },
+        "menudisi": [
+          "kurumsal"
+        ],
+        "seritlinkler": [
+          {
+            "href": "hakkimizda",
+            "text": {
+              "tr": "Kurumsal",
+              "en": "Corporate",
+              "ar": "الشركة"
+            }
+          }
+        ]
       },
       "version": "1.0.0",
       "icon": "menu",
@@ -36086,6 +36127,14 @@
         ],
         "legal": [
           {
+            "href": "hakkimizda",
+            "text": {
+              "tr": "Kurumsal",
+              "en": "Corporate",
+              "ar": "الشركة"
+            }
+          },
+          {
             "href": "gizlilikpolitikasi",
             "text": {
               "ar": "سياسة الخصوصية",
@@ -37815,6 +37864,633 @@
       "data": [],
       "id": "gavapp",
       "index": 154
+    },
+    {
+      "name": "Hero 1",
+      "desing": {
+        "stil": "bolunmus",
+        "max": "1200px",
+        "gradient": "linear-gradient(135deg, #1e3046 0%, #2a4560 50%, #152a3d 100%)",
+        "overlay": "linear-gradient(135deg, rgba(30, 48, 70, 0.88) 0%, rgba(21, 42, 61, 0.82) 100%)",
+        "title_accent": "var(--mx-site-primary, #CC1F1B)",
+        "btn_primary_bg": "var(--mx-site-primary, #CC1F1B)",
+        "btn_primary_color": "var(--mx-site-primary-contrast, #ffffff)",
+        "stat_accent": "var(--mx-site-primary, #CC1F1B)",
+        "shape1": "linear-gradient(135deg, rgba(222, 109, 38, 0.4), rgba(222, 109, 38, 0.12))",
+        "shape2": "linear-gradient(135deg, rgba(42, 69, 96, 0.55), rgba(30, 48, 70, 0.25))",
+        "shape3": "linear-gradient(135deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.04))",
+        "title": {
+          "tr": "Sektörünüze hazır web sitesi — canlı deneyin",
+          "en": "A website ready for your industry — try it live",
+          "ar": "موقع إلكتروني جاهز لقطاعك — جرّبه مباشرةً"
+        },
+        "description": {
+          "tr": "29 sektör için kurumsal, e-ticaret ve galeri temaları. Üç dilde (TR · EN · AR), mobil uyumlu; beğendiğinizi markanıza uyarlıyoruz.",
+          "en": "Corporate, e-commerce and gallery themes for 29 industries. Three languages (TR · EN · AR), mobile-ready; we adapt the one you like to your brand.",
+          "ar": "قوالب مؤسسية ومتاجر ومعارض لـ29 قطاعًا، بثلاث لغات (TR · EN · AR) ومتوافقة مع الجوال، ونكيّف ما يعجبك مع علامتك."
+        },
+        "badge": {
+          "tr": "Hazır web sitesi temaları",
+          "en": "Ready-made website themes",
+          "ar": "قوالب مواقع جاهزة"
+        },
+        "image": "/img/hero-insaat.webp",
+        "alt": {
+          "tr": "Webyapar kurumsal web sitesi teması — masaüstü ve mobil önizleme",
+          "en": "Webyapar corporate website theme — desktop and mobile preview",
+          "ar": "قالب موقع مؤسسي من ويب ياپار — معاينة على الحاسوب والجوال"
+        },
+        "btn1": {
+          "tr": "Temaları gör",
+          "en": "Browse themes",
+          "ar": "تصفّح القوالب"
+        },
+        "btn1_url": "temalar",
+        "btn2": {
+          "tr": "Teklif al",
+          "en": "Get a quote",
+          "ar": "احصل على عرض"
+        },
+        "btn2_url": "iletisim",
+        "stats": {
+          "tr": "29|Sektör teması|3|Dil|3|Site türü",
+          "en": "29|Industry themes|3|Languages|3|Site types",
+          "ar": "29|قالبًا للقطاعات|3|لغات|3|أنواع المواقع"
+        }
+      },
+      "category": "hero",
+      "description": "Gradient hero: istatistikler, CTA, görsel alanı. Metinler cok dilli (tr/en/ar); renkler --gradient--, --btn_primary_bg-- ile markaya uyumlanır. Buton URL pathnext (urunler, iletisim). Görsel varyant desing.stil (31 Eki 2026): \"\" klasik (koyu gradient, görsel + şekiller, bugünkü görünüm) · \"bolunmus\" (sayfa zemini, metin sol/RTL sağ, görsel yuvarlak köşeli dik kart, arkasında kaymış primary plaka) · \"alt-kart\" (görsel tam genişlik geniş bant, metin alttan binen ortalı yüzey kartı). Varyantlarda yazı var(--mx-site-text), zemin bg/surface token; birincil düğme btn_primary_bg/btn_primary_color çifti kalır.",
+      "version": "1.2.0",
+      "icon": "hero",
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "8b7pb3",
+      "path": "hero-1",
+      "local": "body",
+      "data": [],
+      "index": 155
+    },
+    {
+      "name": {
+        "tr": "Hizmet Grid 2 — İkonlu liste",
+        "en": "Service Grid 2 — List with icons"
+      },
+      "description": {
+        "tr": "İki sütunlu ikonlu hizmet listesi: her satırda ikon kutusu, hizmet adı, kısa açıklama ve isteğe bağlı bağlantı oku. Kart yok — ince ayraçlı sakin liste. Veri data[] ya da sitenin sayfa kovası (kaynak: sayfa).",
+        "en": "Two-column service list with icons: icon tile, service name, short text and optional link arrow per row. No cards — calm hairline-divided list. Data from data[] or the site page bucket (kaynak: sayfa)."
+      },
+      "path": "hizmet-grid-2",
+      "category": "hizmet-grid",
+      "subCategory": "ikonlu-liste",
+      "version": "1.0.0",
+      "update": "2026-11-01",
+      "icon": "format_list_bulleted",
+      "tags": [
+        "hizmet",
+        "services",
+        "liste",
+        "ikon"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data (render zamanı)"
+      },
+      "desing": {
+        "max": "1200px",
+        "eyebrow": {
+          "tr": "Hizmetler",
+          "en": "Services",
+          "ar": "الخدمات"
+        },
+        "title": {
+          "tr": "Tema seçiminden yayına, tek ekip",
+          "en": "From choosing a theme to going live, one team",
+          "ar": "من اختيار القالب إلى النشر، فريق واحد"
+        },
+        "description": {
+          "tr": "Hazır temayla hızlı başlayın ya da markanıza özel tasarlayalım.",
+          "en": "Start fast with a ready-made theme or let us design one for your brand.",
+          "ar": "ابدأ بسرعة بقالب جاهز أو دعنا نصمّم موقعًا خاصًا بعلامتك."
+        },
+        "linkText": {
+          "tr": "Tüm hizmetler",
+          "en": "All services",
+          "ar": "كل الخدمات"
+        },
+        "listeLabel": {
+          "tr": "Hizmetler",
+          "en": "Services",
+          "ar": "الخدمات"
+        },
+        "kaynak": "data",
+        "page": "products",
+        "category": "",
+        "size": 6,
+        "varsayilanIkon": "design_services"
+      },
+      "data": [
+        {
+          "ikon": "dashboard_customize",
+          "url": "temalar",
+          "baslik": {
+            "tr": "Hazır sektör teması",
+            "en": "Ready-made industry theme",
+            "ar": "قالب جاهز للقطاع"
+          },
+          "metin": {
+            "tr": "29 sektörden birini seçin; logo, renk ve metinleri markanıza uyarlayalım.",
+            "en": "Pick one of 29 industries; we adapt logo, colours and copy to your brand.",
+            "ar": "اختر قطاعًا من 29 قطاعًا، ونكيّف الشعار والألوان والنصوص مع علامتك."
+          }
+        },
+        {
+          "ikon": "design_services",
+          "url": "hizmetler",
+          "baslik": {
+            "tr": "Özel web tasarım",
+            "en": "Custom web design",
+            "ar": "تصميم مواقع مخصّص"
+          },
+          "metin": {
+            "tr": "Markanıza özel sayfa yapısı, yeni modüller ve özgün görseller.",
+            "en": "A page structure of your own, new modules and original visuals.",
+            "ar": "هيكل صفحات خاص بعلامتك ووحدات جديدة وصور أصلية."
+          }
+        },
+        {
+          "ikon": "shopping_cart",
+          "url": "e-ticaret-sitesi-kurulumu",
+          "baslik": {
+            "tr": "E-ticaret sitesi kurulumu",
+            "en": "E-commerce store setup",
+            "ar": "إنشاء متجر إلكتروني"
+          },
+          "metin": {
+            "tr": "Ürün, sepet, ödeme ve kargo adımlarıyla satışa hazır mağaza.",
+            "en": "A store ready to sell, with products, cart, payment and shipping.",
+            "ar": "متجر جاهز للبيع مع المنتجات والسلة والدفع والشحن."
+          }
+        },
+        {
+          "ikon": "cloud_done",
+          "url": "hizmetler",
+          "baslik": {
+            "tr": "Yayın ve bakım",
+            "en": "Publishing and maintenance",
+            "ar": "النشر والصيانة"
+          },
+          "metin": {
+            "tr": "Alan adı bağlama, güvenli yayın, yedek ve içerik güncellemesi.",
+            "en": "Domain connection, secure hosting, backups and content updates.",
+            "ar": "ربط النطاق والنشر الآمن والنسخ الاحتياطي وتحديث المحتوى."
+          }
+        },
+        {
+          "ikon": "smartphone",
+          "url": "hizmetler",
+          "baslik": {
+            "tr": "Mobil uygulama",
+            "en": "Mobile app",
+            "ar": "تطبيق الجوال"
+          },
+          "metin": {
+            "tr": "Sitenizle aynı içerikten beslenen iOS ve Android uygulaması.",
+            "en": "An iOS and Android app fed by the same content as your site.",
+            "ar": "تطبيق iOS وAndroid يستمد محتواه من موقعك نفسه."
+          }
+        }
+      ],
+      "id": "a1d7u6",
+      "local": "body",
+      "index": 156
+    },
+    {
+      "name": "Sayaç Şeridi (Stats 2)",
+      "description": "Tam genişlik renkli şerit (bgcolor/textcolor ÇİFT token), 3–5 sayaç: sayılar görünürken yukarı sayar (IntersectionObserver; reduced-motion ya da JS yoksa son değer doğrudan), önek/sonek (+, %, ₺), kısa açıklama, isteğe bağlı CSS desen (noktalar | cizgiler | yok). Sayı biçimi dile göre (Arapçada Latin hane). desing.stil: serit | kartli | ayrik-cizgili. Veri: data[] = [{deger, onek, sonek, ondalik?, etiket{tr,en,ar}, aciklama{}, ikon?}]. Koyu mod paletten; RTL mantıksal CSS.",
+      "version": "1.0.0",
+      "icon": "insights",
+      "category": "stats",
+      "tags": [
+        "istatistik",
+        "sayaç",
+        "stats",
+        "counter",
+        "şerit",
+        "ar"
+      ],
+      "desing": {
+        "stil": "",
+        "desen": "yok",
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-primary, #2563eb)",
+        "textcolor": "var(--mx-site-primary-contrast, #ffffff)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-primary-contrast, #ffffff) 90%, var(--mx-site-primary, #2563eb))",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-primary-contrast, #ffffff) 26%, transparent)",
+        "radius": "var(--mx-radius-lg, 16px)",
+        "sure": 400,
+        "title": {
+          "tr": "Rakamlarla Webyapar",
+          "en": "Webyapar in numbers",
+          "ar": "ويب ياپار بالأرقام"
+        },
+        "description": {
+          "tr": "Ana sayfada gördüğünüz her sayı sitede doğrulanabilir.",
+          "en": "Every number on this page can be verified on the site.",
+          "ar": "كل رقم تراه هنا يمكن التحقق منه في الموقع."
+        }
+      },
+      "data": [
+        {
+          "deger": 29,
+          "onek": "",
+          "sonek": "",
+          "ikon": "grid_view",
+          "etiket": {
+            "tr": "Sektör teması",
+            "en": "Industry themes",
+            "ar": "قالبًا للقطاعات"
+          },
+          "aciklama": {
+            "tr": "Her biri canlı demolu",
+            "en": "Each with a live demo",
+            "ar": "لكلٍّ منها عرض مباشر"
+          }
+        },
+        {
+          "deger": 3,
+          "onek": "",
+          "sonek": "",
+          "ikon": "translate",
+          "etiket": {
+            "tr": "Dil",
+            "en": "Languages",
+            "ar": "لغات"
+          },
+          "aciklama": {
+            "tr": "TR · EN · AR, RTL dahil",
+            "en": "TR · EN · AR, RTL included",
+            "ar": "TR · EN · AR مع دعم RTL"
+          }
+        },
+        {
+          "deger": 3,
+          "onek": "",
+          "sonek": "",
+          "ikon": "category",
+          "etiket": {
+            "tr": "Site türü",
+            "en": "Site types",
+            "ar": "أنواع المواقع"
+          },
+          "aciklama": {
+            "tr": "Kurumsal · e-ticaret · galeri",
+            "en": "Corporate · e-commerce · gallery",
+            "ar": "مؤسسي · متجر · معرض"
+          }
+        },
+        {
+          "deger": 12,
+          "onek": "",
+          "sonek": "+",
+          "ikon": "history",
+          "etiket": {
+            "tr": "Yıllık deneyim",
+            "en": "Years of experience",
+            "ar": "سنة من الخبرة"
+          },
+          "aciklama": {
+            "tr": "2014'ten beri Gaziantep'te",
+            "en": "In Gaziantep since 2014",
+            "ar": "في غازي عنتاب منذ 2014"
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "yce8fp",
+      "path": "stats-2",
+      "local": "body",
+      "index": 157
+    },
+    {
+      "name": "Süreç Adımları",
+      "description": "3–6 adımlık süreç anlatımı: çizgi/ok ile bağlı daire numaralar, altında başlık + metin. Aktif adım vurgusu kaydırmayla ilerler (IntersectionObserver; JS yoksa tüm adımlar düz görünür). desing.stil: yatay (çizgiyle bağlı sıra; mobilde dikey zaman çizgisi) | dikey (iki yanlı zaman çizgisi) | kartli (kart + ok ayraç). Veri: data[] = [{no?, baslik{tr,en,ar}, metin{}, ikon?}]. Renkler yalnız token; koyu mod otomatik; RTL'de ok/çizgi yönü aynalanır.",
+      "version": "1.0.0",
+      "icon": "timeline",
+      "category": "surec",
+      "tags": [
+        "süreç",
+        "adım",
+        "zaman çizgisi",
+        "process",
+        "steps",
+        "ar"
+      ],
+      "desing": {
+        "stil": "yatay",
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #CC1F1B)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent)",
+        "radius": "var(--mx-radius-lg, 16px)",
+        "eyebrow": {
+          "tr": "Nasıl çalışıyoruz?",
+          "en": "How we work",
+          "ar": "كيف نعمل؟"
+        },
+        "title": {
+          "tr": "Dört adımda yayında",
+          "en": "Live in four steps",
+          "ar": "على الإنترنت في أربع خطوات"
+        },
+        "description": {
+          "tr": "İlk mesajdan yayına kadar her adımı önceden bilirsiniz.",
+          "en": "From the first message to launch, you know every step in advance.",
+          "ar": "من الرسالة الأولى حتى النشر، تعرف كل خطوة مسبقًا."
+        },
+        "stepLabel": {
+          "tr": "Adım {n}",
+          "en": "Step {n}",
+          "ar": "الخطوة {n}"
+        },
+        "listLabel": {
+          "tr": "Süreç adımları",
+          "en": "Process steps",
+          "ar": "خطوات العملية"
+        }
+      },
+      "data": [
+        {
+          "ikon": "search",
+          "baslik": {
+            "tr": "Temanı seç",
+            "en": "Pick a theme",
+            "ar": "اختر قالبك"
+          },
+          "metin": {
+            "tr": "Sektörünüzün temasını canlı demoda gezin.",
+            "en": "Browse your industry's theme in a live demo.",
+            "ar": "تصفّح قالب قطاعك في عرض مباشر."
+          }
+        },
+        {
+          "ikon": "forum",
+          "baslik": {
+            "tr": "Bize yaz",
+            "en": "Message us",
+            "ar": "راسلنا"
+          },
+          "metin": {
+            "tr": "WhatsApp'tan ya da formla isteğinizi iletin, aynı gün dönelim.",
+            "en": "Send your request on WhatsApp or via the form; we reply the same day.",
+            "ar": "أرسل طلبك عبر واتساب أو النموذج، ونرد في اليوم نفسه."
+          }
+        },
+        {
+          "ikon": "palette",
+          "baslik": {
+            "tr": "Markana uyarlayalım",
+            "en": "We adapt it to your brand",
+            "ar": "نكيّفه مع علامتك"
+          },
+          "metin": {
+            "tr": "Logo, renk, metin ve görselleri üç dilde yerleştiririz.",
+            "en": "We place your logo, colours, copy and images in three languages.",
+            "ar": "نضع شعارك وألوانك ونصوصك وصورك بثلاث لغات."
+          }
+        },
+        {
+          "ikon": "rocket_launch",
+          "baslik": {
+            "tr": "Yayına alalım",
+            "en": "We go live",
+            "ar": "ننشره"
+          },
+          "metin": {
+            "tr": "Alan adınıza bağlar, mobil ve hız denetimiyle teslim ederiz.",
+            "en": "We connect your domain and hand over after mobile and speed checks.",
+            "ar": "نربط نطاقك ونسلّم الموقع بعد فحص الجوال والسرعة."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "txqs1i",
+      "path": "surec-adimlar",
+      "local": "body",
+      "index": 158
+    },
+    {
+      "name": "Fiyatlandırma 1",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-surface, #f6f6f4)",
+        "cardbg": "var(--mx-site-bg, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "accent": "var(--mx-site-primary, #CC1F1B)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "badge": {
+          "tr": "Fiyatlar",
+          "en": "Pricing",
+          "ar": "الأسعار"
+        },
+        "title": {
+          "tr": "Kapsamınıza göre net teklif",
+          "en": "A clear quote for your scope",
+          "ar": "عرض سعر واضح حسب احتياجك"
+        },
+        "description": {
+          "tr": "Hazır tema ya da özel tasarım — ihtiyacınızı yazın, aynı gün teklif gönderelim.",
+          "en": "Ready-made theme or custom design — tell us what you need and get a quote the same day.",
+          "ar": "قالب جاهز أو تصميم مخصّص — أخبرنا بما تحتاجه ونرسل لك عرضًا في اليوم نفسه."
+        }
+      },
+      "data": [
+        {
+          "plan": {
+            "tr": "Hazır tema",
+            "en": "Ready-made theme",
+            "ar": "قالب جاهز"
+          },
+          "price": "—",
+          "note": {
+            "tr": "Fiyat için teklif alın",
+            "en": "Request a quote for pricing",
+            "ar": "اطلب عرض سعر لمعرفة السعر"
+          },
+          "features": {
+            "tr": "Sektörünüze uygun tema|Üç dil: TR · EN · AR|Alan adı bağlama",
+            "en": "A theme for your industry|Three languages: TR · EN · AR|Domain connection",
+            "ar": "قالب مناسب لقطاعك|ثلاث لغات: TR · EN · AR|ربط النطاق"
+          },
+          "ctaText": {
+            "tr": "Teklif al",
+            "en": "Get a quote",
+            "ar": "احصل على عرض"
+          },
+          "ctaUrl": "iletisim",
+          "featured": false
+        },
+        {
+          "plan": {
+            "tr": "Özel tasarım",
+            "en": "Custom design",
+            "ar": "تصميم مخصّص"
+          },
+          "price": "—",
+          "note": {
+            "tr": "Kapsama göre teklif",
+            "en": "Quoted by scope",
+            "ar": "عرض سعر حسب النطاق"
+          },
+          "features": {
+            "tr": "Markaya özel sayfa yapısı|Yeni modül tasarımı|Üç dil ve RTL",
+            "en": "A page structure of your own|New module design|Three languages and RTL",
+            "ar": "هيكل صفحات خاص بعلامتك|تصميم وحدات جديدة|ثلاث لغات واتجاه RTL"
+          },
+          "ctaText": {
+            "tr": "Teklif al",
+            "en": "Get a quote",
+            "ar": "احصل على عرض"
+          },
+          "ctaUrl": "iletisim",
+          "featured": true,
+          "flag": {
+            "tr": "En çok sorulan",
+            "en": "Most requested",
+            "ar": "الأكثر طلبًا"
+          }
+        }
+      ],
+      "category": "pricing",
+      "description": "Fiyatlandırma kartları modülü. Plan adı, fiyat, özellik listesi ve CTA butonlarını responsive grid düzende gösterir. Öne çıkan plan vurgusu (featured + rozet), çok dilli veri ve animasyonlu giriş içerir.",
+      "version": "1.0.0",
+      "icon": "payments",
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "4exnsc",
+      "path": "pricing-1",
+      "local": "body",
+      "index": 159
+    },
+    {
+      "name": {
+        "tr": "İletişim Büyük Düğmeler",
+        "en": "Contact Buttons",
+        "ar": "أزرار الاتصال"
+      },
+      "description": "Her kanal ekran genişliğinde büyük, dokunmatik bir düğme: ikon, eylem yazısı ve değer; telefonda başparmakla tek dokunuş. Mobil-öncelikli: liste değil eylem; özellikle telefonla arama/WhatsApp'ın baskın olduğu yerel işletmeler için. Kanallar desing'den (adres · telefon · WhatsApp · e-posta · saat) + data satırları; etiketler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Kanal yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "touch_app",
+      "category": "contact",
+      "subCategory": "big-buttons",
+      "tags": [
+        "contact",
+        "buttons",
+        "mobile-first",
+        "action",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "var(--mx-radius-lg, 16px)",
+        "ust": {
+          "tr": "İletişim",
+          "en": "Contact",
+          "ar": "اتصل بنا"
+        },
+        "baslik": {
+          "tr": "Sorunuz mu var? Hemen yazın",
+          "en": "Have a question? Message us now",
+          "ar": "لديك سؤال؟ راسلنا الآن"
+        },
+        "metin": {
+          "tr": "Tema, fiyat ya da alan adı için WhatsApp'tan yazın ya da arayın; aynı gün dönüyoruz.",
+          "en": "Write on WhatsApp or call us about themes, pricing or domains; we reply the same day.",
+          "ar": "راسلنا عبر واتساب أو اتصل بنا بخصوص القوالب أو الأسعار أو النطاقات، ونرد في اليوم نفسه."
+        },
+        "adres": {
+          "tr": "Gaziantep, Türkiye",
+          "en": "Gaziantep, Türkiye",
+          "ar": "غازي عنتاب، تركيا"
+        },
+        "telefon": "+90 531 679 10 14",
+        "eposta": "info@webyapar.com",
+        "whatsapp": "905316791014",
+        "saat": "",
+        "haritaUrl": "",
+        "haritaGomme": "",
+        "waMesaj": {
+          "tr": "Merhaba, Webyapar sitesinden yazıyorum. Web sitesi için bilgi almak istiyorum.",
+          "en": "Hello, I'm writing from the Webyapar website. I'd like information about a website.",
+          "ar": "مرحبًا، أكتب من موقع ويب ياپار. أود الاستفسار عن موقع إلكتروني."
+        },
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "ikon": "contact_page",
+          "deger": {
+            "tr": "İletişim formu",
+            "en": "Contact form",
+            "ar": "نموذج الاتصال"
+          },
+          "url": "iletisim",
+          "baslik": {
+            "tr": "Form",
+            "en": "Form",
+            "ar": "النموذج"
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "ikon": "Material Symbols adı (kanal türü ikondan da anlaşılır: mail · call · location_on · schedule)",
+          "deger": "dil sözlüğü (görünen değer, zorunlu; eski `text`)",
+          "url": "bağlantı (boşsa e-posta/telefon/haritadan türetilir)",
+          "baslik": "dil sözlüğü (kanal etiketi)"
+        }
+      },
+      "id": "6n6un4",
+      "path": "iletisim-buyuk-dugmeler",
+      "local": "body",
+      "index": 160
     }
   ]
 }
