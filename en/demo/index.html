@@ -132,7 +132,7 @@
 </script>
   
   <meta name="mx-cerez-simge" content="gizle" />
-<link rel="stylesheet" href="style.css?v=4cf8ddd4">
+<link rel="stylesheet" href="style.css?v=c9b3f931">
 </head>
 
 <body>
@@ -705,6 +705,464 @@
 </footer>
 <nav class="f0000-f9__bar" aria-label="Main menu"><a class="f0000-f9__bar-oge" href="/en/"><span class="material-symbols-outlined" aria-hidden="true">home</span><span class="f0000-f9__bar-ad">Home</span></a><a class="f0000-f9__bar-oge" href="/en/temalar/"><span class="material-symbols-outlined" aria-hidden="true">menu_book</span><span class="f0000-f9__bar-ad">Themes</span></a><a class="f0000-f9__bar-oge" href="/en/sektorler/"><span class="material-symbols-outlined" aria-hidden="true">menu_book</span><span class="f0000-f9__bar-ad">Industries</span></a><a class="f0000-f9__bar-oge" href="/en/hizmetler/"><span class="material-symbols-outlined" aria-hidden="true">menu_book</span><span class="f0000-f9__bar-ad">Services</span></a><a class="f0000-f9__bar-oge" href="/en/fiyatlar/"><span class="material-symbols-outlined" aria-hidden="true">menu_book</span><span class="f0000-f9__bar-ad">Pricing</span></a></nav>
 
+<div id="ayten-7k8wap" class="f0001-ayten" data-ayten="1" dir="ltr" hidden>
+  <script type="application/json" class="f0001-ayten-veri">{"dil":"en","api":"https://webyapar.com/api/ayten","turnstile":"0x4AAAAAAGeecLM92cr2Z9rc","kvkk":"/en/kisiselveriler/","ad":"Ayten","metin":{"balonMetin":"Ask Ayten","ac":"Open chat with Ayten","baslik":"Ayten · Webyapar","altBaslik":"Sales advisor · usually replies right away","kapat":"Close chat","karsilama":"Hi, I'm Ayten 👋 A website, an online store or a domain… Tell me briefly what you have in mind and we'll look at it together.","yer":"Type your message…","gonder":"Send","yaziyor":"Ayten is typing…","dogrulaniyor":"Running a quick security check…","not":"Ayten is an AI-powered assistant; prices and offers are confirmed by our team. Please don't share sensitive personal data in the chat.","ozetBaslik":"Request summary","etiketAd":"Name","etiketIletisim":"Contact","etiketHizmet":"Service","etiketTutar":"Amount","kvkkMetin":"Privacy notice (KVKK): Your name and contact details are processed by Webyapar under Turkish Law No. 6698 only to follow up on this request and are stored with the request summary; they are not sold to third parties and no payment details are taken. Your chat messages are sent to our AI service provider (abroad) to generate replies and are not stored by us. Your rights and details:","kvkkLink":"Personal Data","kvkkKutu":"I have read the notice and agree that my details are recorded for this request.","onayBtn":"I confirm (Onaylıyorum)","onayIpucu":"Tick the box first to confirm.","basarili":"Thank you! Your request has reached us; our team will get back to you shortly.","hataGenel":"Something went wrong — could you try again in a moment?","hataBaglanti":"Couldn't connect. Check your connection and try again.","hataDogrulama":"The security check couldn't be completed. Please reload and try again.","hataHiz":"That was a bit fast 🙂 Please write again in a minute.","hataOturumSiniri":"This chat has reached its message limit. You can reach us from the Contact page.","hataKota":"Ayten is very busy right now. You can reach us via the Contact page or WhatsApp.","hataUzun":"The message is too long; keep it under 800 characters.","hataOzet":"This summary is no longer valid; ask Ayten for an updated one.","hataZaten":"This request has already been recorded.","kalanAz":"Messages left in this chat:"}}</script>
+</div>
+
+<script>
+
+(function () {
+  "use strict";
+  if (window.aytenSohbetKuruldu) { return; }
+  var kokler = document.querySelectorAll("[data-ayten]");
+  if (!kokler.length) { return; }
+  var kok = kokler[0];
+  var V = {};
+  try { V = JSON.parse((kok.querySelector("script[type='application/json']") || {}).textContent || "{}"); } catch (e) { V = {}; }
+  var M = V.metin || {};
+  var DIL = V.dil === "en" || V.dil === "ar" ? V.dil : "tr";
+  var API = apiTaban(V.api);
+  var ANAHTAR = typeof V.turnstile === "string" && /^[0-9A-Za-z_\x2d]{10,100}$/.test(V.turnstile) ? V.turnstile : "";
+  
+  if (!API || !ANAHTAR || !window.fetch || !window.JSON) { return; }
+  window.aytenSohbetKuruldu = true;
+
+  var GECMIS_UST = 6;
+  var ILETI_UST = 800;
+  var DEPO = "aytenSohbet";
+  var TS_BETIK = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+  var ONAY_METNI = "onaylıyorum";
+  
+  var YURT_DISI = {
+    tr: "İletileriniz yanıt üretmek için yurt dışındaki yapay zekâ hizmet sağlayıcımıza iletilir; bizde saklanmaz.",
+    en: "Your messages are sent to our AI service provider abroad to generate replies; we do not store them.",
+    ar: "تُرسل رسائلك إلى مزوّد خدمة الذكاء الاصطناعي خارج تركيا لتوليد الردود، ولا نحتفظ بها."
+  };
+  
+  var EPOSTA_DESEN = /[^\s\x40]+\x40[^\s\x40]+\.[^\s\x40]+/g;
+  var TEL_DESEN = /\+?\d[\d\s().\x2d]{8,}\d/g;
+  function maskele(t) { return String(t).replace(EPOSTA_DESEN, "•••").replace(TEL_DESEN, "•••"); }
+  function turMaskele(o) { return { rol: o.rol, metin: maskele(o.metin) }; }
+  
+  var MASKE_NOT = {
+    tr: "Güvenliğiniz için telefon ve e-posta bilgileriniz bu tarayıcıda saklanmaz; Ayten gerekirse yeniden isteyebilir.",
+    en: "For your security, phone and email details are not kept in this browser; Ayten may ask for them again.",
+    ar: "حفاظًا على أمانك لا نحتفظ برقم الهاتف أو البريد الإلكتروني في هذا المتصفح؛ قد تطلبها أيتن مرة أخرى."
+  };
+  
+  var SATIS_SINIRI = {
+    tr: "Bu bağlantıdan bugün alınabilecek talep sınırı doldu. İletişim sayfasından ya da WhatsApp'tan bize doğrudan yazabilirsiniz.",
+    en: "The request limit for this connection has been reached for today. You can write to us directly via the Contact page or WhatsApp.",
+    ar: "تم بلوغ حدّ الطلبات لهذا الاتصال اليوم. يمكنك مراسلتنا مباشرة عبر صفحة الاتصال أو واتساب."
+  };
+  var maskeliGeri = false;
+  var HATA = {
+    dogrulama: "hataDogrulama", hiz: "hataHiz", oturum_siniri: "hataOturumSiniri", kota: "hataKota", model: "hataKota",
+    uzun: "hataUzun", ozet: "hataOzet", zaten: "hataZaten", baglanti: "hataBaglanti", yapilandirma: "hataKota"
+  };
+
+  var durum = { oturum: "", gecmis: [], gorunen: [], ozet: null, acik: false, mesgul: false };
+  var tsSoz = null;
+  var tsWidget = null;
+  var tsBekleyen = null;
+
+  
+  function apiTaban(v) {
+    var s = String(v == null ? "" : v).trim();
+    if (!s) { return ""; }
+    var u;
+    try { u = new URL(s, window.location.origin); } catch (e) { return ""; }
+    if (u.protocol !== "https:" && !(u.protocol === "http:" && /^(localhost|127\.0\.0\.1)$/.test(u.hostname))) { return ""; }
+    if (u.search || u.hash || u.username || u.password) { return ""; }
+    return (u.origin + u.pathname).replace(/\/+$/, "");
+  }
+  function m(ad) { return typeof M[ad] === "string" ? M[ad] : ""; }
+  function el(tag, sinif, metin) {
+    var n = document.createElement(tag);
+    if (sinif) { n.className = sinif; }
+    if (metin !== undefined && metin !== null) { n.textContent = String(metin); }
+    return n;
+  }
+  function depoYaz() {
+    try {
+      var oz = durum.ozet ? JSON.parse(JSON.stringify(durum.ozet)) : null;
+      if (oz && typeof oz.iletisim === "string") { oz.iletisim = maskele(oz.iletisim); }
+      window.sessionStorage.setItem(DEPO, JSON.stringify({
+        oturum: durum.oturum, gecmis: durum.gecmis.map(turMaskele), gorunen: durum.gorunen.slice(-30).map(turMaskele), ozet: oz
+      }));
+    } catch (e) {  }
+  }
+  function depoOku() {
+    try {
+      var d = JSON.parse(window.sessionStorage.getItem(DEPO) || "null");
+      if (!d || typeof d !== "object") { return; }
+      if (typeof d.oturum === "string" && /^[0-9a-f\x2d]{36}$/i.test(d.oturum)) { durum.oturum = d.oturum; }
+      if (Array.isArray(d.gecmis)) { durum.gecmis = d.gecmis.filter(gecerliTur).slice(-GECMIS_UST); }
+      maskeliGeri = durum.gecmis.some(function (o) { return o.metin.indexOf("•••") !== -1; });
+      if (Array.isArray(d.gorunen)) { durum.gorunen = d.gorunen.filter(gecerliTur).slice(-30); }
+      if (d.ozet && typeof d.ozet === "object" && typeof d.ozet.ozet_id === "string") { durum.ozet = d.ozet; }
+    } catch (e) {  }
+  }
+  function gecerliTur(o) {
+    return o && (o.rol === "kullanici" || o.rol === "asistan" || o.rol === "sistem") && typeof o.metin === "string";
+  }
+
+  
+  kok.hidden = false;
+  kok.setAttribute("lang", DIL);
+  var panelId = "ayten-panel-" + Math.random().toString(36).slice(2, 8);
+  var balon = el("button", "f0001-ayten-balon");
+  balon.type = "button";
+  balon.setAttribute("aria-expanded", "false");
+  balon.setAttribute("aria-controls", panelId);
+  balon.setAttribute("aria-label", m("ac"));
+  var avatar = el("span", "f0001-ayten-avatar", (V.ad || "A").charAt(0));
+  avatar.setAttribute("aria-hidden", "true");
+  balon.appendChild(avatar);
+  balon.appendChild(el("span", "f0001-ayten-balon-metin", m("balonMetin")));
+
+  var panel = el("section", "f0001-ayten-panel");
+  panel.id = panelId;
+  panel.hidden = true;
+  panel.setAttribute("role", "dialog");
+  panel.setAttribute("aria-label", m("baslik"));
+  var ust = el("div", "f0001-ayten-ust");
+  var ustAvatar = el("span", "f0001-ayten-avatar", (V.ad || "A").charAt(0));
+  ustAvatar.setAttribute("aria-hidden", "true");
+  var ustMetin = el("div", "f0001-ayten-ust-metin");
+  ustMetin.appendChild(el("h2", "f0001-ayten-baslik", m("baslik")));
+  ustMetin.appendChild(el("p", "f0001-ayten-alt", m("altBaslik")));
+  var kapat = el("button", "f0001-ayten-kapat", "×");
+  kapat.type = "button";
+  kapat.setAttribute("aria-label", m("kapat"));
+  ust.appendChild(ustAvatar);
+  ust.appendChild(ustMetin);
+  ust.appendChild(kapat);
+
+  var gunluk = el("div", "f0001-ayten-gunluk");
+  gunluk.setAttribute("role", "log");
+  gunluk.setAttribute("aria-live", "polite");
+  var yaziyor = el("p", "f0001-ayten-yaziyor", m("yaziyor"));
+  yaziyor.hidden = true;
+  var tsKap = el("div", "f0001-ayten-ts");
+  var durumP = el("p", "f0001-ayten-durum");
+  durumP.setAttribute("role", "status");
+  var form = el("form", "f0001-ayten-form");
+  form.setAttribute("novalidate", "");
+  var giris = el("textarea", "f0001-ayten-giris");
+  giris.rows = 1;
+  giris.maxLength = ILETI_UST;
+  giris.placeholder = m("yer");
+  giris.setAttribute("aria-label", m("yer"));
+  giris.setAttribute("autocomplete", "off");
+  giris.setAttribute("dir", "auto");
+  var gonder = el("button", "f0001-ayten-gonder", m("gonder"));
+  gonder.type = "submit";
+  form.appendChild(giris);
+  form.appendChild(gonder);
+  var notP = el("p", "f0001-ayten-not", (m("not") ? m("not") + " " : "") + YURT_DISI[DIL] + " ");
+  var notYol = typeof V.kvkk === "string" && /^(\/(?!\/)|https:\/\/)/.test(V.kvkk) ? V.kvkk : "";
+  if (notYol) {
+    var notA = el("a", "", m("kvkkLink"));
+    notA.href = notYol;
+    notA.target = "_blank";
+    notA.rel = "noopener";
+    notP.appendChild(notA);
+  }
+
+  panel.appendChild(ust);
+  panel.appendChild(gunluk);
+  panel.appendChild(tsKap);
+  panel.appendChild(durumP);
+  panel.appendChild(form);
+  panel.appendChild(notP);
+  kok.appendChild(balon);
+  kok.appendChild(panel);
+
+  function durumYaz(tur, metin) { durumP.setAttribute("data-tur", tur); durumP.textContent = metin || ""; }
+  function asagi() { gunluk.scrollTop = gunluk.scrollHeight; }
+  function iletiBas(rol, metin) {
+    var p = el("p", "f0001-ayten-ileti", metin);
+    p.setAttribute("data-rol", rol);
+    p.setAttribute("dir", "auto");
+    gunluk.insertBefore(p, yaziyor.parentNode === gunluk ? yaziyor : null);
+    asagi();
+  }
+  function iletiEkle(rol, metin, gecmiseKat) {
+    iletiBas(rol, metin);
+    durum.gorunen.push({ rol: rol, metin: metin });
+    if (gecmiseKat) {
+      durum.gecmis.push({ rol: rol, metin: String(metin).slice(0, ILETI_UST) });
+      if (durum.gecmis.length > GECMIS_UST) { durum.gecmis = durum.gecmis.slice(-GECMIS_UST); }
+    }
+    depoYaz();
+  }
+
+  
+  var ozetKart = null;
+  function ozetKaldir() { if (ozetKart && ozetKart.parentNode) { ozetKart.parentNode.removeChild(ozetKart); } ozetKart = null; }
+  function ozetGoster(oz) {
+    ozetKaldir();
+    if (!oz || typeof oz.ozet_id !== "string") { return; }
+    var kart = el("div", "f0001-ayten-ozet");
+    kart.appendChild(el("h3", "", m("ozetBaslik")));
+    if (oz.metin) { var ozm = el("p", "f0001-ayten-ozet-metin", oz.metin); ozm.setAttribute("dir", "auto"); kart.appendChild(ozm); }
+    var dl = el("dl");
+    [["etiketAd", oz.ad], ["etiketIletisim", oz.iletisim], ["etiketHizmet", oz.hizmet], ["etiketTutar", oz.tutar]].forEach(function (s) {
+      if (s[1] === undefined || s[1] === null || s[1] === "") { return; }
+      dl.appendChild(el("dt", "", m(s[0])));
+      var dd = el("dd", "", s[1]);
+      dd.setAttribute("dir", s[0] === "etiketIletisim" ? "ltr" : "auto");
+      dl.appendChild(dd);
+    });
+    if (dl.childNodes.length) { kart.appendChild(dl); }
+    var kvkk = el("p", "f0001-ayten-kvkk", m("kvkkMetin") + " ");
+    var kvkkYol = typeof V.kvkk === "string" && /^(\/(?!\/)|https:\/\/)/.test(V.kvkk) ? V.kvkk : "";
+    if (kvkkYol) {
+      var a = el("a", "", m("kvkkLink"));
+      a.href = kvkkYol;
+      a.target = "_blank";
+      a.rel = "noopener";
+      kvkk.appendChild(a);
+    }
+    kart.appendChild(kvkk);
+    var etiket = el("label", "f0001-ayten-kutu");
+    var kutu = el("input");
+    kutu.type = "checkbox";
+    etiket.appendChild(kutu);
+    etiket.appendChild(el("span", "", m("kvkkKutu")));
+    kart.appendChild(etiket);
+    var btn = el("button", "f0001-ayten-onay", m("onayBtn"));
+    btn.type = "button";
+    btn.disabled = true;
+    btn.title = m("onayIpucu");
+    kutu.addEventListener("change", function () { btn.disabled = !kutu.checked; btn.title = kutu.checked ? "" : m("onayIpucu"); });
+    btn.addEventListener("click", function () {
+      if (!kutu.checked || durum.mesgul) { return; }
+      onayla(oz, btn, kutu);
+    });
+    kart.appendChild(btn);
+    ozetKart = kart;
+    gunluk.appendChild(kart);
+    asagi();
+  }
+
+  
+  function tsYukle() {
+    if (tsSoz) { return tsSoz; }
+    tsSoz = new Promise(function (coz, red) {
+      if (window.turnstile && window.turnstile.render) { coz(window.turnstile); return; }
+      var b = document.createElement("script");
+      b.src = TS_BETIK;
+      b.async = true;
+      b.defer = true;
+      b.onload = function () { if (window.turnstile) { coz(window.turnstile); } else { red(new Error("ts")); } };
+      b.onerror = function () { tsSoz = null; red(new Error("ts")); };
+      document.head.appendChild(b);
+    });
+    return tsSoz;
+  }
+  function tsBelirtec() {
+    return tsYukle().then(function (ts) {
+      return new Promise(function (coz, red) {
+        tsBekleyen = { coz: coz, red: red };
+        if (tsWidget === null) {
+          tsWidget = ts.render(tsKap, {
+            sitekey: ANAHTAR,
+            action: "ayten",
+            appearance: "interaction-only",
+            language: DIL === "ar" ? "ar" : (DIL === "en" ? "en" : "tr"),
+            callback: function (t) { if (tsBekleyen) { var b = tsBekleyen; tsBekleyen = null; b.coz(t); } },
+            "error-callback": function () { if (tsBekleyen) { var b = tsBekleyen; tsBekleyen = null; b.red(new Error("ts")); } return true; },
+            "expired-callback": function () { try { ts.reset(tsWidget); } catch (e) {  } }
+          });
+        } else {
+          try { ts.reset(tsWidget); } catch (e) { red(new Error("ts")); }
+        }
+      });
+    });
+  }
+
+  function istek(uc, govde) {
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var sure = ctrl ? window.setTimeout(function () { ctrl.abort(); }, 45000) : 0;
+    return window.fetch(API + "/" + uc, {
+      method: "POST",
+      mode: "cors",
+      credentials: "omit",
+      cache: "no-store",
+      referrerPolicy: "strict-origin-when-cross-origin",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(govde),
+      signal: ctrl ? ctrl.signal : undefined
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (j) {
+        if (sure) { window.clearTimeout(sure); }
+        if (!r.ok) { var h = new Error("http"); h.kod = j && typeof j.hata === "string" ? j.hata : "genel"; h.durum = r.status; throw h; }
+        return j || {};
+      });
+    }, function () {
+      if (sure) { window.clearTimeout(sure); }
+      var h = new Error("ag"); h.kod = "baglanti"; throw h;
+    });
+  }
+  function hataMetni(h) {
+    if (h && h.kod === "satis_siniri") { return SATIS_SINIRI[DIL]; }
+    var k = h && h.kod && HATA[h.kod] ? HATA[h.kod] : "hataGenel";
+    return m(k) || m("hataGenel");
+  }
+
+  function oturumAc() {
+    durumYaz("bilgi", m("dogrulaniyor"));
+    return tsBelirtec().then(function (t) {
+      return istek("oturum", { turnstile: t, dil: DIL });
+    }, function () {
+      var h = new Error("ts"); h.kod = "dogrulama"; throw h;
+    }).then(function (j) {
+      if (typeof j.oturum !== "string" || !j.oturum) { var h = new Error("oturum"); h.kod = "genel"; throw h; }
+      durum.oturum = j.oturum;
+      depoYaz();
+      durumYaz("bilgi", "");
+      return j.oturum;
+    });
+  }
+
+  function sohbetEt(ileti, tekrar) {
+    var hazir = durum.oturum ? Promise.resolve(durum.oturum) : oturumAc();
+    return hazir.then(function (oturum) {
+      return istek("sohbet", { oturum: oturum, ileti: ileti, dil: DIL, gecmis: durum.gecmis.slice(-GECMIS_UST) });
+    }).catch(function (h) {
+      if (h && h.kod === "oturum" && !tekrar) {
+        durum.oturum = "";
+        depoYaz();
+        return sohbetEt(ileti, true);
+      }
+      throw h;
+    });
+  }
+
+  function mesgulYap(v) {
+    durum.mesgul = v;
+    gonder.disabled = v;
+    yaziyor.hidden = !v;
+    if (v) { gunluk.appendChild(yaziyor); asagi(); }
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (durum.mesgul) { return; }
+    var ileti = String(giris.value || "").trim();
+    if (!ileti) { return; }
+    if (ileti.length > ILETI_UST) { durumYaz("hata", m("hataUzun")); return; }
+    var oncekiGecmis = durum.gecmis.slice();
+    durumYaz("bilgi", "");
+    iletiBas("kullanici", ileti);
+    durum.gorunen.push({ rol: "kullanici", metin: ileti });
+    giris.value = "";
+    boyutla();
+    mesgulYap(true);
+    sohbetEt(ileti, false).then(function (j) {
+      mesgulYap(false);
+      durum.gecmis = oncekiGecmis;
+      durum.gecmis.push({ rol: "kullanici", metin: ileti });
+      var cevap = typeof j.cevap === "string" ? j.cevap : "";
+      if (cevap) { iletiEkle("asistan", cevap, true); } else { depoYaz(); }
+      if (j.ozet && typeof j.ozet === "object") {
+        durum.ozet = j.ozet;
+        depoYaz();
+        ozetGoster(j.ozet);
+      }
+      if (typeof j.kalan === "number" && j.kalan <= 3) { durumYaz("bilgi", m("kalanAz") + " " + String(j.kalan)); }
+      giris.focus();
+    }, function (h) {
+      mesgulYap(false);
+      durum.gorunen.pop();
+      var son = gunluk.querySelectorAll(".f0001-ayten-ileti[data-rol='kullanici']");
+      if (son.length) { var s = son[son.length - 1]; s.parentNode.removeChild(s); }
+      giris.value = ileti;
+      boyutla();
+      durumYaz("hata", hataMetni(h));
+    });
+  });
+
+  function onayla(oz, btn, kutu) {
+    durum.mesgul = true;
+    btn.disabled = true;
+    durumYaz("bilgi", "");
+    
+    durumYaz("bilgi", m("dogrulaniyor"));
+    tsBelirtec().then(function (t) {
+      return istek("onay", { oturum: durum.oturum, ozet_id: oz.ozet_id, kvkk: kutu.checked === true, onay: ONAY_METNI, turnstile: t });
+    }, function () {
+      var h = new Error("ts"); h.kod = "dogrulama"; throw h;
+    }).then(function (j) {
+      durum.mesgul = false;
+      if (!j || j.ok !== true) { throw { kod: "genel" }; }
+      basariliBitir();
+    }).catch(function (h) {
+      durum.mesgul = false;
+      if (h && h.kod === "zaten") { basariliBitir(); return; }
+      if (h && (h.kod === "ozet" || h.kod === "oturum" || h.kod === "satis_siniri")) { durum.ozet = null; depoYaz(); ozetKaldir(); }
+      else { btn.disabled = !kutu.checked; }
+      durumYaz("hata", hataMetni(h));
+    });
+  }
+  function basariliBitir() {
+    durum.ozet = null;
+    durum.gecmis = []; 
+    ozetKaldir();
+    iletiEkle("sistem", m("basarili"), false);
+    durumYaz("tamam", "");
+    giris.focus();
+  }
+
+  function boyutla() {
+    giris.style.height = "auto";
+    giris.style.height = Math.min(giris.scrollHeight + 2, 120) + "px";
+  }
+  giris.addEventListener("input", boyutla);
+  giris.addEventListener("keydown", function (e) {
+    if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event("submit", { cancelable: true })); }
+  });
+
+  var mobil = window.matchMedia ? window.matchMedia("(max-width: 640px)") : null;
+  function ac() {
+    if (durum.acik) { return; }
+    durum.acik = true;
+    panel.hidden = false;
+    balon.setAttribute("aria-expanded", "true");
+    if (mobil && mobil.matches) { document.documentElement.classList.add("ayten-acik"); panel.setAttribute("aria-modal", "true"); }
+    if (!gunluk.querySelector(".f0001-ayten-ileti")) {
+      if (durum.gorunen.length) {
+        durum.gorunen.forEach(function (o) { iletiBas(o.rol, o.metin); });
+      } else {
+        iletiBas("asistan", m("karsilama"));
+      }
+      if (durum.ozet) { ozetGoster(durum.ozet); }
+      if (maskeliGeri) { maskeliGeri = false; iletiBas("sistem", MASKE_NOT[DIL]); }
+    }
+    asagi();
+    
+    if (!durum.oturum) { tsYukle().catch(function () {  }); }
+    window.setTimeout(function () { giris.focus(); }, 30);
+  }
+  function kapa() {
+    if (!durum.acik) { return; }
+    durum.acik = false;
+    panel.hidden = true;
+    panel.removeAttribute("aria-modal");
+    balon.setAttribute("aria-expanded", "false");
+    document.documentElement.classList.remove("ayten-acik");
+    balon.focus();
+  }
+  balon.addEventListener("click", ac);
+  kapat.addEventListener("click", kapa);
+  
+  document.addEventListener("keydown", function (e) { if (durum.acik && e.key === "Escape") { kapa(); } });
+
+  depoOku();
+})();
+</script>
 <nav class="wm-yasal" aria-label="Company &amp; Legal" style="box-sizing:border-box;width:100%;max-width:100%;padding:12px 16px;background:var(--mx-site-bg, #FFFFFF);color:var(--mx-site-text, #f3f4f6);display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;justify-content:center;text-align:center;overflow-wrap:anywhere"><strong style="color:var(--mx-site-text, #f3f4f6)">Company &amp; Legal</strong><a href="/en/misyon/" style="color:var(--mx-site-text, #f3f4f6);padding:6px 0;text-decoration:underline;min-width:0">Mission</a><a href="/en/vizyon/" style="color:var(--mx-site-text, #f3f4f6);padding:6px 0;text-decoration:underline;min-width:0">Vision</a><a href="/en/kalitepolitikamiz/" style="color:var(--mx-site-text, #f3f4f6);padding:6px 0;text-decoration:underline;min-width:0">Quality Policy</a><a href="/en/kullanicahaklari/" style="color:var(--mx-site-text, #f3f4f6);padding:6px 0;text-decoration:underline;min-width:0">User Rights</a><a href="/en/cerez-politikasi/" style="color:var(--mx-site-text, #f3f4f6);padding:6px 0;text-decoration:underline;min-width:0">Cookie Policy</a><a href="#" role="button" class="wm-cerez-tercih" data-mx-cerez-tercih style="color:var(--mx-site-text, #f3f4f6);padding:6px 0;text-decoration:underline;min-width:0">Cookie Preferences</a></nav></div>
 
   <script>(function(){try{var s=new URLSearchParams(location.search).get("tema");var N={"restoran":"Kervan Sofrası","klinik":"Berrak Tıp Merkezi","emlak":"Anka Gayrimenkul","sanayi":"Orvak Makina","dekor":"Meşe Ev","kuyumcu":"Zümra Kuyum","gida":"Yeşil Kervan","insaat":"Kalesu Yapı","guzellik":"Sedef Studio","portfolyo":"Deniz Altan","hukuk":"Kaya Hukuk Bürosu","otel":"Zeytinlik Butik Otel","otogaleri":"Anadolu Oto Galeri","ajans":"Pusula Ajans","egitim":"Bilgi Fidanı Okulları","spor":"Ritim Spor Merkezi","cicekci":"Gül Dalı Çiçekçilik","lojistik":"Anadolu Hat Lojistik","enerji":"Güneşhat Enerji","disticaret":"Pazar Köprüsü","yedekparca":"Dişli Oto Yedek Parça","arackiralama":"Yol Arkadaşı Rent a Car","ismakinesi":"Sarıkazan İş Makineleri","radyo":"Dalga FM","stk":"Yeşil Umut Derneği","haber":"Şehir Gündemi","moda":"Lâl Moda","elektronik":"Voltaj Elektronik","saas":"Akışpano"};if(!s||!N[s])return;var d=(document.documentElement.lang||"tr").slice(0,2);var M={tr:"Merhaba, “"+N[s]+"” temasını istiyorum.",en:"Hello, I would like the “"+N[s]+"” theme.",ar:"مرحبًا، أودّ الحصول على قالب «"+N[s]+"»."};var t=encodeURIComponent(M[d]||M.tr);var a=document.querySelectorAll('a[href^="https://wa.me/"]');for(var i=0;i<a.length;i++){a[i].href="https://wa.me/905316791014?text="+t;}}catch(e){}})();</script>

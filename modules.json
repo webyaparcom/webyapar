@@ -38491,6 +38491,220 @@
       "path": "iletisim-buyuk-dugmeler",
       "local": "body",
       "index": 160
+    },
+    {
+      "name": {
+        "tr": "Ayten Sohbet Balonu (AI satış asistanı)",
+        "en": "Ayten Chat Bubble (AI sales assistant)",
+        "ar": "فقاعة دردشة أيتن (مساعدة مبيعات بالذكاء الاصطناعي)"
+      },
+      "description": "Site geneli sohbet balonu: sağ altta (ar'da sol altta) düğme, tıklanınca sohbet paneli (≤640 px tam ekran). Cloudflare Turnstile ile oturum açar (oturum başına bir kez, betik yalnız panel açılınca yüklenir), desing.apiTaban altındaki /oturum · /sohbet · /onay uçlarını çağırır (credentials: omit). Sunucu bir satış özeti önerirse özet kartı + KVKK aydınlatması + zorunlu onay kutusu + «Onaylıyorum» düğmesi gösterir; kayıt yalnız bu düğmeyle. Model cevabı yalnız textContent ile basılır. turnstileSiteKey ya da apiTaban boş/geçersizse balon hiç görünmez (kapalı başarısızlık). tr · en · ar, RTL.",
+      "path": "ayten-sohbet",
+      "local": "body",
+      "category": "iletisim",
+      "subCategory": "sohbet",
+      "version": "1.0.0",
+      "update": "2026-12-03",
+      "icon": "support_agent",
+      "tags": [
+        "sohbet",
+        "chat",
+        "asistan",
+        "ai",
+        "satış",
+        "kvkk",
+        "turnstile",
+        "balon"
+      ],
+      "veri": {
+        "statik": false,
+        "dinamik": true,
+        "kaynak": "desing; uç: desing.apiTaban (/oturum, /sohbet, /onay); Turnstile: challenges.cloudflare.com"
+      },
+      "desing": {
+        "apiTaban": "https://webyapar.com/api/ayten",
+        "turnstileSiteKey": "0x4AAAAAAGeecLM92cr2Z9rc",
+        "kvkkUrl": "kisiselveriler",
+        "zindex": "9995",
+        "radius": "18px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 68%, var(--mx-site-bg, #ffffff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 14%, transparent)",
+        "errcolor": "color-mix(in srgb, #b42318 74%, var(--mx-site-text, #1b1b1b))",
+        "okcolor": "color-mix(in srgb, #1f7a3d 80%, var(--mx-site-text, #1b1b1b))",
+        "asistanAd": {
+          "tr": "Ayten",
+          "en": "Ayten",
+          "ar": "أيتن"
+        },
+        "balonMetin": {
+          "tr": "Ayten'e sor",
+          "en": "Ask Ayten",
+          "ar": "اسأل أيتن"
+        },
+        "ac": {
+          "tr": "Ayten ile sohbeti aç",
+          "en": "Open chat with Ayten",
+          "ar": "افتح الدردشة مع أيتن"
+        },
+        "baslik": {
+          "tr": "Ayten · Webyapar",
+          "en": "Ayten · Webyapar",
+          "ar": "أيتن · Webyapar"
+        },
+        "altBaslik": {
+          "tr": "Satış danışmanı · genelde hemen yanıtlar",
+          "en": "Sales advisor · usually replies right away",
+          "ar": "مستشارة مبيعات · ترد عادةً فورًا"
+        },
+        "kapat": {
+          "tr": "Sohbeti kapat",
+          "en": "Close chat",
+          "ar": "أغلق الدردشة"
+        },
+        "karsilama": {
+          "tr": "Merhaba, ben Ayten 👋 Web sitesi, e-ticaret ya da alan adı… Aklınızdaki işi kısaca yazın, birlikte bakalım.",
+          "en": "Hi, I'm Ayten 👋 A website, an online store or a domain… Tell me briefly what you have in mind and we'll look at it together.",
+          "ar": "مرحبًا، أنا أيتن 👋 موقع إلكتروني أو متجر أو اسم نطاق… اكتب باختصار ما تفكر فيه ولنلقِ نظرة معًا."
+        },
+        "yer": {
+          "tr": "Mesajınızı yazın…",
+          "en": "Type your message…",
+          "ar": "اكتب رسالتك…"
+        },
+        "gonder": {
+          "tr": "Gönder",
+          "en": "Send",
+          "ar": "إرسال"
+        },
+        "yaziyor": {
+          "tr": "Ayten yazıyor…",
+          "en": "Ayten is typing…",
+          "ar": "أيتن تكتب…"
+        },
+        "dogrulaniyor": {
+          "tr": "Güvenlik doğrulaması yapılıyor…",
+          "en": "Running a quick security check…",
+          "ar": "جارٍ التحقق الأمني…"
+        },
+        "not": {
+          "tr": "Ayten yapay zekâ destekli bir asistandır; fiyat ve teklifler ekibimizce teyit edilir. Lütfen sohbete hassas kişisel veri yazmayın.",
+          "en": "Ayten is an AI-powered assistant; prices and offers are confirmed by our team. Please don't share sensitive personal data in the chat.",
+          "ar": "أيتن مساعدة مدعومة بالذكاء الاصطناعي؛ يؤكد فريقنا الأسعار والعروض. يرجى عدم كتابة بيانات شخصية حساسة في الدردشة."
+        },
+        "ozetBaslik": {
+          "tr": "Talep özeti",
+          "en": "Request summary",
+          "ar": "ملخص الطلب"
+        },
+        "etiketAd": {
+          "tr": "Ad",
+          "en": "Name",
+          "ar": "الاسم"
+        },
+        "etiketIletisim": {
+          "tr": "İletişim",
+          "en": "Contact",
+          "ar": "التواصل"
+        },
+        "etiketHizmet": {
+          "tr": "Hizmet",
+          "en": "Service",
+          "ar": "الخدمة"
+        },
+        "etiketTutar": {
+          "tr": "Tutar",
+          "en": "Amount",
+          "ar": "المبلغ"
+        },
+        "kvkkMetin": {
+          "tr": "KVKK aydınlatması: Adınız ve iletişim bilginiz, 6698 sayılı KVKK kapsamında yalnız bu talebe dönüş yapmak için Webyapar tarafından işlenir ve talep özetiyle birlikte kaydedilir; üçüncü kişilere satılmaz, ödeme bilgisi alınmaz. Sohbet iletileriniz yanıt üretmek için yapay zekâ hizmet sağlayıcımıza (yurt dışı) iletilir, bizde saklanmaz. Haklarınız ve ayrıntı:",
+          "en": "Privacy notice (KVKK): Your name and contact details are processed by Webyapar under Turkish Law No. 6698 only to follow up on this request and are stored with the request summary; they are not sold to third parties and no payment details are taken. Your chat messages are sent to our AI service provider (abroad) to generate replies and are not stored by us. Your rights and details:",
+          "ar": "إشعار الخصوصية (KVKK): تعالج Webyapar اسمك وبيانات التواصل وفق القانون التركي رقم 6698 فقط للرد على هذا الطلب وتُحفظ مع ملخص الطلب؛ لا تُباع لأطراف ثالثة ولا تُطلب بيانات دفع. تُرسل رسائل الدردشة إلى مزوّد خدمة الذكاء الاصطناعي (خارج تركيا) لتوليد الردود ولا نحتفظ بها. حقوقك والتفاصيل:"
+        },
+        "kvkkLink": {
+          "tr": "Kişisel Veriler",
+          "en": "Personal Data",
+          "ar": "البيانات الشخصية"
+        },
+        "kvkkKutu": {
+          "tr": "Aydınlatma metnini okudum; bilgilerimin bu talep için kaydedilmesini kabul ediyorum.",
+          "en": "I have read the notice and agree that my details are recorded for this request.",
+          "ar": "قرأت الإشعار وأوافق على تسجيل بياناتي لهذا الطلب."
+        },
+        "onayBtn": {
+          "tr": "Onaylıyorum",
+          "en": "I confirm (Onaylıyorum)",
+          "ar": "أوافق (Onaylıyorum)"
+        },
+        "onayIpucu": {
+          "tr": "Onaylamak için önce kutuyu işaretleyin.",
+          "en": "Tick the box first to confirm.",
+          "ar": "ضع علامة في المربع أولًا للتأكيد."
+        },
+        "basarili": {
+          "tr": "Teşekkürler! Talebiniz bize ulaştı; ekibimiz en kısa sürede size dönecek.",
+          "en": "Thank you! Your request has reached us; our team will get back to you shortly.",
+          "ar": "شكرًا! وصلنا طلبك وسيتواصل معك فريقنا قريبًا."
+        },
+        "hataGenel": {
+          "tr": "Bir şeyler ters gitti, birazdan tekrar dener misiniz?",
+          "en": "Something went wrong — could you try again in a moment?",
+          "ar": "حدث خطأ ما، هل يمكنك المحاولة بعد قليل؟"
+        },
+        "hataBaglanti": {
+          "tr": "Bağlantı kurulamadı. İnternetinizi kontrol edip tekrar deneyin.",
+          "en": "Couldn't connect. Check your connection and try again.",
+          "ar": "تعذّر الاتصال. تحقّق من الإنترنت وحاول مجددًا."
+        },
+        "hataDogrulama": {
+          "tr": "Güvenlik doğrulaması tamamlanamadı. Sayfayı yenileyip tekrar deneyin.",
+          "en": "The security check couldn't be completed. Please reload and try again.",
+          "ar": "تعذّر إكمال التحقق الأمني. حدّث الصفحة وحاول مجددًا."
+        },
+        "hataHiz": {
+          "tr": "Biraz hızlı gittik 🙂 Bir dakika sonra tekrar yazın.",
+          "en": "That was a bit fast 🙂 Please write again in a minute.",
+          "ar": "كان ذلك سريعًا بعض الشيء 🙂 اكتب مجددًا بعد دقيقة."
+        },
+        "hataOturumSiniri": {
+          "tr": "Bu sohbetin ileti sınırı doldu. Devam etmek için İletişim sayfasından bize ulaşabilirsiniz.",
+          "en": "This chat has reached its message limit. You can reach us from the Contact page.",
+          "ar": "بلغت هذه الدردشة حدّ الرسائل. يمكنك التواصل معنا عبر صفحة الاتصال."
+        },
+        "hataKota": {
+          "tr": "Ayten şu an çok yoğun. İletişim sayfasından ya da WhatsApp'tan bize yazabilirsiniz.",
+          "en": "Ayten is very busy right now. You can reach us via the Contact page or WhatsApp.",
+          "ar": "أيتن مشغولة جدًا الآن. يمكنك مراسلتنا عبر صفحة الاتصال أو واتساب."
+        },
+        "hataUzun": {
+          "tr": "Mesaj çok uzun; 800 karakteri geçmesin.",
+          "en": "The message is too long; keep it under 800 characters.",
+          "ar": "الرسالة طويلة جدًا؛ لا تتجاوز 800 حرف."
+        },
+        "hataOzet": {
+          "tr": "Bu özet artık geçerli değil; Ayten'den güncel özeti isteyin.",
+          "en": "This summary is no longer valid; ask Ayten for an updated one.",
+          "ar": "لم يعد هذا الملخص صالحًا؛ اطلب من أيتن ملخصًا محدثًا."
+        },
+        "hataZaten": {
+          "tr": "Bu talep zaten kaydedildi.",
+          "en": "This request has already been recorded.",
+          "ar": "تم تسجيل هذا الطلب بالفعل."
+        },
+        "kalanAz": {
+          "tr": "Bu sohbette kalan ileti hakkı:",
+          "en": "Messages left in this chat:",
+          "ar": "الرسائل المتبقية في هذه الدردشة:"
+        }
+      },
+      "id": "7k8wap",
+      "data": [],
+      "index": 161
     }
   ]
 }
