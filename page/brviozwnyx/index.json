@@ -1,0 +1,40 @@
+{
+  "id": "brviozwnyx",
+  "name": {
+    "tr": "Domain Sorgulama",
+    "en": "Domain Lookup",
+    "ar": "البحث عن النطاق"
+  },
+  "description": {
+    "tr": "Ücretsiz alan adı sorgulama: domain kime ait, kayıt firması, kayıt ve bitiş tarihi, ad sunucuları ve DNS kayıtları (A, AAAA, MX, NS, TXT, CNAME, SOA). Boştaysa hemen alalım.",
+    "en": "Free domain lookup: owner, registrar, registration and expiry dates, name servers and DNS records (A, AAAA, MX, NS, TXT, CNAME, SOA). If it is free, we register it for you.",
+    "ar": "بحث مجاني عن النطاق: المالك وجهة التسجيل وتواريخ التسجيل والانتهاء وخوادم الأسماء وسجلات DNS. إن كان متاحًا نسجّله لك."
+  },
+  "keyword": {
+    "tr": "domain sorgulama, alan adı sorgulama, whois sorgulama, dns sorgulama, domain kime ait, com.tr sorgulama",
+    "en": "domain lookup, whois lookup, dns lookup, domain availability",
+    "ar": "البحث عن النطاق, whois, dns"
+  },
+  "path": "domain-sorgula",
+  "icon": "travel_explore",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "e6bi12",
+      "u8pk02"
+    ],
+    "footer": []
+  },
+  "index": 4,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Domain Sorgulama — WHOIS ve DNS Sorgu | Webyapar",
+    "en": "Domain Lookup — WHOIS and DNS Check | Webyapar",
+    "ar": "البحث عن النطاق — WHOIS و DNS | Webyapar"
+  },
+  "date": "2026-12-03T10:54:05.104Z",
+  "update": "2026-12-03T10:54:10.478Z"
+}

@@ -26,6 +26,9 @@ Markanızı çerçevelenmiş işlerle anlatın
 Otel, ajans, mimarlık ve portfolyo için görsel ağırlıklı galeri temaları. Projelerinizi, mekânlarınızı ve ekibinizi ilk bakışta okunur kılın.
 Galeri temaları Teklif alın
 01 / 04 Yeni tema
+Alan adı
+Örnek: webyapar.com · alanadi.com.tr — http:// ve www yazmanıza gerek yok.
+Bilgiler kayıt kuruluşlarının herkese açık RDAP/WHOIS kayıtlarından ve DNS'ten anlık okunur; boşta görünen alan adı kesin kayıt garantisi değildir.
 Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
@@ -2093,6 +2096,20 @@ Fiyatlandırma hakkında
 Teklif süreci.
 Kapsam (sayfa, dil, e-ticaret, özel tasarım) fiyatı belirlediği için teklifi ihtiyacınıza göre hazırlıyoruz. Fiyat listesi yayımlandığında bu sayfada yer alacak.
 WhatsApp ya da e-posta ile ilettiğiniz talebe en kısa sürede dönüş yapılır.
+Bize yazın
+Hangi temayı istediğinizi ya da nasıl bir siteye ihtiyacınız olduğunu kısaca yazın; en kısa sürede dönüş yapalım.
+WhatsApp ile yaz E-posta gönder
+
+---
+
+## Domain Sorgulama
+https://webyapar.com/tr/domain-sorgula/
+
+Ücretsiz alan adı sorgulama: domain kime ait, kayıt firması, kayıt ve bitiş tarihi, ad sunucuları ve DNS kayıtları (A, AAAA, MX, NS, TXT, CNAME, SOA).
+
+Alan adı
+Örnek: webyapar.com · alanadi.com.tr — http:// ve www yazmanıza gerek yok.
+Bilgiler kayıt kuruluşlarının herkese açık RDAP/WHOIS kayıtlarından ve DNS'ten anlık okunur; boşta görünen alan adı kesin kayıt garantisi değildir.
 Bize yazın
 Hangi temayı istediğinizi ya da nasıl bir siteye ihtiyacınız olduğunu kısaca yazın; en kısa sürede dönüş yapalım.
 WhatsApp ile yaz E-posta gönder

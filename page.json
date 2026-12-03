@@ -107,6 +107,32 @@
       "index": 3
     },
     {
+      "id": "brviozwnyx",
+      "name": {
+        "tr": "Domain Sorgulama",
+        "en": "Domain Lookup",
+        "ar": "البحث عن النطاق"
+      },
+      "description": {
+        "tr": "Ücretsiz alan adı sorgulama: domain kime ait, kayıt firması, kayıt ve bitiş tarihi, ad sunucuları ve DNS kayıtları (A, AAAA, MX, NS, TXT, CNAME, SOA). Boştaysa hemen alalım.",
+        "en": "Free domain lookup: owner, registrar, registration and expiry dates, name servers and DNS records (A, AAAA, MX, NS, TXT, CNAME, SOA). If it is free, we register it for you.",
+        "ar": "بحث مجاني عن النطاق: المالك وجهة التسجيل وتواريخ التسجيل والانتهاء وخوادم الأسماء وسجلات DNS. إن كان متاحًا نسجّله لك."
+      },
+      "path": "domain-sorgula",
+      "icon": "travel_explore",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "e6bi12",
+          "u8pk02"
+        ],
+        "footer": []
+      },
+      "index": 4
+    },
+    {
       "name": {
         "tr": "Kurumsal",
         "en": "Corporate",
@@ -117,7 +143,7 @@
       "id": "yvi9dlb59o",
       "url": "",
       "path": "kurumsal",
-      "index": 4,
+      "index": 5,
       "icon": "business",
       "desing": {
         "header": [],
@@ -142,7 +168,7 @@
       "path": "iletisim",
       "category": "",
       "url": "",
-      "index": 4,
+      "index": 6,
       "icon": "call",
       "desing": {
         "header": [],
@@ -186,7 +212,7 @@
         ],
         "footer": []
       },
-      "index": 5
+      "index": 7
     },
     {
       "id": "uzk4kv8shg",
@@ -215,7 +241,7 @@
         ],
         "footer": []
       },
-      "index": 6
+      "index": 8
     },
     {
       "id": "fd4rxodqqs",
@@ -244,7 +270,7 @@
         ],
         "footer": []
       },
-      "index": 7
+      "index": 9
     },
     {
       "id": "ffh8a5bhen",
@@ -273,7 +299,7 @@
         ],
         "footer": []
       },
-      "index": 8
+      "index": 10
     },
     {
       "id": "jntg2rt9pd",
@@ -302,7 +328,7 @@
         ],
         "footer": []
       },
-      "index": 9
+      "index": 11
     },
     {
       "id": "a1js67djh0",
@@ -331,7 +357,7 @@
         ],
         "footer": []
       },
-      "index": 10
+      "index": 12
     },
     {
       "id": "8ltjr6dzvb",
@@ -360,7 +386,7 @@
         ],
         "footer": []
       },
-      "index": 11
+      "index": 13
     },
     {
       "id": "v9im31r71q",
@@ -389,7 +415,7 @@
         ],
         "footer": []
       },
-      "index": 12
+      "index": 14
     },
     {
       "id": "qmt8lrn9xm",
@@ -418,7 +444,7 @@
         ],
         "footer": []
       },
-      "index": 13
+      "index": 15
     },
     {
       "id": "z9sua2696j",
@@ -447,7 +473,7 @@
         ],
         "footer": []
       },
-      "index": 14
+      "index": 16
     },
     {
       "id": "ksl9oagb7c",
@@ -476,7 +502,7 @@
         ],
         "footer": []
       },
-      "index": 15
+      "index": 17
     },
     {
       "id": "6jksi4rppw",
@@ -505,7 +531,7 @@
         ],
         "footer": []
       },
-      "index": 16
+      "index": 18
     },
     {
       "id": "omqynn9wyj",
@@ -534,7 +560,7 @@
         ],
         "footer": []
       },
-      "index": 17
+      "index": 19
     },
     {
       "id": "2pfa2g5ma7",
@@ -563,7 +589,7 @@
         ],
         "footer": []
       },
-      "index": 18
+      "index": 20
     },
     {
       "id": "8a5u6m79rs",
@@ -592,7 +618,7 @@
         ],
         "footer": []
       },
-      "index": 19
+      "index": 21
     },
     {
       "id": "k7qqo500p7",
@@ -621,7 +647,7 @@
         ],
         "footer": []
       },
-      "index": 20
+      "index": 22
     },
     {
       "id": "moda9v2azo",
@@ -650,7 +676,7 @@
         ],
         "footer": []
       },
-      "index": 21
+      "index": 23
     },
     {
       "id": "qyo0pb8b08",
@@ -679,7 +705,7 @@
         ],
         "footer": []
       },
-      "index": 22
+      "index": 24
     },
     {
       "id": "9ctzy6z17s",
@@ -708,7 +734,7 @@
         ],
         "footer": []
       },
-      "index": 23
+      "index": 25
     },
     {
       "id": "fd89pql7vb",
@@ -737,7 +763,7 @@
         ],
         "footer": []
       },
-      "index": 24
+      "index": 26
     },
     {
       "id": "26gy0i243u",
@@ -766,7 +792,7 @@
         ],
         "footer": []
       },
-      "index": 25
+      "index": 27
     },
     {
       "id": "id5tjdalze",
@@ -795,7 +821,7 @@
         ],
         "footer": []
       },
-      "index": 26
+      "index": 28
     },
     {
       "id": "e4royep1tn",
@@ -824,7 +850,7 @@
         ],
         "footer": []
       },
-      "index": 27
+      "index": 29
     },
     {
       "id": "ftw2vfnqam",
@@ -853,7 +879,7 @@
         ],
         "footer": []
       },
-      "index": 28
+      "index": 30
     },
     {
       "id": "dts41rqjvb",
@@ -882,7 +908,7 @@
         ],
         "footer": []
       },
-      "index": 29
+      "index": 31
     },
     {
       "id": "hsu9rx8r0m",
@@ -911,7 +937,7 @@
         ],
         "footer": []
       },
-      "index": 30
+      "index": 32
     },
     {
       "id": "py91qexy1j",
@@ -940,7 +966,7 @@
         ],
         "footer": []
       },
-      "index": 31
+      "index": 33
     },
     {
       "id": "cbdrpbgx7m",
@@ -969,7 +995,7 @@
         ],
         "footer": []
       },
-      "index": 32
+      "index": 34
     },
     {
       "id": "22swzjv00u",
@@ -998,7 +1024,7 @@
         ],
         "footer": []
       },
-      "index": 33
+      "index": 35
     },
     {
       "id": "auxjis3v12",
@@ -1023,7 +1049,7 @@
         ],
         "footer": []
       },
-      "index": 34
+      "index": 36
     },
     {
       "id": "login",
@@ -1049,7 +1075,7 @@
         ],
         "footer": []
       },
-      "index": 36
+      "index": 37
     },
     {
       "id": "etk8kurl3m",
@@ -1079,7 +1105,7 @@
         ],
         "footer": []
       },
-      "index": 37
+      "index": 38
     }
   ],
   "desc": []

@@ -10,6 +10,7 @@ Web: https://webyapar.com/tr/ · Telefon: 0531 679 10 14 · E-posta: info@webyap
 - [Sektörler](https://webyapar.com/tr/sektorler/): Restoran, klinik, emlak, sanayi, dekorasyon, kuyumcu, gıda, inşaat, güzellik ve portfolyo için hazır web sitesi temaları.
 - [Hizmetler](https://webyapar.com/tr/hizmetler/): Webyapar hizmetleri: 29 sektöre hazır tema, özel web tasarım, e-ticaret sitesi kurulumu, yayın ve bakım, mobil uygulama geliştirme.
 - [Fiyatlar](https://webyapar.com/tr/fiyatlar/): Hazır tema, özel tasarım ve e-ticaret kurulumu için teklif al.
+- [Domain Sorgulama](https://webyapar.com/tr/domain-sorgula/): Ücretsiz alan adı sorgulama: domain kime ait, kayıt firması, kayıt ve bitiş tarihi, ad sunucuları ve DNS kayıtları (A, AAAA, MX, NS, TXT, CNAME, SOA).
 - [Kurumsal](https://webyapar.com/tr/hakkimizda/): Webyapar kimligi, gizlilik ve yasal bilgilendirme.
 - [İletişim](https://webyapar.com/tr/iletisim/): Webyapar ile WhatsApp, telefon ya da e-posta üzerinden iletişime geçin.
 - [SaaS web sitesi](https://webyapar.com/tr/saas-web-sitesi/): Özellikler, fiyatlar, demo talebi ve veri güvenliği; otomatik yenileme ve KVKK bilgisi açık.

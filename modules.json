@@ -36,7 +36,8 @@
           "tr": "Üye Girişi",
           "en": "Login",
           "ar": "تسجيل الدخول"
-        }
+        },
+        "hataBildir": "https://webyapar.com/api/portal/tema-hata.js"
       },
       "version": "1.0.0",
       "icon": "info",
@@ -1977,7 +1978,12 @@
         "social_media": false,
         "logo_maxh": "60px",
         "logo_plate": false,
-        "contact_line": "auto"
+        "contact_line": "auto",
+        "logoDark": "",
+        "duzen": "",
+        "slogan": "",
+        "ikinciSutun": "",
+        "iletisimNot": ""
       },
       "version": "1.0.0",
       "icon": "widgets",
@@ -4194,7 +4200,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -4966,7 +4988,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -5736,7 +5774,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -6507,7 +6561,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -7278,7 +7348,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -8050,7 +8136,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -8822,7 +8924,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -9594,7 +9712,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -10364,7 +10498,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -11134,7 +11284,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -11822,6 +11988,16 @@
           "tr": "Son eklenen",
           "en": "Just added",
           "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
         }
       },
       "data": [
@@ -12834,6 +13010,12 @@
           "tr": "Daha az göster",
           "en": "Show less",
           "ar": "عرض أقل"
+        },
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
         }
       },
       "data": [
@@ -21655,7 +21837,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -22425,7 +22623,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -23195,7 +23409,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -23953,7 +24183,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -24723,7 +24969,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -25493,7 +25755,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -26250,7 +26528,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -27007,7 +27301,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -27764,7 +28074,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -28534,7 +28860,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -29291,7 +29633,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -30061,7 +30419,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -30819,7 +31193,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -31589,7 +31979,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -32359,7 +32765,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -33116,7 +33538,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -33860,7 +34298,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -34604,7 +35058,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -35374,7 +35844,23 @@
               "ar": "دفع تجريبي"
             }
           }
-        ]
+        ],
+        "limit": 0,
+        "latestText": {
+          "tr": "Son eklenen",
+          "en": "Just added",
+          "ar": "أُضيف حديثًا"
+        },
+        "moreText": {
+          "tr": "Tüm sektörleri göster",
+          "en": "Show all industries",
+          "ar": "عرض كل القطاعات"
+        },
+        "lessText": {
+          "tr": "Daha az göster",
+          "en": "Show less",
+          "ar": "عرض أقل"
+        }
       },
       "data": [
         {
@@ -36737,6 +37223,548 @@
       "path": "faq-1",
       "local": "body",
       "index": 152
+    },
+    {
+      "name": {
+        "tr": "Alan Adı Sorgulama (WHOIS + DNS)",
+        "en": "Domain Lookup (WHOIS + DNS)",
+        "ar": "البحث عن النطاق (WHOIS + DNS)"
+      },
+      "description": "Alan adı gir → sahiplik (RDAP; RDAP'i olmayan uzantılarda — .tr — desing.whoisApi sunucu WHOIS yedeği: kayıt firması, kayıt/bitiş tarihi, durum, ad sunucuları, gizli değilse kayıt sahibi), DNS kayıtları (DoH: A, AAAA, CNAME, MX, NS, TXT, SOA; Cloudflare, yedek Google) ve boşta mı bilgisi + boştaysa teklif çağrısı. desing.kip: \"tam\" (sorgu sayfası, ?ad= ile kendiliğinden sorgular) · \"kisa\" (ana sayfa kutusu: sorguyu desing.sayfaUrl sayfasına ?ad= ile götürür). Yükleniyor / geçersiz / çevrim dışı / hata durumları; RTL uyumlu.",
+      "path": "alan-adi-sorgu",
+      "local": "body",
+      "category": "sorgu",
+      "subCategory": "alan-adi",
+      "version": "1.0.0",
+      "update": "2026-12-03",
+      "icon": "travel_explore",
+      "tags": [
+        "alan adı",
+        "domain",
+        "whois",
+        "rdap",
+        "dns",
+        "sorgu",
+        "lookup"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": true,
+        "kaynak": "desing; dış: rdap.org, cloudflare-dns.com, dns.google; opsiyonel desing.whoisApi"
+      },
+      "desing": {
+        "kip": "tam",
+        "max": "1080px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent)",
+        "errcolor": "color-mix(in srgb, #b42318 74%, var(--mx-site-text, #1b1b1b))",
+        "okcolor": "color-mix(in srgb, #1f7a3d 80%, var(--mx-site-text, #1b1b1b))",
+        "warncolor": "color-mix(in srgb, #8a5a00 82%, var(--mx-site-text, #1b1b1b))",
+        "radius": "14px",
+        "whoisApi": "/api/alan-adi/whois",
+        "sayfaUrl": "domain-sorgula",
+        "teklifUrl": "iletisim",
+        "whatsapp": "905316791014",
+        "eyebrow": {
+          "tr": "Ücretsiz araç",
+          "en": "Free tool",
+          "ar": "أداة مجانية"
+        },
+        "title": {
+          "tr": "Alan adı sorgulama",
+          "en": "Domain lookup",
+          "ar": "البحث عن النطاق"
+        },
+        "description": {
+          "tr": "Bir alan adının kime ait olduğunu, ne zaman bittiğini ve DNS kayıtlarını görün; boştaysa hemen sizin için alalım.",
+          "en": "See who a domain belongs to, when it expires and its DNS records; if it is free, we can register it for you.",
+          "ar": "اعرف لمن يعود النطاق ومتى ينتهي وسجلات DNS الخاصة به؛ وإن كان متاحًا نسجّله لك فورًا."
+        },
+        "adEtiket": {
+          "tr": "Alan adı",
+          "en": "Domain name",
+          "ar": "اسم النطاق"
+        },
+        "adYer": {
+          "tr": "ornek.com.tr",
+          "en": "example.com",
+          "ar": "example.com"
+        },
+        "sorgulaBtn": {
+          "tr": "Sorgula",
+          "en": "Look up",
+          "ar": "ابحث"
+        },
+        "ipucu": {
+          "tr": "Örnek: webyapar.com · alanadi.com.tr — http:// ve www yazmanıza gerek yok.",
+          "en": "Example: webyapar.com · domain.com.tr — no need to type http:// or www.",
+          "ar": "مثال: webyapar.com — لا حاجة لكتابة http:// أو www."
+        },
+        "bekleniyor": {
+          "tr": "Sorgulanıyor…",
+          "en": "Looking up…",
+          "ar": "جارٍ البحث…"
+        },
+        "gecersiz": {
+          "tr": "Geçerli bir alan adı yazın (ör. ornek.com).",
+          "en": "Enter a valid domain name (e.g. example.com).",
+          "ar": "اكتب اسم نطاق صالحًا (مثل example.com)."
+        },
+        "hata": {
+          "tr": "Sorgu şu anda tamamlanamadı. Lütfen biraz sonra yeniden deneyin.",
+          "en": "The lookup could not be completed right now. Please try again shortly.",
+          "ar": "تعذّر إكمال البحث الآن. حاول مرة أخرى بعد قليل."
+        },
+        "cevrimdisi": {
+          "tr": "İnternet bağlantısı yok. Bağlantı gelince yeniden deneyin.",
+          "en": "You are offline. Try again when the connection is back.",
+          "ar": "لا يوجد اتصال بالإنترنت. حاول مجددًا عند عودة الاتصال."
+        },
+        "sahiplikBaslik": {
+          "tr": "Sahiplik (WHOIS)",
+          "en": "Ownership (WHOIS)",
+          "ar": "الملكية (WHOIS)"
+        },
+        "dnsBaslik": {
+          "tr": "DNS kayıtları",
+          "en": "DNS records",
+          "ar": "سجلات DNS"
+        },
+        "kayitliRozet": {
+          "tr": "Kayıtlı",
+          "en": "Registered",
+          "ar": "مسجّل"
+        },
+        "bostaRozet": {
+          "tr": "Boşta görünüyor",
+          "en": "Looks available",
+          "ar": "يبدو متاحًا"
+        },
+        "belirsizRozet": {
+          "tr": "Belirlenemedi",
+          "en": "Unknown",
+          "ar": "غير محدد"
+        },
+        "registrarEtiket": {
+          "tr": "Kayıt firması",
+          "en": "Registrar",
+          "ar": "جهة التسجيل"
+        },
+        "sahipEtiket": {
+          "tr": "Kayıt sahibi",
+          "en": "Registrant",
+          "ar": "المالك"
+        },
+        "sahipGizli": {
+          "tr": "Gizli (KVKK/GDPR ya da gizlilik hizmeti)",
+          "en": "Hidden (GDPR or privacy service)",
+          "ar": "مخفي (حماية الخصوصية)"
+        },
+        "kayitTarihEtiket": {
+          "tr": "Kayıt tarihi",
+          "en": "Registered on",
+          "ar": "تاريخ التسجيل"
+        },
+        "bitisTarihEtiket": {
+          "tr": "Bitiş tarihi",
+          "en": "Expires on",
+          "ar": "تاريخ الانتهاء"
+        },
+        "guncellemeEtiket": {
+          "tr": "Son güncelleme",
+          "en": "Last updated",
+          "ar": "آخر تحديث"
+        },
+        "durumEtiket": {
+          "tr": "Durum",
+          "en": "Status",
+          "ar": "الحالة"
+        },
+        "nsEtiket": {
+          "tr": "Ad sunucuları",
+          "en": "Name servers",
+          "ar": "خوادم الأسماء"
+        },
+        "dnssecEtiket": {
+          "tr": "DNSSEC",
+          "en": "DNSSEC",
+          "ar": "DNSSEC"
+        },
+        "evet": {
+          "tr": "Açık",
+          "en": "Signed",
+          "ar": "مفعّل"
+        },
+        "hayir": {
+          "tr": "Kapalı",
+          "en": "Unsigned",
+          "ar": "غير مفعّل"
+        },
+        "kalanGun": {
+          "tr": "gün kaldı",
+          "en": "days left",
+          "ar": "يومًا متبقيًا"
+        },
+        "kaynakEtiket": {
+          "tr": "Kaynak",
+          "en": "Source",
+          "ar": "المصدر"
+        },
+        "whoisYok": {
+          "tr": "Sahiplik bilgisi bu uzantı için alınamadı.",
+          "en": "Ownership data could not be retrieved for this extension.",
+          "ar": "تعذّر جلب بيانات الملكية لهذا الامتداد."
+        },
+        "hamGoster": {
+          "tr": "Ham WHOIS yanıtını göster",
+          "en": "Show raw WHOIS response",
+          "ar": "عرض استجابة WHOIS الخام"
+        },
+        "dnsYok": {
+          "tr": "kayıt yok",
+          "en": "no record",
+          "ar": "لا يوجد سجل"
+        },
+        "dnsHata": {
+          "tr": "DNS sorgusu yapılamadı.",
+          "en": "DNS lookup failed.",
+          "ar": "تعذّر استعلام DNS."
+        },
+        "turEtiket": {
+          "tr": "Tür",
+          "en": "Type",
+          "ar": "النوع"
+        },
+        "degerEtiket": {
+          "tr": "Değer",
+          "en": "Value",
+          "ar": "القيمة"
+        },
+        "ttlEtiket": {
+          "tr": "TTL",
+          "en": "TTL",
+          "ar": "TTL"
+        },
+        "bostaBaslik": {
+          "tr": "Bu alan adı boşta görünüyor!",
+          "en": "This domain looks available!",
+          "ar": "يبدو أن هذا النطاق متاح!"
+        },
+        "bostaMetin": {
+          "tr": "Başkası almadan kaydedelim: alan adı, kurumsal e-posta ve web sitenizi tek elden kuruyoruz.",
+          "en": "Let us register it before someone else does: we set up the domain, business e-mail and your website in one go.",
+          "ar": "لنسجّله قبل أن يأخذه غيرك: نجهّز النطاق والبريد المهني وموقعك دفعة واحدة."
+        },
+        "kayitliCagri": {
+          "tr": "Bu alan adına yeni bir web sitesi mi lazım? Hazır temalarımızla birkaç günde yayında olun.",
+          "en": "Need a new website for this domain? Go live in a few days with our ready-made themes.",
+          "ar": "تحتاج موقعًا جديدًا لهذا النطاق؟ انطلق خلال أيام مع قوالبنا الجاهزة."
+        },
+        "teklifBtn": {
+          "tr": "Teklif al",
+          "en": "Get a quote",
+          "ar": "احصل على عرض"
+        },
+        "whatsappBtn": {
+          "tr": "WhatsApp'tan yaz",
+          "en": "Message on WhatsApp",
+          "ar": "راسلنا عبر واتساب"
+        },
+        "whatsappMetin": {
+          "tr": "Merhaba, alan adını almak istiyorum:",
+          "en": "Hello, I would like to register this domain:",
+          "ar": "مرحبًا، أودّ تسجيل هذا النطاق:"
+        },
+        "uyari": {
+          "tr": "Bilgiler kayıt kuruluşlarının herkese açık RDAP/WHOIS kayıtlarından ve DNS'ten anlık okunur; boşta görünen alan adı kesin kayıt garantisi değildir.",
+          "en": "Data is read live from public RDAP/WHOIS registries and DNS; a domain that looks available is not a registration guarantee.",
+          "ar": "تُقرأ البيانات مباشرة من سجلات RDAP/WHOIS العامة ومن DNS؛ ظهور النطاق متاحًا ليس ضمانًا للتسجيل."
+        },
+        "noscript": {
+          "tr": "Sorgu için tarayıcınızda JavaScript açık olmalıdır.",
+          "en": "JavaScript must be enabled in your browser to run the lookup.",
+          "ar": "يجب تفعيل JavaScript في المتصفح لإجراء البحث."
+        }
+      },
+      "data": [],
+      "id": "e6bi12",
+      "index": 153
+    },
+    {
+      "name": {
+        "tr": "Alan Adı Sorgulama (WHOIS + DNS)",
+        "en": "Domain Lookup (WHOIS + DNS)",
+        "ar": "البحث عن النطاق (WHOIS + DNS)"
+      },
+      "description": "Alan adı gir → sahiplik (RDAP; RDAP'i olmayan uzantılarda — .tr — desing.whoisApi sunucu WHOIS yedeği: kayıt firması, kayıt/bitiş tarihi, durum, ad sunucuları, gizli değilse kayıt sahibi), DNS kayıtları (DoH: A, AAAA, CNAME, MX, NS, TXT, SOA; Cloudflare, yedek Google) ve boşta mı bilgisi + boştaysa teklif çağrısı. desing.kip: \"tam\" (sorgu sayfası, ?ad= ile kendiliğinden sorgular) · \"kisa\" (ana sayfa kutusu: sorguyu desing.sayfaUrl sayfasına ?ad= ile götürür). Yükleniyor / geçersiz / çevrim dışı / hata durumları; RTL uyumlu.",
+      "path": "alan-adi-sorgu",
+      "local": "body",
+      "category": "sorgu",
+      "subCategory": "alan-adi",
+      "version": "1.0.0",
+      "update": "2026-12-03",
+      "icon": "travel_explore",
+      "tags": [
+        "alan adı",
+        "domain",
+        "whois",
+        "rdap",
+        "dns",
+        "sorgu",
+        "lookup"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": true,
+        "kaynak": "desing; dış: rdap.org, cloudflare-dns.com, dns.google; opsiyonel desing.whoisApi"
+      },
+      "desing": {
+        "kip": "kisa",
+        "max": "1080px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent)",
+        "errcolor": "color-mix(in srgb, #b42318 74%, var(--mx-site-text, #1b1b1b))",
+        "okcolor": "color-mix(in srgb, #1f7a3d 80%, var(--mx-site-text, #1b1b1b))",
+        "warncolor": "color-mix(in srgb, #8a5a00 82%, var(--mx-site-text, #1b1b1b))",
+        "radius": "14px",
+        "whoisApi": "/api/alan-adi/whois",
+        "sayfaUrl": "domain-sorgula",
+        "teklifUrl": "iletisim",
+        "whatsapp": "905316791014",
+        "eyebrow": {
+          "tr": "Alan adı sorgulama",
+          "en": "Domain lookup",
+          "ar": "البحث عن النطاق"
+        },
+        "title": {
+          "tr": "Hayalinizdeki alan adı boşta mı?",
+          "en": "Is your dream domain available?",
+          "ar": "هل نطاق أحلامك متاح؟"
+        },
+        "description": {
+          "tr": "Alan adını yazın; kime ait olduğunu, bitiş tarihini ve DNS kayıtlarını anında görün.",
+          "en": "Type a domain to instantly see its owner, expiry date and DNS records.",
+          "ar": "اكتب النطاق لترى مالكه وتاريخ انتهائه وسجلات DNS فورًا."
+        },
+        "adEtiket": {
+          "tr": "Alan adı",
+          "en": "Domain name",
+          "ar": "اسم النطاق"
+        },
+        "adYer": {
+          "tr": "ornek.com.tr",
+          "en": "example.com",
+          "ar": "example.com"
+        },
+        "sorgulaBtn": {
+          "tr": "Sorgula",
+          "en": "Look up",
+          "ar": "ابحث"
+        },
+        "ipucu": {
+          "tr": "Örnek: webyapar.com · alanadi.com.tr — http:// ve www yazmanıza gerek yok.",
+          "en": "Example: webyapar.com · domain.com.tr — no need to type http:// or www.",
+          "ar": "مثال: webyapar.com — لا حاجة لكتابة http:// أو www."
+        },
+        "bekleniyor": {
+          "tr": "Sorgulanıyor…",
+          "en": "Looking up…",
+          "ar": "جارٍ البحث…"
+        },
+        "gecersiz": {
+          "tr": "Geçerli bir alan adı yazın (ör. ornek.com).",
+          "en": "Enter a valid domain name (e.g. example.com).",
+          "ar": "اكتب اسم نطاق صالحًا (مثل example.com)."
+        },
+        "hata": {
+          "tr": "Sorgu şu anda tamamlanamadı. Lütfen biraz sonra yeniden deneyin.",
+          "en": "The lookup could not be completed right now. Please try again shortly.",
+          "ar": "تعذّر إكمال البحث الآن. حاول مرة أخرى بعد قليل."
+        },
+        "cevrimdisi": {
+          "tr": "İnternet bağlantısı yok. Bağlantı gelince yeniden deneyin.",
+          "en": "You are offline. Try again when the connection is back.",
+          "ar": "لا يوجد اتصال بالإنترنت. حاول مجددًا عند عودة الاتصال."
+        },
+        "sahiplikBaslik": {
+          "tr": "Sahiplik (WHOIS)",
+          "en": "Ownership (WHOIS)",
+          "ar": "الملكية (WHOIS)"
+        },
+        "dnsBaslik": {
+          "tr": "DNS kayıtları",
+          "en": "DNS records",
+          "ar": "سجلات DNS"
+        },
+        "kayitliRozet": {
+          "tr": "Kayıtlı",
+          "en": "Registered",
+          "ar": "مسجّل"
+        },
+        "bostaRozet": {
+          "tr": "Boşta görünüyor",
+          "en": "Looks available",
+          "ar": "يبدو متاحًا"
+        },
+        "belirsizRozet": {
+          "tr": "Belirlenemedi",
+          "en": "Unknown",
+          "ar": "غير محدد"
+        },
+        "registrarEtiket": {
+          "tr": "Kayıt firması",
+          "en": "Registrar",
+          "ar": "جهة التسجيل"
+        },
+        "sahipEtiket": {
+          "tr": "Kayıt sahibi",
+          "en": "Registrant",
+          "ar": "المالك"
+        },
+        "sahipGizli": {
+          "tr": "Gizli (KVKK/GDPR ya da gizlilik hizmeti)",
+          "en": "Hidden (GDPR or privacy service)",
+          "ar": "مخفي (حماية الخصوصية)"
+        },
+        "kayitTarihEtiket": {
+          "tr": "Kayıt tarihi",
+          "en": "Registered on",
+          "ar": "تاريخ التسجيل"
+        },
+        "bitisTarihEtiket": {
+          "tr": "Bitiş tarihi",
+          "en": "Expires on",
+          "ar": "تاريخ الانتهاء"
+        },
+        "guncellemeEtiket": {
+          "tr": "Son güncelleme",
+          "en": "Last updated",
+          "ar": "آخر تحديث"
+        },
+        "durumEtiket": {
+          "tr": "Durum",
+          "en": "Status",
+          "ar": "الحالة"
+        },
+        "nsEtiket": {
+          "tr": "Ad sunucuları",
+          "en": "Name servers",
+          "ar": "خوادم الأسماء"
+        },
+        "dnssecEtiket": {
+          "tr": "DNSSEC",
+          "en": "DNSSEC",
+          "ar": "DNSSEC"
+        },
+        "evet": {
+          "tr": "Açık",
+          "en": "Signed",
+          "ar": "مفعّل"
+        },
+        "hayir": {
+          "tr": "Kapalı",
+          "en": "Unsigned",
+          "ar": "غير مفعّل"
+        },
+        "kalanGun": {
+          "tr": "gün kaldı",
+          "en": "days left",
+          "ar": "يومًا متبقيًا"
+        },
+        "kaynakEtiket": {
+          "tr": "Kaynak",
+          "en": "Source",
+          "ar": "المصدر"
+        },
+        "whoisYok": {
+          "tr": "Sahiplik bilgisi bu uzantı için alınamadı.",
+          "en": "Ownership data could not be retrieved for this extension.",
+          "ar": "تعذّر جلب بيانات الملكية لهذا الامتداد."
+        },
+        "hamGoster": {
+          "tr": "Ham WHOIS yanıtını göster",
+          "en": "Show raw WHOIS response",
+          "ar": "عرض استجابة WHOIS الخام"
+        },
+        "dnsYok": {
+          "tr": "kayıt yok",
+          "en": "no record",
+          "ar": "لا يوجد سجل"
+        },
+        "dnsHata": {
+          "tr": "DNS sorgusu yapılamadı.",
+          "en": "DNS lookup failed.",
+          "ar": "تعذّر استعلام DNS."
+        },
+        "turEtiket": {
+          "tr": "Tür",
+          "en": "Type",
+          "ar": "النوع"
+        },
+        "degerEtiket": {
+          "tr": "Değer",
+          "en": "Value",
+          "ar": "القيمة"
+        },
+        "ttlEtiket": {
+          "tr": "TTL",
+          "en": "TTL",
+          "ar": "TTL"
+        },
+        "bostaBaslik": {
+          "tr": "Bu alan adı boşta görünüyor!",
+          "en": "This domain looks available!",
+          "ar": "يبدو أن هذا النطاق متاح!"
+        },
+        "bostaMetin": {
+          "tr": "Başkası almadan kaydedelim: alan adı, kurumsal e-posta ve web sitenizi tek elden kuruyoruz.",
+          "en": "Let us register it before someone else does: we set up the domain, business e-mail and your website in one go.",
+          "ar": "لنسجّله قبل أن يأخذه غيرك: نجهّز النطاق والبريد المهني وموقعك دفعة واحدة."
+        },
+        "kayitliCagri": {
+          "tr": "Bu alan adına yeni bir web sitesi mi lazım? Hazır temalarımızla birkaç günde yayında olun.",
+          "en": "Need a new website for this domain? Go live in a few days with our ready-made themes.",
+          "ar": "تحتاج موقعًا جديدًا لهذا النطاق؟ انطلق خلال أيام مع قوالبنا الجاهزة."
+        },
+        "teklifBtn": {
+          "tr": "Teklif al",
+          "en": "Get a quote",
+          "ar": "احصل على عرض"
+        },
+        "whatsappBtn": {
+          "tr": "WhatsApp'tan yaz",
+          "en": "Message on WhatsApp",
+          "ar": "راسلنا عبر واتساب"
+        },
+        "whatsappMetin": {
+          "tr": "Merhaba, alan adını almak istiyorum:",
+          "en": "Hello, I would like to register this domain:",
+          "ar": "مرحبًا، أودّ تسجيل هذا النطاق:"
+        },
+        "uyari": {
+          "tr": "Bilgiler kayıt kuruluşlarının herkese açık RDAP/WHOIS kayıtlarından ve DNS'ten anlık okunur; boşta görünen alan adı kesin kayıt garantisi değildir.",
+          "en": "Data is read live from public RDAP/WHOIS registries and DNS; a domain that looks available is not a registration guarantee.",
+          "ar": "تُقرأ البيانات مباشرة من سجلات RDAP/WHOIS العامة ومن DNS؛ ظهور النطاق متاحًا ليس ضمانًا للتسجيل."
+        },
+        "noscript": {
+          "tr": "Sorgu için tarayıcınızda JavaScript açık olmalıdır.",
+          "en": "JavaScript must be enabled in your browser to run the lookup.",
+          "ar": "يجب تفعيل JavaScript في المتصفح لإجراء البحث."
+        }
+      },
+      "data": [],
+      "id": "gavapp",
+      "index": 154
     }
   ]
 }
