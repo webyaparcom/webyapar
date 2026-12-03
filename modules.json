@@ -37301,9 +37301,9 @@
           "ar": "ابحث"
         },
         "ipucu": {
-          "tr": "Örnek: webyapar.com · alanadi.com.tr — http:// ve www yazmanıza gerek yok.",
-          "en": "Example: webyapar.com · domain.com.tr — no need to type http:// or www.",
-          "ar": "مثال: webyapar.com — لا حاجة لكتابة http:// أو www."
+          "tr": "Örnek: webyapar.com · alanadi.com.tr — uzantısız yazarsanız (ör. webyapar) 12 popüler uzantıda birden sorgularız.",
+          "en": "Example: webyapar.com — type a name without extension (e.g. webyapar) to check 12 popular extensions at once.",
+          "ar": "مثال: webyapar.com — اكتب الاسم بدون امتداد (مثل webyapar) لفحص 12 امتدادًا شائعًا دفعة واحدة."
         },
         "bekleniyor": {
           "tr": "Sorgulanıyor…",
@@ -37494,6 +37494,26 @@
           "tr": "kayıt daha göster",
           "en": "more records",
           "ar": "سجلات أخرى"
+        },
+        "ayrintiBtn": {
+          "tr": "Ayrıntı",
+          "en": "Details",
+          "ar": "التفاصيل"
+        },
+        "bizimleAl": {
+          "tr": "Bizimle al",
+          "en": "Register with us",
+          "ar": "سجّله معنا"
+        },
+        "topluBaslik": {
+          "tr": "Popüler uzantılar sorgulanıyor…",
+          "en": "Checking popular extensions…",
+          "ar": "جارٍ فحص الامتدادات الشائعة…"
+        },
+        "topluOzet": {
+          "tr": "uzantı boşta",
+          "en": "extensions available",
+          "ar": "امتدادات متاحة"
         }
       },
       "data": [],
@@ -37577,9 +37597,9 @@
           "ar": "ابحث"
         },
         "ipucu": {
-          "tr": "Örnek: webyapar.com · alanadi.com.tr — http:// ve www yazmanıza gerek yok.",
-          "en": "Example: webyapar.com · domain.com.tr — no need to type http:// or www.",
-          "ar": "مثال: webyapar.com — لا حاجة لكتابة http:// أو www."
+          "tr": "Örnek: webyapar.com · alanadi.com.tr — uzantısız yazarsanız (ör. webyapar) 12 popüler uzantıda birden sorgularız.",
+          "en": "Example: webyapar.com — type a name without extension (e.g. webyapar) to check 12 popular extensions at once.",
+          "ar": "مثال: webyapar.com — اكتب الاسم بدون امتداد (مثل webyapar) لفحص 12 امتدادًا شائعًا دفعة واحدة."
         },
         "bekleniyor": {
           "tr": "Sorgulanıyor…",
@@ -37770,6 +37790,26 @@
           "tr": "kayıt daha göster",
           "en": "more records",
           "ar": "سجلات أخرى"
+        },
+        "ayrintiBtn": {
+          "tr": "Ayrıntı",
+          "en": "Details",
+          "ar": "التفاصيل"
+        },
+        "bizimleAl": {
+          "tr": "Bizimle al",
+          "en": "Register with us",
+          "ar": "سجّله معنا"
+        },
+        "topluBaslik": {
+          "tr": "Popüler uzantılar sorgulanıyor…",
+          "en": "Checking popular extensions…",
+          "ar": "جارٍ فحص الامتدادات الشائعة…"
+        },
+        "topluOzet": {
+          "tr": "uzantı boşta",
+          "en": "extensions available",
+          "ar": "امتدادات متاحة"
         }
       },
       "data": [],

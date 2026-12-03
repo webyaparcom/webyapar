@@ -27,7 +27,7 @@ Otel, ajans, mimarlık ve portfolyo için görsel ağırlıklı galeri temaları
 Galeri temaları Teklif alın
 01 / 04 Yeni tema
 Alan adı
-Örnek: webyapar.com · alanadi.com.tr — http:// ve www yazmanıza gerek yok.
+Örnek: webyapar.com · alanadi.com.tr — uzantısız yazarsanız (ör. webyapar) 12 popüler uzantıda birden sorgularız.
 Bilgiler kayıt kuruluşlarının herkese açık RDAP/WHOIS kayıtlarından ve DNS'ten anlık okunur; boşta görünen alan adı kesin kayıt garantisi değildir.
 Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
@@ -2108,7 +2108,7 @@ https://webyapar.com/tr/domain-sorgula/
 Ücretsiz alan adı sorgulama: domain kime ait, kayıt firması, kayıt ve bitiş tarihi, ad sunucuları ve DNS kayıtları (A, AAAA, MX, NS, TXT, CNAME, SOA).
 
 Alan adı
-Örnek: webyapar.com · alanadi.com.tr — http:// ve www yazmanıza gerek yok.
+Örnek: webyapar.com · alanadi.com.tr — uzantısız yazarsanız (ör. webyapar) 12 popüler uzantıda birden sorgularız.
 Bilgiler kayıt kuruluşlarının herkese açık RDAP/WHOIS kayıtlarından ve DNS'ten anlık okunur; boşta görünen alan adı kesin kayıt garantisi değildir.
 Bize yazın
 Hangi temayı istediğinizi ya da nasıl bir siteye ihtiyacınız olduğunu kısaca yazın; en kısa sürede dönüş yapalım.
