@@ -9,24 +9,15 @@ https://webyapar.com/tr/
 
 Webyapar: 29 sektör için hazır kurumsal, e-ticaret ve galeri web sitesi temaları. Canlı demo, Türkçe · İngilizce · Arapça, mobil uyumlu.
 
-Hazır web sitesi temaları
-Sektörünüze hazır web sitesi — canlı deneyin
-29 sektör için kurumsal, e-ticaret ve galeri temaları. Üç dilde (TR · EN · AR), mobil uyumlu; beğendiğinizi markanıza uyarlıyoruz.
-Temaları gör Teklif al
-29
-Sektör teması
-3
-Dil
-3
-Site türü
 Alan adı
 Örnek: webyapar.com · alanadi.com.tr — uzantısız yazarsanız (ör. webyapar) 12 popüler uzantıda birden sorgularız.
 Bilgiler kayıt kuruluşlarının herkese açık RDAP/WHOIS kayıtlarından ve DNS'ten anlık okunur; boşta görünen alan adı kesin kayıt garantisi değildir.
+29 sektör · TR · EN · AR · Mobil uyumlu
 Tema ara
 Sırala En yeni Ad (A–Z) Sektör (A–Z) Tür
 Tür
 Sektör
-Son eklenen yapimarket Kurumsal
+Son eklenen Yapı Market Kurumsal
 Üçyol Yapı
 Üçyol Yapı Depoları: Konya’da üç şubeden çimento, demir, tuğla, yalıtım ve ince iş malzemesi; vinçli indirme ve şantiyeye teslim. Size en yakın depoyu bulun. Demo site; içerik kurgusaldır.
 Dahil olanlar
@@ -34,21 +25,21 @@ Galeri
 Harita
 3 sayfa
 Demoyu gör Bu temayı iste
-yapimarket Kurumsal
+Yapı Market Kurumsal
 Malta Yapı Market
 Malta Yapı Market: Ankara Yenimahalle’de boya, hırdavat, el aletleri, elektrik, tesisat ve bahçe ürünleri; kelimeyle reyon bulun, boya bütçesini hesaplayın. Demo site; içerik kurgusaldır.
 Dahil olanlar
 Harita
 4 sayfa
 Demoyu gör Bu temayı iste
-oyun Kurumsal
+Oyun Stüdyosu Kurumsal
 Fırıldak
 Fırıldak Oyun Evi: Eskişehir’de ailece oynanan bulmaca, kelime, renk ve ritim oyunları tasarlayan küçük mobil oyun stüdyosu. Demo site; içerik kurgusaldır.
 Dahil olanlar
 Harita
 3 sayfa
 Demoyu gör Bu temayı iste
-oyun Kurumsal
+Oyun Stüdyosu Kurumsal
 Sekizbit
 Sekizbit Oyun Atölyesi: İzmir’de piksel sanatlı bulmaca, keşif ve platform oyunları geliştiren küçük bağımsız ekip; ses tasarımı ve oyun testi. Demo site; içerik kurgusaldır.
 Dahil olanlar
@@ -56,7 +47,7 @@ Galeri
 Harita
 4 sayfa
 Demoyu gör Bu temayı iste
-otopark Kurumsal
+Otopark Kurumsal
 Dakika Park
 Dakika Park: Şehitkamil’de 7/24 açık otopark; süreyle orantılı tarife cetveli, saat eksenli yer ayırma ve KDV dahil kurgusal fiyatlar. Demo site.
 Dahil olanlar
@@ -64,15 +55,33 @@ Randevu
 Harita
 3 sayfa
 Demoyu gör Bu temayı iste
-otopark Kurumsal
+Otopark Kurumsal
 Halka Park
 Halka Park: İzmir’de Konak, Bornova ve Karşıyaka’da katlı otopark; kat kat doluluk, saatlik ve aylık tarife, abonelik. Demo site; görseller temsilîdir.
 Dahil olanlar
 Harita
 3 sayfa
 Demoyu gör Bu temayı iste
+Müzik Stüdyosu Kurumsal
+Mızrap Akademi
+Mızrap Akademi: Gaziantep’te bağlama, klasik gitar, piyano, keman, davul ve şan dersleri. Haftalık programdan seans seçin; ilk deneme dersi ücretsiz, dönem sonunda sahne konseri. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Randevu
+Galeri
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
+Müzik Stüdyosu Kurumsal
+Revak Akustik
+Revak Akustik: Gaziantep’te taş revaklı avluda akustik konserler — ud, kanun, gitar ve vokal geceleri; hikâye galerisi, sıradaki konsere geri sayım ve yer ayırtma. Demo site; içerik kurgusaldır.
+Dahil olanlar
+Galeri
+Harita
+3 sayfa
+Demoyu gör Bu temayı iste
 Eşleşen tema yok
 Aramanızı değiştirin ya da filtreleri temizleyin.
+Tüm temalar 214
 Hazır sektör teması
 29 sektörden birini seçin; logo, renk ve metinleri markanıza uyarlayalım.
 Özel web tasarım

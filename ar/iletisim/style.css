@@ -388,7 +388,7 @@
   .mnu1-serit svg { flex: none; }
   .mnu1-serit-link { font-weight: 600; }
   @media (max-width: 1199.98px) { .mnu1-serit-iletisim .mnu1-serit-link { display: none; } }
-  .mnu1-serit-diller { display: flex; gap: 2px; margin: 0 0 0 auto; padding: 0; list-style: none; }
+  .mnu1-serit-diller { display: flex; gap: 2px; margin: 0; margin-inline-start: auto; padding: 0; list-style: none; }
   .mnu1-serit-diller a { padding: 0 8px; border-radius: 6px; font-weight: 600; letter-spacing: 0.03em; }
   .mnu1-serit-diller a[aria-current] { background: color-mix(in srgb, var(--mnu1-seritYazi, #fff) 16%, transparent); text-decoration: none; }
   .mnu1-iki-satir .mnu1-sag > .mnu1-diller { display: none; }
@@ -414,6 +414,22 @@
     body:has(.mnu1-altbar) { padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
   }
   @media (max-width: 420px) { .mnu1-serit-yazi { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
+  
+  .wy-ust .mnu1-link, .wy-ust .mnu1-giris, .wy-ust .mnu1-teklif, .wy-ust .mnu1-dil, .wy-ust .mnu1-serit a { white-space: nowrap; }
+  .wy-ust__eylemler { display: flex; align-items: center; gap: 10px; flex: none; }
+  .wy-ust .mnu1-linkler { flex-wrap: nowrap; }
+  .wy-ust.wy-ust--acik { z-index: 2147483000; }
+  .wy-ust[dir="rtl"] .mnu1-logo { object-position: right center; }
+  .wy-ust .mnu1-serit-ic { max-width: var(--max, 1280px); padding-inline: 24px; }
+  @media (max-width: 1199.98px) {
+    .wy-ust .mnu1-hamburger { margin-left: 0; margin-inline-start: auto; }
+    .wy-ust .mnu1-drawerbas { min-height: 48px; align-items: center; }
+    .wy-ust[dir="rtl"] .mnu1-drawer { left: auto; right: 0; transform: translateX(100%); }
+    .wy-ust[dir="rtl"] .mnu1-drawer.mnu1-acik { transform: none; }
+    .wy-ust__cekmece .wy-ust__eylemler { flex-direction: column; align-items: stretch; }
+    .wy-ust__cekmece .mnu1-link { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  }
+  @media (max-width: 767.98px) { .wy-ust .mnu1-serit-ic { padding-inline: 12px; } }
 
 
   
